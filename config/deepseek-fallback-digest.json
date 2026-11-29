@@ -1,66 +1,12 @@
 {
-  "status": "pending_codex_review",
-  "statusEn": "Pending Codex review",
-  "generatedAt": "2026-11-29T01:53:45.582192+00:00",
+  "status": "clear",
+  "statusEn": "Clear after Codex review",
+  "generatedAt": "2026-11-29T18:48:28Z",
   "reviewDate": "2026-11-29",
   "sourceCandidateGeneratedAt": "2026-11-29T01:53:28.472961+00:00",
   "model": "deepseek-flash",
-  "note": "DeepSeek 已读取可访问的公开网页正文，生成中英文摘要和条件性影响分析。内容未经 Codex 人工式审校，日期由来源链接推定，不能视为独立事实核验；不计入已核验新闻或商机。",
-  "noteEn": "DeepSeek read accessible public webpage text and generated bilingual summaries and conditional analysis. This is not Codex editorial review or independent fact verification. Dates are inferred from source URLs; entries are excluded from reviewed-news and opportunity counts.",
-  "usage": {
-    "prompt_tokens": 11589,
-    "completion_tokens": 1271,
-    "total_tokens": 12860,
-    "prompt_tokens_details": {
-      "cached_tokens": 512
-    },
-    "prompt_cache_hit_tokens": 512,
-    "prompt_cache_miss_tokens": 11077
-  },
-  "items": [
-    {
-      "id": "31e13f082d2f653975e0",
-      "date": "2026-11-27",
-      "url": "https://ekantipur.com/video/2026/11/27/exclusive-the-avalanche-that-caused-the-bhotekoshi-disaster-fell-from-here-three-months-ago-this-is-what-it-looks-like-now-52-13.html",
-      "sourceId": "np-ekantipur",
-      "sourceName": "eKantipur",
-      "sourceTier": "T2",
-      "title": "独家：三个月前从布特科西引发灾难的冰崩如今仍存风险",
-      "titleEn": "Exclusive: The avalanche that triggered the Bhotekoshi disaster fell from here three months ago and remains a risk",
-      "section": "国家政策与外交人事要闻",
-      "sectionEn": "National policy & diplomatic appointments",
-      "status": "DeepSeek 正文分析 · 待 Codex 核验",
-      "statusEn": "DeepSeek article analysis · pending Codex review",
-      "summary": "据ekantipur报道，在拉塘—里隆（Langtang Lirung）山区，三个月前引发布特科西洪灾的冰崩源区再次出现不稳定迹象。报道称，冰壁出现深坑和裂缝，显示洪水风险依然存在。文章以摄影团队实地探访的形式呈现灾后现场状况，未引用任何官方风险评估结论，也未说明是否已有新的预警或疏散措施。该报道属于灾害源区状况的追踪性描述，而非新发生的灾害事件。",
-      "summaryEn": "According to ekantipur, the source area of the Bhotekoshi flood in the Langtang Lirung area shows renewed instability three months after the original avalanche. The report states that deep pits and cracked ice walls are visible, indicating that flood risk persists. The article is presented as a photographic visit to the disaster site and does not cite official risk assessments, nor does it indicate whether new warnings or evacuations have been issued. It is a follow-up description of the source area rather than a new disaster event.",
-      "analysis": "若报道所述冰体不稳定状况属实，拉塘—里隆源区下游居民及徒步线路使用者可能继续面临冰川湖溃决或冰崩洪水风险，这直接关系到灾害通信与预警体系的部署需求。报道未说明尼泊尔灾害管理部门是否已更新危险区划或疏散方案，也未提及任何通信基础设施受损情况。下一步应核查尼泊尔国家减灾管理局及相关水文气象机构是否发布针对该源区的最新风险评估通告，并确认预警信息通过何种渠道传达至下游社区。证据缺口包括：风险等级缺乏官方量级描述、无时间基准的影像判读依据、以及应急响应措施的落实状态。",
-      "analysisEn": "If the reported ice instability is accurate, communities downstream of the Langtang Lirung source area and trekking route users could continue to face glacial outburst or avalanche-driven flood risk, which bears directly on disaster communications and early-warning deployment needs. The report does not state whether Nepal's disaster management authorities have updated hazard zoning or evacuation plans, nor does it mention damage to any communications infrastructure. A concrete next verification step would be to check whether the National Disaster Risk Reduction and Management Authority and relevant hydrometeorological bodies have issued updated risk assessment notices for this source area, and to confirm how warnings are conveyed to downstream communities. Evidence gaps include the absence of an official quantified risk level, image interpretations without a stated time baseline, and no confirmation of emergency response measures on the ground.",
-      "sourceSha256": "756dd4e591042cd2706e0bf87fe2134a6b7308ea7a32a3209c02eca2cb8eb320",
-      "sourceTextChars": 1046,
-      "dateBasis": "URL-derived; event date requires review",
-      "evidenceId": "31e13f082d2f653975e0:2"
-    },
-    {
-      "id": "3f57964c80fe46539044",
-      "date": "2026-11-27",
-      "url": "https://ekantipur.com/news/2026/11/27/the-avalanche-that-caused-the-bhotekoshi-flood-remains-a-risk-24-31.html",
-      "sourceId": "np-ekantipur",
-      "sourceName": "eKantipur",
-      "sourceTier": "T2",
-      "title": "引发布特科西洪灾的那次冰崩 风险依然存在［图片］",
-      "titleEn": "The avalanche that caused the Bhotekoshi flood remains a risk [photos]",
-      "section": "国家政策与外交人事要闻",
-      "sectionEn": "National policy & diplomatic appointments",
-      "status": "DeepSeek 正文分析 · 待 Codex 核验",
-      "statusEn": "DeepSeek article analysis · pending Codex review",
-      "summary": "据ekantipur报道，记者在布特科西洪灾90天后抵达拉塘—里隆源区，从直升机上观察到冰壁仍然不稳定、出现大型坑洞和裂缝。报道称，此次被称为“喜马拉雅海啸”的灾害已确认1358人死亡，5428人仍失踪，其中包括来自其他40个国家的671名外国人，流离失所者处境依然艰难。报道中的人数与状况为来源所述内容，未说明官方评估是否更新。",
-      "summaryEn": "According to ekantipur, a reporter reached the Langtang Lirung source area 90 days after the Bhotekoshi flood and observed from a helicopter that ice walls remain unstable, with large pits and cracks. The report states that the disaster, described as a 'Himalayan tsunami,' has 1,358 confirmed deaths and 5,428 people still missing, including 671 foreign nationals from 40 other countries, with displaced people still facing hardship. These figures and conditions are attributed to the source and it does not say whether official assessments have been updated.",
-      "analysis": "该报道将灾后源区风险与大规模伤亡和失踪数据并列，凸显布特科西灾害的持续影响。若源区冰体仍不稳定，下游居民面临二次洪水风险，这将直接影响灾害通信网络、预警广播和应急疏散通道的规划。分析须以报道数据为限，无法据此推断官方搜救或预警状态。下一步应核实尼泊尔官方公布的失踪与死亡数据是否与报道一致，并确认灾害管理部门是否在源区下游布设新的监测与预警设备。证据缺口包括：官方风险评估的公开文件、预警系统的实际覆盖范围、以及受灾地区通信恢复情况的独立信息。",
-      "analysisEn": "The report places post-disaster source-area risk alongside large casualty and missing-person figures, underscoring the continuing impact of the Bhotekoshi disaster. If ice in the source area remains unstable, downstream residents face secondary flood risk, which directly affects the planning of disaster communications networks, warning broadcasts and evacuation corridors. Analysis must be limited to the reported figures and cannot infer the status of official search-and-rescue or warning operations. A concrete next verification step would be to check whether Nepal's officially published death and missing figures match the report and to confirm whether disaster authorities have installed new monitoring and warning equipment downstream of the source area. Evidence gaps include public official risk assessment documents, the actual coverage of warning systems, and independent information on communications restoration in affected areas.",
-      "sourceSha256": "7a9a7a0b5403501ecaa77ba8839d7815b6d2dacf311fcf78f3d7f03d0edfd7a6",
-      "sourceTextChars": 1447,
-      "dateBasis": "URL-derived; event date requires review",
-      "evidenceId": "3f57964c80fe46539044:4"
-    }
-  ]
+  "note": "两条候选原文均为11月27日对同一洪灾源头的实地影像报道，属于上期，未证实新的ICT事件或采购，因此未纳入新期。",
+  "noteEn": "Both original candidates were 27 November video and photo reports on the same flood source, outside the new issue, without a confirmed new ICT event or procurement; neither was added.",
+  "usage": null,
+  "items": []
 }
