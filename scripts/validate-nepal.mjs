@@ -82,7 +82,9 @@ for(const item of d.fallback.items){
   assert(item.sourceTextChars>=400);
  }
  assert(['T1','T2'].includes(item.sourceTier));
- assert(item.date>=d.report.windowStart&&item.date<=d.report.windowEnd);
+ // Pending candidates may predate a rollover; keep them visible for review rather than
+ // forcing the editor to erase them before the previous issue has been checked.
+ assert(d.issues.some(issue=>item.date>=issue.windowStart&&item.date<=issue.windowEnd),'Fallback candidate must belong to a retained issue');
  assert(item.title&&item.titleEn&&!/[\u0600-\u06ff]/.test(item.title+item.titleEn));
  assert.equal(new URL(item.url).protocol,'https:');
  assert(!formalUrls.has(item.url),'Fallback candidate must not duplicate formal reviewed news');

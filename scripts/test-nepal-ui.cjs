@@ -35,10 +35,14 @@ const server=http.createServer((req,res)=>{
  const fallbackCount=JSON.parse(fs.readFileSync('config/deepseek-fallback-digest.json','utf8')).items.length;
  await page.goto(base+'/briefings/');assert.equal(await page.locator('[data-country="np"]').count(),portal.issues.length);assert.equal(await page.locator('[data-issue]').count(),portal.issues.length);
  assert.equal(await page.locator('.digest-highlights li').count(),Math.min(3,portal.report.summary.length));
- assert.equal(await page.locator('.digest-more li').count(),Math.max(0,portal.report.summary.length-3));
- await page.locator('.digest-more summary').click();
- assert(await page.locator('.digest-more li').first().isVisible(),'Remaining highlights must stay accessible');
- await page.locator('.digest-more summary').click();
+ const remainingHighlights=Math.max(0,portal.report.summary.length-3);
+ assert.equal(await page.locator('.digest-more li').count(),remainingHighlights);
+ assert.equal(await page.locator('.digest-more').count(),remainingHighlights>0?1:0,'Remaining highlights control appears only when there are additional items');
+ if(remainingHighlights>0){
+  await page.locator('.digest-more summary').click();
+  assert(await page.locator('.digest-more li').first().isVisible(),'Remaining highlights must stay accessible');
+  await page.locator('.digest-more summary').click();
+ }
  const newsAnchor=await page.locator('.issue-digest nav a').first().getAttribute('href');
  assert.equal(await page.locator(newsAnchor).count(),1,'News navigation must target the current issue');
  const expectedAccordions=portal.issues.reduce((total,issue)=>total+issue.countries.np.sections.filter(s=>s.items.length||(issue.current&&s.category==='ICT 竞争对手最新动态')).length,0);
@@ -62,7 +66,7 @@ const server=http.createServer((req,res)=>{
   assert((await page.locator('[data-operator-context]').innerText()).includes(language==='English'?'Prior-period':'跨期补充'));
   const typography=await page.locator('.news-card').first().evaluate(card=>{const style=selector=>getComputedStyle(card.querySelector(selector));return {title:parseFloat(style('.news-title').fontSize),body:parseFloat(style('.news-text').fontSize),link:parseFloat(style('.feed-link').fontSize),line:parseFloat(style('.news-text').lineHeight)};});
   assert(typography.title>typography.body&&typography.body>typography.link);assert(typography.body>=12&&typography.line/typography.body>=1.7);
-  for(const width of [1440,390]){await page.setViewportSize({width,height:1000});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth));}
+  for(const width of [1440,390]){await page.setViewportSize({width,height:1000});const overflow=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,viewport:window.innerWidth,elements:[...document.querySelectorAll('main *')].filter(el=>el.getBoundingClientRect().right>window.innerWidth+1).slice(0,5).map(el=>({tag:el.tagName,className:el.className,parent:el.parentElement?.className,text:el.textContent?.slice(0,100),right:el.getBoundingClientRect().right}))}));assert(overflow.scroll<=overflow.viewport,`Horizontal overflow at ${language} ${width}: ${JSON.stringify(overflow)}`);}
  }
  assert((await page.locator(`[data-issue="${history.issue}"] .accordion`).innerText()).includes('Nepal Telecom announces Constitution Day plans'));
  await page.getByRole('button',{name:'中文',exact:true}).click();

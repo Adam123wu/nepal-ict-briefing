@@ -33,7 +33,7 @@ export function IssueDigest({en}:{en:boolean}) {
   <h2>{t('本期要点','This issue at a glance')}</h2>
   <p className="section-sub">{t(`${news} 条独立事件 · ${sections.filter(s=>s.items.length).length} 个有新闻的专题 · 社媒转述不重复计数`,`${news} distinct events · ${sections.filter(s=>s.items.length).length} populated topics · social mentions are not counted twice`)}</p>
   <ol className="digest-highlights">{(en?data.report.summaryEn:data.report.summary).slice(0,3).map((summary,i)=><li key={i}><span className="digest-number">0{i+1}</span><p>{summary}</p></li>)}</ol>
-  <details className="digest-more"><summary>{t('展开其余要点','Read the remaining highlights')} · {data.report.summary.length-3}</summary><ol>{(en?data.report.summaryEn:data.report.summary).slice(3).map((summary,i)=><li key={i}>{summary}</li>)}</ol></details>
+  {data.report.summary.length>3&&<details className="digest-more"><summary>{t('展开其余要点','Read the remaining highlights')} · {data.report.summary.length-3}</summary><ol>{(en?data.report.summaryEn:data.report.summary).slice(3).map((summary,i)=><li key={i}>{summary}</li>)}</ol></details>}
   <nav aria-label={t('本期导航','Issue navigation')} style={{display:'flex',gap:16,flexWrap:'wrap'}}>
    <a href={`#issue-news-${data.report.issue.toLowerCase()}`}>{t('专题新闻与影响 ↓','News & implications ↓')}</a>
    <a href="#issue-social">{t('社媒补充','Social context')}</a>
