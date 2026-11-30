@@ -1,18 +1,22 @@
 {
   "issue": "W49-50",
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "windowStart": "2026-11-28",
   "windowEnd": "2026-12-11",
   "period": "2026年11月28日—12月11日 · 尼泊尔独立版",
   "periodEn": "28 November–11 December 2026 · Nepal edition",
   "sourceFile": "nepal-w49-50.html",
-  "status": "11月29日复核：WorldLink公布有条件的两小时报修承诺；媒体报道尼泊尔拟申请延长MCC项目期限，仍待美方董事会决定。",
-  "statusEn": "29 November review: WorldLink announced a conditional two-hour repair commitment; media report that Nepal intends to seek an extension of the MCC compact, subject to the MCC board's decision.",
+  "status": "11月30日复核：Nepal Telecom发生短时网络故障后恢复，最终根因仍待调查；外长表示政府正研究投资法律改革，具体条款与落地时间待明确。WorldLink有条件报修承诺和MCC延期申请持续跟踪。",
+  "statusEn": "30 November review: Nepal Telecom services resumed after a brief network disruption; the final cause remains under investigation. The foreign minister says investment-law reforms are being considered, with details and implementation timing still to be established. WorldLink's conditional repair commitment and the MCC extension request remain under review.",
   "summary": [
+    "外长11月29日表示政府正研究投资相关法律改革；拟修改法律及具体条款尚未公布，ICT投资影响待核实。",
+    "Nepal Telecom于11月30日发生短时网络故障后恢复；媒体引述运营商称中断约16分钟，最终原因仍待调查。",
     "WorldLink推出有条件的两小时故障处理承诺：媒体报道适用于200 Mbps及以上套餐，未按时解决可补偿两天服务；正式条款及实际履约效果待核实。",
     "媒体于11月28日至29日报道尼泊尔拟就MCC输电及道路项目申请延长最多一年；内阁决定的具体日期未披露，延期仍须美方审议。"
   ],
   "summaryEn": [
+    "On 29 November the foreign minister said the government is considering investment-related legal reforms. The laws and provisions to be changed remain undisclosed and any ICT investment impact is unverified.",
+    "Nepal Telecom services resumed after a brief network disruption on 30 November. Media quoting the operator report an interruption of about 16 minutes; the final cause remains under investigation.",
     "WorldLink announced a conditional two-hour fault-resolution commitment: media report it applies to packages of 200 Mbps or above, with two days of service as compensation if the deadline is missed. Formal terms and actual performance remain to be verified.",
     "On 28–29 November, media reported that Nepal intends to seek up to a one-year extension for the MCC electricity transmission and road projects. The Cabinet decision date was not disclosed, and the extension remains subject to US review."
   ],
@@ -25,7 +29,32 @@
         {
           "category": "本国运营商最新动态",
           "categoryEn": "Operator developments",
-          "items": [],
+          "items": [
+            {
+              "id": "np-nepal-telecom-network-disruption-20261130",
+              "date": "2026-11-30",
+              "title": "Nepal Telecom网络短时故障后恢复，原因待进一步调查",
+              "titleEn": "Nepal Telecom restores service after brief network disruption; cause under review",
+              "badge": "运营商公告及媒体报道 · 服务连续性",
+              "badgeEn": "Operator notice and media reporting · service continuity",
+              "text": "NepaliTelecom于11月30日报道，Nepal Telecom公告确认当日上午网络系统出现突发技术故障，技术团队采取措施后服务恢复，并就用户受到的不便致歉；报道称语音、短信及数据用户受到影响。OnlineKhabar引述运营商助理发言人称，服务于当地时间10:47至11:03中断，约16分钟；初步排查指向传输与计费系统间的连接，但确切原因仍在调查。该媒体英文稿同时将事件称作周日早晨，与NepaliTelecom引用的11月30日运营商公告日期存在星期表述差异；具体影响范围、最终根因及持续时间仍须以运营商后续完整调查为准。",
+              "textEn": "NepaliTelecom reported on 30 November that Nepal Telecom's public notice acknowledged an unexpected network-system technical problem that morning, said its technical team took corrective measures and service resumed, and apologised for inconvenience. The publication reported impacts on voice, SMS and data users. OnlineKhabar quoted the operator's assistant spokesperson as saying services were interrupted from 10:47 to 11:03 local time, about 16 minutes; preliminary checks pointed to a connection between transmission and billing systems, but the exact cause remained under investigation. Its English article also calls the incident Sunday morning, creating a weekday discrepancy with the 30 November date in the operator notice cited by NepaliTelecom. The full impact, final root cause and duration require confirmation in the operator's follow-up investigation.",
+              "opportunity": "研判：短时中断暴露出服务连续性和故障恢复值得关注，但现有报道不足以确定故障设备或责任厂商，也不构成新采购。跟踪Nepal Telecom最终故障报告、受影响业务和地区、恢复时间、客户通知以及相关监管回应；若出现正式采购或改造公告，再核实范围、预算和供应商。",
+              "opportunityEn": "Analysis: the short disruption warrants attention to service continuity and recovery, but the reporting does not establish a failed component, responsible vendor or new procurement. Monitor Nepal Telecom's final incident report, affected services and locations, restoration timing, customer communications and regulatory response. Verify scope, budget and vendors only if a formal procurement or upgrade notice is published.",
+              "links": [
+                {
+                  "label": "NepaliTelecom：故障与运营商公告（11月30日）",
+                  "labelEn": "NepaliTelecom: disruption and operator notice (30 November)",
+                  "url": "https://www.nepalitelecom.com/2026/11/nepal-telecom-issues-statement-on-another-network-outage-disrupting-voice-data.html"
+                },
+                {
+                  "label": "OnlineKhabar：运营商发言人与初步排查（11月30日）",
+                  "labelEn": "OnlineKhabar: operator spokesperson and preliminary checks (30 November)",
+                  "url": "https://english.onlinekhabar.com/nepal-telecom-services-disrupted-for-16-minutes.html"
+                }
+              ]
+            }
+          ],
           "displayCategory": "运营商、数字能源与网络建设",
           "displayCategoryEn": "Operators, digital energy & network infrastructure"
         },
@@ -153,7 +182,32 @@
         {
           "category": "本国财团投资动态",
           "categoryEn": "Consortium investment",
-          "items": [],
+          "items": [
+            {
+              "id": "np-investment-legal-reform-minister-20261129",
+              "date": "2026-11-29",
+              "title": "外长称政府研究投资法律改革，具体条款尚待公布",
+              "titleEn": "Foreign minister says investment-law reforms are under consideration; details remain pending",
+              "badge": "外长公开表态 · 法律改革研究阶段",
+              "badgeEn": "Foreign minister's public remarks · legal reform under consideration",
+              "text": "OnlineKhabar报道，外交部长Shishir Khanal于11月29日在加德满都第六选区与居民交流时表示，政府正研究法律和监管调整，以改善产业、商业与投资环境；报道说拟修改的法律及便利措施将在未来数周公布。另一家媒体转述的时间说法不同，具体公布及立法时间尚不确定；现有报道未列明将修改的法律、条文或对电信和ICT外资的直接影响。作为此前背景，Radio Nepal报道，总理及部长会议办公室在11月27日公布的工作进展中称，国家电信政策草案仍在修改，旨在便利外国科技企业审批的特别投资政策仍在研究；这两项属于前期进展，不代表本期出台新规。",
+              "textEn": "OnlineKhabar reported that Foreign Minister Shishir Khanal told residents of Kathmandu constituency 6 on 29 November that the government was considering legal and regulatory changes to improve conditions for industry, business and investment. It reported that the laws and facilitation measures under consideration would be announced in the coming weeks. Another outlet gave a different timeframe, so the publication and legislative schedule remain uncertain; the reports do not identify the laws, provisions or direct effects on telecom and ICT foreign investment. As earlier background, Radio Nepal reported that the Office of the Prime Minister and Council of Ministers' progress update released on 27 November said the draft national telecommunications policy remained under revision and a special policy to facilitate approvals for foreign technology firms was under study. These are previous-period developments, not new rules enacted in this issue.",
+              "opportunity": "研判：投资便利是政府表态方向，尚不能推断审批已简化或特定ICT投资项目获批。应追踪议会、主管部门和政府公报中正式提案、拟修改条文、审批范围及生效日期，并核实外资科技企业政策是否形成正式文件；在此之前，不把意向视为已生效法规或设备采购。",
+              "opportunityEn": "Analysis: investment facilitation is a stated government objective, not evidence that approvals have been simplified or a particular ICT investment approved. Track formal proposals, proposed provisions, approval scope and effective dates through Parliament, responsible ministries and the government gazette, and check whether a formal foreign-tech policy is published. These intentions do not establish an effective rule or equipment procurement.",
+              "links": [
+                {
+                  "label": "OnlineKhabar：外长谈投资法律改革（11月29日）",
+                  "labelEn": "OnlineKhabar: foreign minister on investment-law reform (29 November)",
+                  "url": "https://english.onlinekhabar.com/govt-focused-on-legal-reforms-to-create-investment-friendly-environment-minister-khanal.html"
+                },
+                {
+                  "label": "Radio Nepal：总理办公室前期政策进展报道（11月28日，回顾截至11月27日）",
+                  "labelEn": "Radio Nepal: earlier PMO policy progress (28 November report, covering through 27 November)",
+                  "url": "https://radionepalonline.com/en/2026/11/28/439345.html"
+                }
+              ]
+            }
+          ],
           "displayCategory": "投资与产业资本",
           "displayCategoryEn": "Investment & industry capital"
         },
@@ -168,11 +222,11 @@
     }
   },
   "stats": {
-    "news": 2,
-    "opportunities": 2,
+    "news": 4,
+    "opportunities": 4,
     "telegram": 0,
     "countryCounts": {
-      "np": 2
+      "np": 4
     }
   }
 }
