@@ -1,66 +1,12 @@
 {
-  "status": "pending_codex_review",
-  "statusEn": "Pending Codex review",
-  "generatedAt": "2026-11-30T02:28:04.063701+00:00",
+  "status": "clear",
+  "statusEn": "Clear after Codex review",
+  "generatedAt": "2026-11-30T18:46:39Z",
   "reviewDate": "2026-11-30",
   "sourceCandidateGeneratedAt": "2026-11-30T02:27:45.433473+00:00",
   "model": "deepseek-flash",
-  "note": "DeepSeek 已读取可访问的公开网页正文，生成中英文摘要和条件性影响分析。内容未经 Codex 人工式审校，日期由来源链接推定，不能视为独立事实核验；不计入已核验新闻或商机。",
-  "noteEn": "DeepSeek read accessible public webpage text and generated bilingual summaries and conditional analysis. This is not Codex editorial review or independent fact verification. Dates are inferred from source URLs; entries are excluded from reviewed-news and opportunity counts.",
-  "usage": {
-    "prompt_tokens": 6631,
-    "completion_tokens": 1298,
-    "total_tokens": 7929,
-    "prompt_tokens_details": {
-      "cached_tokens": 384
-    },
-    "prompt_cache_hit_tokens": 384,
-    "prompt_cache_miss_tokens": 6247
-  },
-  "items": [
-    {
-      "id": "c4e7bf7a3b02a6756d6c",
-      "date": "2026-11-29",
-      "url": "https://radionepalonline.com/en/2026/11/29/439406.html",
-      "sourceId": "np-radio-nepal",
-      "sourceName": "Radio Nepal public broadcaster",
-      "sourceTier": "T1",
-      "title": "外长卡纳尔：政府着力推进法律改革以吸引投资",
-      "titleEn": "Govt focusing on legal reform to attract investment: Minister Khanal",
-      "section": "投资与产业资本",
-      "sectionEn": "Investment & industry capital",
-      "status": "DeepSeek 正文分析 · 待 Codex 核验",
-      "statusEn": "DeepSeek article analysis · pending Codex review",
-      "summary": "据Radio Nepal报道，外交部长希西尔·卡纳尔在托卡市镇第1区与选民会面时表示，政府将营造投资友好环境作为优先事项，并称部分与投资相关的法律将在数日内修订。卡纳尔称，在法律条款变得便利之前，难以建立有利于投资的环境，并强调就业创造和经济活动在很大程度上取决于投资。他还表示优先推动加德满都第6选区的发展项目，包括桑格拉科拉走廊；关于总理巴伦德拉·沙阿访华的时间，他表示尚未确定，但外交部一直在为高层访问做准备。以上均为部长表态，报道未给出具体法律名称或修订内容。",
-      "summaryEn": "Radio Nepal reported that Foreign Minister Shisir Khanal, speaking to voters in Tokha Municipality-1, said creating an investment-friendly environment is a government priority and that some investment-related laws are being amended within days. Khanal said a conducive investment environment is difficult to build until legal provisions are made convenient, stressing that employment creation and economic activity largely depend on investment. He also cited priority for development projects in Kathmandu constituency-6, including the Sangla Khola corridor, and said the timing of Prime Minister Balendra Shah's China visit is not confirmed, while the Foreign Ministry continues preparations for high-level visits. These are ministerial statements; the report names no specific laws or amendments.",
-      "analysis": "若部长所述的法律修订确实在数日内提交，可能降低外资在审批与合规方面的不确定性，但报道未指明涉及哪些法律、修订范围或生效时间，尚不能判断对电信、数字基础设施或ICT投资者的实际影响。对客户而言，短期可关注投资审批流程是否简化，但不宜据此调整投资决策。下一步应核验尼泊尔政府公报或议会文件，确认具体修订的法律条文、审议进度与生效日期，并区分部长的意向性表态与已完成的立法行动。",
-      "analysisEn": "If the minister's stated amendments are indeed introduced within days, they could reduce regulatory uncertainty for foreign investors, but the report does not identify which laws are involved, the scope of changes, or effective dates, so the practical impact on telecom, digital infrastructure or ICT investors cannot yet be assessed. For customers, the near-term signal is possible simplification of investment approval processes, but investment decisions should not rest on this alone. Next verification: check Nepal's government gazette or parliamentary records for the specific amended provisions, review status and effective dates, and distinguish the minister's stated intent from completed legislative action.",
-      "sourceSha256": "355dc9b58d78bf1b8cb9699305a100df973433e37c6b6178668f9469f27d9eb9",
-      "sourceTextChars": 991,
-      "dateBasis": "URL-derived; event date requires review",
-      "evidenceId": "c4e7bf7a3b02a6756d6c:1"
-    },
-    {
-      "id": "fa783abf289f8608b031",
-      "date": "2026-11-28",
-      "url": "https://radionepalonline.com/en/2026/11/28/439348.html",
-      "sourceId": "np-radio-nepal",
-      "sourceName": "Radio Nepal public broadcaster",
-      "sourceTier": "T1",
-      "title": "阿联酋承诺2500万美元用于灾后恢复，博特科西洪灾援助总额达3500万美元",
-      "titleEn": "UAE pledges $25M for post-disaster recovery, bringing total Bhotekoshi flood aid to $35M",
-      "section": "对外关系与市场影响",
-      "sectionEn": "External relations & market impact",
-      "status": "DeepSeek 正文分析 · 待 Codex 核验",
-      "statusEn": "DeepSeek article analysis · pending Codex review",
-      "summary": "据Radio Nepal报道，阿联酋驻加德满都大使馆举行庆祝阿联酋建国55周年招待会，副总统拉姆·萨哈亚·普拉萨德·亚达夫作为主宾出席。阿联酋驻尼泊尔大使阿卜杜拉·阿勒沙姆西表示，阿联酋承诺提供2500万美元支持恢复与重建工作，此前已提供1000万美元紧急人道援助并派出五架飞机运送约220吨救援物资，使洪灾援助总额达到3500万美元。大使还表示希望在水利、可持续发展、可再生能源、旅游、基础设施和人力资源开发等领域扩大合作，并提到2026年联合国水会议。上述金额与承诺均为大使在招待会上的表述。",
-      "summaryEn": "Radio Nepal reported that the UAE Embassy in Kathmandu held a reception marking the UAE's 55th anniversary, with Vice President Ram Sahaya Prasad Yadav as chief guest. UAE Ambassador to Nepal Abdulla Al Shamsi said the UAE pledged $25 million to support recovery and rehabilitation, in addition to $10 million in urgent humanitarian assistance and five aircraft carrying about 220 tons of relief supplies, bringing total flood support to $35 million. The ambassador also cited interest in expanding cooperation in water, sustainable development, renewable energy, tourism, infrastructure and human resource development, and referred to the 2026 UN Water Conference. The amounts and pledges are as stated by the ambassador at the reception.",
-      "analysis": "若该2500万美元承诺如期落实，可能为博特科西洪灾后的重建提供资金，但报道未说明资金用途、执行渠道、时间表或是否涉及通信基础设施，因此不能推断其对电信网络恢复的具体作用。对客户而言，潜在影响在于灾后重建相关采购与服务需求可能增加，但目前仅为外交表态。下一步应核验阿联酋使馆或尼泊尔财政部公布的援助协议文本、资金到位记录及项目清单，并注意区分已交付的紧急物资与尚未执行的恢复承诺。",
-      "analysisEn": "If the $25 million pledge materializes as stated, it could fund post-flood reconstruction, but the report does not specify the funds' use, delivery channels, timeline or any link to communications infrastructure, so no specific effect on telecom network recovery can be inferred. For customers, the potential implication is increased demand tied to reconstruction procurement and services, but this remains a diplomatic statement. Next verification: check the UAE Embassy or Nepal's Finance Ministry for aid agreement texts, disbursement records and project lists, and distinguish already-delivered emergency supplies from unimplemented recovery pledges.",
-      "sourceSha256": "acd09c6112dbcb001ff5499e522d2fed41e0818963f2c73f06c1e06962ecbdb5",
-      "sourceTextChars": 1827,
-      "dateBasis": "URL-derived; event date requires review",
-      "evidenceId": "fa783abf289f8608b031:2"
-    }
-  ]
+  "note": "两条候选已核验：外长投资改革表态按多源报道纳入；阿联酋援助原文当前404，已查阅该原文完整缓存，所述援助承诺此前已有报道，未作为新ICT事件计入。",
+  "noteEn": "Both candidates were reviewed: the foreign minister's reform remarks were added with multiple reports; the UAE aid source currently returns 404, so its full cached original was checked, and the previously reported pledge was not counted as a new ICT event.",
+  "usage": null,
+  "items": []
 }
