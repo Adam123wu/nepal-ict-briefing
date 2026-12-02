@@ -87,8 +87,8 @@
                 "badgeEn": "Sector-media reporting · regional network migration",
                 "text": "NepaliTelecom于11月30日报道，Ncell当天已关闭加德满都、拉利特布尔和巴克塔普尔三个谷地地区的3G网络，作为全国分阶段退网的一部分；报道还称全国已关闭1,517个3G站点，并称公司计划于12月17日前完成全国退网。这些为媒体报道及转述，地区关停范围和站点数量尚未由本简报独立实测，12月17日是计划目标而非已完成结果。Ncell公开指引称用户可将3G SIM免费更换为4G SIM，并在兼容设备上使用VoLTE；具体覆盖与业务体验需以运营商地区通知和用户设备条件为准。",
                 "textEn": "NepaliTelecom reported on 30 November that Ncell had switched off its 3G network that day in the Kathmandu Valley districts of Kathmandu, Lalitpur and Bhaktapur as part of its phased national retirement. It also reported 1,517 3G sites switched off nationwide and a company target of completing the phase-out by 17 December. These are media reports and attributions: the geographic scope and site count have not been independently tested for this briefing, and 17 December is a target, not a completed nationwide outcome. Ncell's public guidance offers free replacement of 3G SIMs with 4G SIMs and VoLTE on compatible devices. Actual coverage and service depend on the operator's local notices and customer devices.",
-                "opportunity": "研判：谷地退网报道为运营商网络迁移提供了新一期进度线索。应核对Ncell地区关停公告、SIM及VoLTE兼容性、4G容量与服务质量，以及依赖3G的企业终端迁移安排；退网本身不构成已确认的设备采购、供应商参与或授标。",
-                "opportunityEn": "Analysis: the reported valley shutdown provides a current-period progress signal for the operator's network migration. Check Ncell's local notices, SIM and VoLTE compatibility, 4G capacity and service quality, and migration arrangements for enterprise devices relying on 3G. The phase-out itself does not establish equipment procurement, supplier participation or an award.",
+                "opportunity": "研判：谷地退网报道为运营商网络迁移提供了新一期进度线索。应核对Ncell地区关停公告、1,517站点口径和12月17日目标的实际进展，并检查SIM与VoLTE兼容性、4G服务质量及依赖3G的企业终端迁移安排；退网本身不构成已确认的设备采购、供应商参与或授标。",
+                "opportunityEn": "Analysis: the reported valley shutdown provides a current-period progress signal for the operator's network migration. Check Ncell's local notices, the basis of the 1,517-site figure and actual progress against the 17 December target, as well as SIM and VoLTE compatibility, 4G service quality and migration of enterprise devices relying on 3G. The phase-out itself does not establish equipment procurement, supplier participation or an award.",
                 "links": [
                   {
                     "label": "NepaliTelecom：加德满都谷地3G退网报道（11月30日）",
@@ -373,8 +373,8 @@
                   "badgeEn": "Sector-media reporting · regional network migration",
                   "text": "NepaliTelecom于11月30日报道，Ncell当天已关闭加德满都、拉利特布尔和巴克塔普尔三个谷地地区的3G网络，作为全国分阶段退网的一部分；报道还称全国已关闭1,517个3G站点，并称公司计划于12月17日前完成全国退网。这些为媒体报道及转述，地区关停范围和站点数量尚未由本简报独立实测，12月17日是计划目标而非已完成结果。Ncell公开指引称用户可将3G SIM免费更换为4G SIM，并在兼容设备上使用VoLTE；具体覆盖与业务体验需以运营商地区通知和用户设备条件为准。",
                   "textEn": "NepaliTelecom reported on 30 November that Ncell had switched off its 3G network that day in the Kathmandu Valley districts of Kathmandu, Lalitpur and Bhaktapur as part of its phased national retirement. It also reported 1,517 3G sites switched off nationwide and a company target of completing the phase-out by 17 December. These are media reports and attributions: the geographic scope and site count have not been independently tested for this briefing, and 17 December is a target, not a completed nationwide outcome. Ncell's public guidance offers free replacement of 3G SIMs with 4G SIMs and VoLTE on compatible devices. Actual coverage and service depend on the operator's local notices and customer devices.",
-                  "opportunity": "研判：谷地退网报道为运营商网络迁移提供了新一期进度线索。应核对Ncell地区关停公告、SIM及VoLTE兼容性、4G容量与服务质量，以及依赖3G的企业终端迁移安排；退网本身不构成已确认的设备采购、供应商参与或授标。",
-                  "opportunityEn": "Analysis: the reported valley shutdown provides a current-period progress signal for the operator's network migration. Check Ncell's local notices, SIM and VoLTE compatibility, 4G capacity and service quality, and migration arrangements for enterprise devices relying on 3G. The phase-out itself does not establish equipment procurement, supplier participation or an award.",
+                  "opportunity": "研判：谷地退网报道为运营商网络迁移提供了新一期进度线索。应核对Ncell地区关停公告、1,517站点口径和12月17日目标的实际进展，并检查SIM与VoLTE兼容性、4G服务质量及依赖3G的企业终端迁移安排；退网本身不构成已确认的设备采购、供应商参与或授标。",
+                  "opportunityEn": "Analysis: the reported valley shutdown provides a current-period progress signal for the operator's network migration. Check Ncell's local notices, the basis of the 1,517-site figure and actual progress against the 17 December target, as well as SIM and VoLTE compatibility, 4G service quality and migration of enterprise devices relying on 3G. The phase-out itself does not establish equipment procurement, supplier participation or an award.",
                   "links": [
                     {
                       "label": "NepaliTelecom：加德满都谷地3G退网报道（11月30日）",
@@ -6302,85 +6302,31 @@
     "coverageGapEn": "No Nepal Telegram channels verified through official websites yet."
   },
   "editorial": {
-    "lastCodexReviewDate": "2026-11-30",
-    "lastCodexReviewAt": "2026-11-30T18:46:39Z",
-    "lastCodexCommit": "4fbdf6d438c8c09249e6d2e713f71bdd523a23c9",
-    "lastCandidateGeneratedAt": "2026-11-30T02:27:45.433473+00:00",
+    "lastCodexReviewDate": "2026-12-02",
+    "lastCodexReviewAt": "2026-12-02T18:44:17Z",
+    "lastCodexCommit": "ce7b5063b9846f33bcfafc8362c1043034b632a8",
+    "lastCandidateGeneratedAt": "2026-12-02T16:35:08.991118+00:00",
     "lastFallbackDate": "2026-12-02",
     "lastFallbackAt": "2026-12-02T16:48:28.081348+00:00",
-    "fallbackStatus": "pending_codex_review",
-    "fallbackStatusEn": "Pending Codex review",
-    "note": "DeepSeek 自动正文分析更新 2 条；Codex 正式审校日期保持不变。",
-    "noteEn": "DeepSeek refreshed 2 automatic article analyses; the Codex review date is unchanged.",
+    "fallbackStatus": "not-needed",
+    "fallbackStatusEn": "Not needed after Codex review",
+    "note": "已核验Ncell谷地退网报道和CIAA历史光纤合同起诉通报，处置兜底候选。",
+    "noteEn": "Reviewed reporting on Ncell's valley 3G shutdown and CIAA charges concerning historical fibre contracts, and resolved fallback candidates.",
     "lastTargetedReviewDate": "2026-09-30",
     "lastTargetedReviewAt": "2026-09-30T18:10:58Z",
     "targetedReviewScope": "Four requested operator topics: fibre and 4G merged into one NTA release; one attributed Ncell tax disclosure; one prior-period tourism partnership excluded from current counts. Original NTA tables checked; underlying Ncell tax statement remains unavailable. Not an exhaustive daily review."
   },
   "fallback": {
-    "status": "pending_codex_review",
-    "statusEn": "Pending Codex review",
-    "generatedAt": "2026-12-02T16:48:28.081348+00:00",
+    "status": "clear",
+    "statusEn": "Clear after Codex review",
+    "generatedAt": "2026-12-02T18:44:17Z",
     "reviewDate": "2026-12-02",
     "sourceCandidateGeneratedAt": "2026-12-02T16:35:08.991118+00:00",
     "model": "deepseek-flash",
-    "note": "DeepSeek 已读取可访问的公开网页正文，生成中英文摘要和条件性影响分析。内容未经 Codex 人工式审校，日期由来源链接推定，不能视为独立事实核验；不计入已核验新闻或商机。",
-    "noteEn": "DeepSeek read accessible public webpage text and generated bilingual summaries and conditional analysis. This is not Codex editorial review or independent fact verification. Dates are inferred from source URLs; entries are excluded from reviewed-news and opportunity counts.",
-    "usage": {
-      "prompt_tokens": 5032,
-      "completion_tokens": 1324,
-      "total_tokens": 6356,
-      "prompt_tokens_details": {
-        "cached_tokens": 384
-      },
-      "prompt_cache_hit_tokens": 384,
-      "prompt_cache_miss_tokens": 4648
-    },
-    "items": [
-      {
-        "id": "6f07791cd5b77035a340",
-        "date": "2026-12-02",
-        "url": "https://radionepalonline.com/en/2026/12/02/439512.html",
-        "sourceId": "np-radio-nepal",
-        "sourceName": "Radio Nepal public broadcaster",
-        "sourceTier": "T1",
-        "title": "财政部长瓦格尔呼吁投资生产与出口导向型产业",
-        "titleEn": "Finance Minister Wagle Calls for Investment in Production and Export-Oriented Industries",
-        "section": "投资与产业资本",
-        "sectionEn": "Investment & industry capital",
-        "status": "DeepSeek 正文分析 · 待 Codex 核验",
-        "statusEn": "DeepSeek article analysis · pending Codex review",
-        "summary": "据Radio Nepal报道，财政部长斯瓦尼姆·瓦格尔博士在尼泊尔经济记者协会成立30周年活动上，呼吁私营部门将投资转向生产型产业和出口导向型企业。他称本届政府上任时经济长期停滞，私营部门信心疲弱、生产性投资不足，并将国际冲突、能源危机、供应链中断以及拉苏瓦和波提科西河灾害列为复杂化复苏的因素。他表示政府正采取即时救助、经济复苏和长期结构改革三管齐下的方针，并称本财年预算在28项法律中引入改革，政府还在探索发展基金和国际债券发行等替代性发展融资方式。瓦格尔强调需持续政策改革、及时落实和与利益相关方磋商以改善投资环境。",
-        "summaryEn": "Radio Nepal reported that Finance Minister Dr Swarnim Wagle, speaking at an event marking the 30th anniversary of the Society of Economic Journalists-Nepal, urged the private sector to shift investment toward productive and export-oriented industries. He said the economy faced prolonged stagnation when the current government took office, citing weak private sector confidence, insufficient productive investment and under-capacity industries, and named international conflicts, energy crises, supply chain disruptions and the disasters in Rasuwa and along the Bhotekoshi River as factors complicating recovery. He described a three-pronged approach of immediate relief, economic recovery and long-term structural reform, said the current fiscal year budget introduced reforms in 28 laws, and said the government is exploring alternative development financing including development funds and international bond issuance. Wagle stressed sustained policy reform, timely implementation and stakeholder consultation to improve the investment climate.",
-        "analysis": "若上述表态转化为具体规则，生产型和出口导向型企业可能获得更有利的融资与营商环境，进而影响其数字化和产能投资决策。但目前报道仅呈现部长讲话，未见具体税收、信贷或外资措施文本，28项法律改革的内容、发展基金和国际债券的规模与时间表均未披露。下一步应核实财政部及工业部是否发布相关法案修订文本或融资机制细则，并比对预算文件确认已落实与仅宣布的内容。证据缺口包括具体激励额度、适用行业清单及执行时间。",
-        "analysisEn": "If these statements translate into concrete rules, productive and export-oriented firms could see improved financing and business conditions, which may shape their digital and capacity investment decisions. However, the report only conveys the minister's speech; no specific tax, credit or foreign investment measures are detailed, and the content of the 28 law reforms, plus the scale and timeline of development funds and international bond issuance, remain undisclosed. The next verification step is to check whether the Finance and Industry ministries publish draft legal amendments or financing mechanism details, and compare them with budget documents to separate implemented measures from announcements. Evidence gaps include incentive amounts, covered industry lists and implementation timing.",
-        "sourceSha256": "0d9753f3afaa622b27d4d3a8438a2382490c872a71d0c8e79c2cd15fd6fe6212",
-        "sourceTextChars": 2466,
-        "dateBasis": "URL-derived; event date requires review",
-        "evidenceId": "6f07791cd5b77035a340:5"
-      },
-      {
-        "id": "8eeca90112dbf1162406",
-        "date": "2026-12-02",
-        "url": "https://radionepalonline.com/en/2026/12/02/439541.html",
-        "sourceId": "np-radio-nepal",
-        "sourceName": "Radio Nepal public broadcaster",
-        "sourceTier": "T1",
-        "title": "德国驻尼泊尔大使拜会外交部长卡纳尔",
-        "titleEn": "German Ambassador to Nepal calls on Foreign Minister Khanal",
-        "section": "对外关系与市场影响",
-        "sectionEn": "External relations & market impact",
-        "status": "DeepSeek 正文分析 · 待 Codex 核验",
-        "statusEn": "DeepSeek article analysis · pending Codex review",
-        "summary": "据Radio Nepal报道，外交部长希希尔·卡纳尔在部内会见到访的德国驻尼泊尔大使乌多·欧根·福尔茨，双方就进一步加强尼德在互利领域的双边合作交换意见。同日，驻南亚的英国大使、使团团长及代表也联合拜会卡纳尔，讨论加强尼英关系，以及贸易、投资、技术、旅游、气候行动、能源、互联互通和人文交流等领域合作。卡纳尔对英国持续的发展伙伴关系表示赞赏，英方外交、联邦和发展事务办公室主任劳尔·博菲斯重申英国继续支持尼泊尔发展，双方还讨论了前英国廓尔喀士兵相关事宜。",
-        "summaryEn": "Radio Nepal reported that Foreign Minister Shisir Khanal received German Ambassador to Nepal Udo Eugen Volz at the ministry, with the two sides exchanging views on further strengthening Nepal-Germany bilateral cooperation in mutually beneficial areas. On the same day, British ambassadors, heads of mission and representatives based in South Asia jointly called on Khanal to discuss strengthening Nepal-UK relations and cooperation in trade, investment, technology, tourism, climate action, energy, connectivity and people-to-people ties. Khanal appreciated the UK's continued development partnership, while Laure Beaufils, director at the UK Foreign, Commonwealth and Development Office, reaffirmed British support for Nepal's development; matters concerning former British Gurkhas were also discussed.",
-        "analysis": "若后续有具体成果，技术、互联互通和投资领域的合作议题可能影响尼泊尔数字基础设施和外资环境，但本次报道仅为礼节性会晤，未提及任何项目、资金或协议。技术合作是否涉及ICT尚无信息支撑，不应据此推断数字领域安排。下一步应核实尼泊尔外交部会后声明或德、英使馆发布的联合成果清单，确认是否签署备忘录或设定工作组。证据缺口包括会谈具体议题清单、后续时间表以及是否有企业或机构参与。",
-        "analysisEn": "If concrete outcomes follow, cooperation topics in technology, connectivity and investment could affect Nepal's digital infrastructure and foreign investment climate, but this report covers only courtesy calls with no projects, funding or agreements mentioned. There is no information supporting whether technology cooperation involves ICT, so no digital arrangement should be inferred. The next verification step is to check Nepal's foreign ministry readouts or joint outcome lists from the German and UK embassies to confirm whether memoranda were signed or working groups set. Evidence gaps include the specific agenda, follow-up timelines and whether firms or agencies are involved.",
-        "sourceSha256": "f1a5cf8e04948c62b5f04e83b67195dc014a25edf2ab93feccaef106ed716833",
-        "sourceTextChars": 1225,
-        "dateBasis": "URL-derived; event date requires review",
-        "evidenceId": "8eeca90112dbf1162406:0"
-      }
-    ]
+    "note": "已核查两条原文：财长讲话是一般投资呼吁，未披露本期新ICT措施；德使节礼节拜会及另一次英国使节会谈未公布具体ICT项目或人事任命，均不作为独立新闻计数。后者通过Radio Nepal公开文章接口读取。",
+    "noteEn": "Both original articles were reviewed: the finance minister's remarks were a general investment appeal without a new ICT measure, while the German courtesy call and separate UK representatives' meeting disclosed no specific ICT project or appointment. Neither was counted as a new event. The second original was read through Radio Nepal's public article API.",
+    "usage": null,
+    "items": []
   },
   "policyTracker": {
     "version": 1,
