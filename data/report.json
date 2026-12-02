@@ -1,20 +1,24 @@
 {
   "issue": "W49-50",
-  "generated": "2026-11-30",
+  "generated": "2026-12-02",
   "windowStart": "2026-11-28",
   "windowEnd": "2026-12-11",
   "period": "2026年11月28日—12月11日 · 尼泊尔独立版",
   "periodEn": "28 November–11 December 2026 · Nepal edition",
   "sourceFile": "nepal-w49-50.html",
-  "status": "11月30日复核：Nepal Telecom发生短时网络故障后恢复，最终根因仍待调查；外长表示政府正研究投资法律改革，具体条款与落地时间待明确。WorldLink有条件报修承诺和MCC延期申请持续跟踪。",
-  "statusEn": "30 November review: Nepal Telecom services resumed after a brief network disruption; the final cause remains under investigation. The foreign minister says investment-law reforms are being considered, with details and implementation timing still to be established. WorldLink's conditional repair commitment and the MCC extension request remain under review.",
+  "status": "12月2日复核：媒体称Ncell已于11月30日关闭加德满都谷地三个地区的3G服务，全国退网仍为计划；Nepal Telecom短时网络故障的最终根因仍待调查。投资法律改革、WorldLink有条件报修承诺和MCC延期申请持续跟踪。",
+  "statusEn": "2 December review: media report that Ncell switched off 3G in three Kathmandu Valley districts on 30 November; nationwide shutdown remains planned. Nepal Telecom's final network-outage cause remains under investigation. Investment-law reform, WorldLink's conditional repair commitment and the MCC extension request remain under review.",
   "summary": [
+    "尼泊尔反腐委员会就历史光纤合同起诉Nepal Telecom前高管等7人；案件仍为检方指控，未见本案定罪结论。",
+    "媒体称Ncell于11月30日关闭加德满都谷地三个地区的3G服务；全国退网目标为12月17日，仍待运营商后续确认。",
     "外长11月29日表示政府正研究投资相关法律改革；拟修改法律及具体条款尚未公布，ICT投资影响待核实。",
     "Nepal Telecom于11月30日发生短时网络故障后恢复；媒体引述运营商称中断约16分钟，最终原因仍待调查。",
     "WorldLink推出有条件的两小时故障处理承诺：媒体报道适用于200 Mbps及以上套餐，未按时解决可补偿两天服务；正式条款及实际履约效果待核实。",
     "媒体于11月28日至29日报道尼泊尔拟就MCC输电及道路项目申请延长最多一年；内阁决定的具体日期未披露，延期仍须美方审议。"
   ],
   "summaryEn": [
+    "Nepal's anti-corruption commission has filed charges against seven individuals including a former Nepal Telecom executive over a historical optical-fibre contract; the allegations do not establish a conviction in this case.",
+    "Media report that Ncell switched off 3G in three Kathmandu Valley districts on 30 November. Nationwide completion is targeted for 17 December and remains to be confirmed by the operator.",
     "On 29 November the foreign minister said the government is considering investment-related legal reforms. The laws and provisions to be changed remain undisclosed and any ICT investment impact is unverified.",
     "Nepal Telecom services resumed after a brief network disruption on 30 November. Media quoting the operator report an interruption of about 16 minutes; the final cause remains under investigation.",
     "WorldLink announced a conditional two-hour fault-resolution commitment: media report it applies to packages of 200 Mbps or above, with two days of service as compensation if the deadline is missed. Formal terms and actual performance remain to be verified.",
@@ -30,6 +34,30 @@
           "category": "本国运营商最新动态",
           "categoryEn": "Operator developments",
           "items": [
+            {
+              "id": "np-ncell-kathmandu-3g-shutdown-20261130",
+              "date": "2026-11-30",
+              "title": "媒体：Ncell关闭加德满都谷地3G，全国退网仍在推进",
+              "titleEn": "Media: Ncell switches off Kathmandu Valley 3G as nationwide phase-out continues",
+              "badge": "行业媒体报道 · 地区网络迁移",
+              "badgeEn": "Sector-media reporting · regional network migration",
+              "text": "NepaliTelecom于11月30日报道，Ncell当天已关闭加德满都、拉利特布尔和巴克塔普尔三个谷地地区的3G网络，作为全国分阶段退网的一部分；报道还称全国已关闭1,517个3G站点，并称公司计划于12月17日前完成全国退网。这些为媒体报道及转述，地区关停范围和站点数量尚未由本简报独立实测，12月17日是计划目标而非已完成结果。Ncell公开指引称用户可将3G SIM免费更换为4G SIM，并在兼容设备上使用VoLTE；具体覆盖与业务体验需以运营商地区通知和用户设备条件为准。",
+              "textEn": "NepaliTelecom reported on 30 November that Ncell had switched off its 3G network that day in the Kathmandu Valley districts of Kathmandu, Lalitpur and Bhaktapur as part of its phased national retirement. It also reported 1,517 3G sites switched off nationwide and a company target of completing the phase-out by 17 December. These are media reports and attributions: the geographic scope and site count have not been independently tested for this briefing, and 17 December is a target, not a completed nationwide outcome. Ncell's public guidance offers free replacement of 3G SIMs with 4G SIMs and VoLTE on compatible devices. Actual coverage and service depend on the operator's local notices and customer devices.",
+              "opportunity": "研判：谷地退网报道为运营商网络迁移提供了新一期进度线索。应核对Ncell地区关停公告、SIM及VoLTE兼容性、4G容量与服务质量，以及依赖3G的企业终端迁移安排；退网本身不构成已确认的设备采购、供应商参与或授标。",
+              "opportunityEn": "Analysis: the reported valley shutdown provides a current-period progress signal for the operator's network migration. Check Ncell's local notices, SIM and VoLTE compatibility, 4G capacity and service quality, and migration arrangements for enterprise devices relying on 3G. The phase-out itself does not establish equipment procurement, supplier participation or an award.",
+              "links": [
+                {
+                  "label": "NepaliTelecom：加德满都谷地3G退网报道（11月30日）",
+                  "labelEn": "NepaliTelecom: Kathmandu Valley 3G shutdown report (30 November)",
+                  "url": "https://www.nepalitelecom.com/2026/11/ncell-shuts-down-3g-in-kathmandu-valley.html"
+                },
+                {
+                  "label": "Ncell：3G退网与VoLTE用户指引",
+                  "labelEn": "Ncell: 3G shutdown and VoLTE customer guidance",
+                  "url": "https://www.ncell.com.np/en/ncell-shutting-down-3g"
+                }
+              ]
+            },
             {
               "id": "np-nepal-telecom-network-disruption-20261130",
               "date": "2026-11-30",
@@ -61,7 +89,32 @@
         {
           "category": "本国部委最新动态",
           "categoryEn": "Ministry and regulator developments",
-          "items": [],
+          "items": [
+            {
+              "id": "np-ciaa-ntc-fibre-charges-20261130",
+              "date": "2026-11-30",
+              "title": "反腐委员会就历史光纤合同起诉Nepal Telecom前高管等7人",
+              "titleEn": "Anti-corruption commission charges seven individuals over historical Nepal Telecom fibre contracts",
+              "badge": "CIAA官方通报 · 起诉阶段",
+              "badgeEn": "CIAA official statement · charges filed",
+              "text": "尼泊尔反腐委员会（CIAA）11月30日通报称，已就Nepal Telecom历史光纤铺设合同向特别法院起诉7名个人，包括前董事总经理Sunil Poudel。委员会指控相关人员在旧项目两包合同处理中造成1,842.3万尼泊尔卢比公共财产损失，并涉及1,000万卢比贿赂，提出相应追偿及处罚请求。官方通报所述合同涉及2022年与Hengtong签署的历史项目；该公司并非通报所列7名个人被告。以上金额和行为均属CIAA指控及请求，起诉不等于法院定罪，本案结果有待司法程序。",
+              "textEn": "Nepal's Commission for the Investigation of Abuse of Authority (CIAA) said on 30 November that it filed charges in the Special Court against seven individuals, including former Nepal Telecom managing director Sunil Poudel, over historical optical-fibre contracts. The commission alleges public-property losses of NPR 18.423 million and a bribe of NPR 10 million in the handling of two project packages, and seeks recovery and penalties. Its statement identifies a historical contract signed with Hengtong in 2022; the company is not among the seven individual defendants named in the statement. The amounts and conduct are allegations and prosecutorial claims, not a conviction; the outcome remains subject to judicial proceedings.",
+              "opportunity": "研判：案件涉及历史采购治理和合同执行，值得关注法院后续程序及Nepal Telecom采购内控、投标保证与合同审批安排。公开起诉不构成本期新招标或授标，也不能推断法院对任何被告或公司的责任认定。",
+              "opportunityEn": "Analysis: the case concerns historical procurement governance and contract execution. Monitor court proceedings and Nepal Telecom's procurement controls, bid-security and contract approval practices. The filing does not establish a new tender or award, or a court finding of liability against any defendant or company.",
+              "links": [
+                {
+                  "label": "CIAA：起诉通报与原始文件（11月30日）",
+                  "labelEn": "CIAA: charging statement and original documents (30 November)",
+                  "url": "https://www.ciaa.gov.np/resources/press-releases/4304"
+                },
+                {
+                  "label": "TechPana：起诉背景报道",
+                  "labelEn": "TechPana: background on the charges",
+                  "url": "https://techpana.com/ne/articles/acc-files-corruption-case-against-seven-including-ex-nepal-telecom-md-sunil-paudel-over-rs-284-million/"
+                }
+              ]
+            }
+          ],
           "displayCategory": "政府与监管动态",
           "displayCategoryEn": "Government & regulation"
         },
@@ -222,11 +275,11 @@
     }
   },
   "stats": {
-    "news": 4,
-    "opportunities": 4,
+    "news": 6,
+    "opportunities": 6,
     "telegram": 0,
     "countryCounts": {
-      "np": 4
+      "np": 6
     }
   }
 }
