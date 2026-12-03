@@ -44,15 +44,17 @@
   },
   "report": {
     "issue": "W49-50",
-    "generated": "2026-12-02",
+    "generated": "2026-12-03",
     "windowStart": "2026-11-28",
     "windowEnd": "2026-12-11",
     "period": "2026年11月28日—12月11日 · 尼泊尔独立版",
     "periodEn": "28 November–11 December 2026 · Nepal edition",
     "sourceFile": "nepal-w49-50.html",
-    "status": "12月2日复核：媒体称Ncell已于11月30日关闭加德满都谷地三个地区的3G服务，全国退网仍为计划；Nepal Telecom短时网络故障的最终根因仍待调查。投资法律改革、WorldLink有条件报修承诺和MCC延期申请持续跟踪。",
-    "statusEn": "2 December review: media report that Ncell switched off 3G in three Kathmandu Valley districts on 30 November; nationwide shutdown remains planned. Nepal Telecom's final network-outage cause remains under investigation. Investment-law reform, WorldLink's conditional repair commitment and the MCC extension request remain under review.",
+    "status": "12月3日复核：Ncell高管就2029年后牌照和资产处置的不确定性发声；Nepal Telecom故障出现后续报道，最终根因仍待核实。",
+    "statusEn": "3 December review: an Ncell executive discussed uncertainty over licensing and assets after 2029; follow-up reporting on Nepal Telecom's outage is available, but the final root cause remains unconfirmed.",
     "summary": [
+      "通信部长在残疾人日活动中呼吁关注AI与通信服务无障碍；媒体未报道具体新规、预算或采购。",
+      "Ncell高管称2029年后牌照及资产处置、2023年股权交易认可存在不确定，影响长期投资；这是公司立场，并非监管新决定。",
       "尼泊尔反腐委员会就历史光纤合同起诉Nepal Telecom前高管等7人；案件仍为检方指控，未见本案定罪结论。",
       "媒体称Ncell于11月30日关闭加德满都谷地三个地区的3G服务；全国退网目标为12月17日，仍待运营商后续确认。",
       "外长11月29日表示政府正研究投资相关法律改革；拟修改法律及具体条款尚未公布，ICT投资影响待核实。",
@@ -61,6 +63,8 @@
       "媒体于11月28日至29日报道尼泊尔拟就MCC输电及道路项目申请延长最多一年；内阁决定的具体日期未披露，延期仍须美方审议。"
     ],
     "summaryEn": [
+      "At a disability rights event, the communications minister called for accessible AI and communications services; the reporting disclosed no new regulation, budget or procurement.",
+      "An Ncell executive says uncertainty over licensing and assets after 2029 and recognition of its 2023 share transaction affects long-term investment; this is the company's position, not a new regulatory decision.",
       "Nepal's anti-corruption commission has filed charges against seven individuals including a former Nepal Telecom executive over a historical optical-fibre contract; the allegations do not establish a conviction in this case.",
       "Media report that Ncell switched off 3G in three Kathmandu Valley districts on 30 November. Nationwide completion is targeted for 17 December and remains to be confirmed by the operator.",
       "On 29 November the foreign minister said the government is considering investment-related legal reforms. The laws and provisions to be changed remain undisclosed and any ICT investment impact is unverified.",
@@ -78,6 +82,25 @@
             "category": "本国运营商最新动态",
             "categoryEn": "Operator developments",
             "items": [
+              {
+                "id": "np-ncell-licence-investment-position-20261203",
+                "date": "2026-12-03",
+                "title": "Ncell高管：牌照与股权不确定性影响长期投资",
+                "titleEn": "Ncell executive: licence and ownership uncertainty weighs on long-term investment",
+                "badge": "Ncell高管署名观点 · 非监管决定",
+                "badgeEn": "Ncell executive's authored position · not a regulatory decision",
+                "text": "Fiscal Nepal于12月3日转载Ncell首席企业与监管事务官Dilli Ram Shrestha的署名文章；来源为Arthaniti杂志，原始发表日期未注明。Shrestha表示，公司2029年后运营许可和资产如何处理缺乏明确安排，2023年主要股权交易的法律认可也尚不清晰；他认为这些不确定性影响长期规划和投资，并呼吁澄清适用法律及检讨牌照续期和行业收费。上述内容是Ncell高管立场，不是监管机构的新决定；文章本身不证明牌照已撤销、股权交易已获批准或资产将以某种方式处置。",
+                "textEn": "On 3 December Fiscal Nepal republished an article by Ncell Chief Corporate and Regulatory Affairs Officer Dilli Ram Shrestha, sourced from Arthaniti magazine; the original publication date is not stated. He says arrangements for the company's operating permission and assets after 2029 remain unclear, as does legal recognition of its major 2023 share transaction. In his view, the uncertainty affects long-term planning and investment; he calls for clarity on applicable laws and review of licence renewal and sector fees. These are the Ncell executive's positions, not a new regulatory decision. The article does not establish that the licence has been revoked, the share transaction approved, or assets destined for a particular outcome.",
+                "opportunity": "研判：运营商提出的长期确定性问题可能影响投资与网络规划，但不能据此推定资本开支调整或设备采购结果。应跟踪NTA与通信部正式文件、牌照和股权审批状态、法案审议及Ncell实际投资公告；核实明确项目与预算后再判断设备和服务机会。",
+                "opportunityEn": "Analysis: the operator's concerns about long-term certainty may matter to investment and network planning, but do not establish a capital-spending change or procurement outcome. Track formal NTA and ministry documents, licence and share-transaction status, legislative proceedings and Ncell's actual investment announcements; assess equipment and service opportunities only after project scope and budget are disclosed.",
+                "links": [
+                  {
+                    "label": "Fiscal Nepal：转载Ncell高管署名文章（12月3日）",
+                    "labelEn": "Fiscal Nepal: republished Ncell executive article (3 December)",
+                    "url": "https://www.fiscalnepal.com/2026/12/03/29126/investing-in-nepals-telecommunications-sector-is-becoming-increasingly-difficult/"
+                  }
+                ]
+              },
               {
                 "id": "np-ncell-kathmandu-3g-shutdown-20261130",
                 "date": "2026-11-30",
@@ -109,8 +132,8 @@
                 "titleEn": "Nepal Telecom restores service after brief network disruption; cause under review",
                 "badge": "运营商公告及媒体报道 · 服务连续性",
                 "badgeEn": "Operator notice and media reporting · service continuity",
-                "text": "NepaliTelecom于11月30日报道，Nepal Telecom公告确认当日上午网络系统出现突发技术故障，技术团队采取措施后服务恢复，并就用户受到的不便致歉；报道称语音、短信及数据用户受到影响。OnlineKhabar引述运营商助理发言人称，服务于当地时间10:47至11:03中断，约16分钟；初步排查指向传输与计费系统间的连接，但确切原因仍在调查。该媒体英文稿同时将事件称作周日早晨，与NepaliTelecom引用的11月30日运营商公告日期存在星期表述差异；具体影响范围、最终根因及持续时间仍须以运营商后续完整调查为准。",
-                "textEn": "NepaliTelecom reported on 30 November that Nepal Telecom's public notice acknowledged an unexpected network-system technical problem that morning, said its technical team took corrective measures and service resumed, and apologised for inconvenience. The publication reported impacts on voice, SMS and data users. OnlineKhabar quoted the operator's assistant spokesperson as saying services were interrupted from 10:47 to 11:03 local time, about 16 minutes; preliminary checks pointed to a connection between transmission and billing systems, but the exact cause remained under investigation. Its English article also calls the incident Sunday morning, creating a weekday discrepancy with the 30 November date in the operator notice cited by NepaliTelecom. The full impact, final root cause and duration require confirmation in the operator's follow-up investigation.",
+                "text": "NepaliTelecom于11月30日报道，Nepal Telecom公告确认当日上午网络系统出现突发技术故障，采取措施后服务恢复；报道称语音、短信及数据用户受到影响。OnlineKhabar此前引述运营商助理发言人称，服务于当地时间10:47至11:03中断约16分钟，初步排查指向传输与计费系统间连接；其英文稿将事件称为周日，与运营商公告日期的星期表述有差异。OnlineKhabar 12月2日后续报道引述Nepal Telecom发言人称计费系统数据库出现问题，并引述一名监管机构现场团队成员称服务器与存储间连接中断；这些是报道中的归属式说法，非公开完整事故调查结论。具体影响范围、最终根因及持续时间仍须以运营商后续完整调查为准。",
+                "textEn": "NepaliTelecom reported on 30 November that Nepal Telecom's public notice acknowledged an unexpected network-system problem that morning and said service resumed after corrective measures. The publication reported impacts on voice, SMS and data users. OnlineKhabar earlier quoted the assistant spokesperson as saying service was interrupted from 10:47 to 11:03 local time, about 16 minutes, with initial checks pointing to the transmission–billing connection; its English article called the event Sunday, differing in weekday from the date of the operator notice. In a 2 December follow-up, OnlineKhabar quoted a Nepal Telecom spokesperson saying there was a billing database problem and a member of the regulator's site team saying the connection between server and storage had been lost. These are attributed reported accounts, not a published complete investigation. Full impact, final root cause and duration still require confirmation in the operator's follow-up investigation.",
                 "opportunity": "研判：短时中断值得关注服务连续性和故障恢复。若最终确认传输与计费链路存在故障，可进一步核查跨系统监控、告警和冗余；目前不足以确认故障设备、责任厂商或新采购。跟踪运营商最终事故报告、受影响业务和地区、恢复时间及监管回应；若有正式改造或采购公告，再核实范围、预算和供应商。",
                 "opportunityEn": "Analysis: the short disruption warrants attention to service continuity and recovery. If the transmission–billing link is confirmed as the cause, cross-system monitoring, alarms and redundancy merit further review. Current reporting does not establish a failed component, responsible vendor or new procurement. Track the operator's final incident report, affected services and locations, restoration timing and regulatory response; verify scope, budget and suppliers if a formal upgrade or procurement notice appears.",
                 "links": [
@@ -123,6 +146,11 @@
                     "label": "OnlineKhabar：运营商发言人与初步排查（11月30日）",
                     "labelEn": "OnlineKhabar: operator spokesperson and preliminary checks (30 November)",
                     "url": "https://english.onlinekhabar.com/nepal-telecom-services-disrupted-for-16-minutes.html"
+                  },
+                  {
+                    "label": "OnlineKhabar：运营商与监管现场人员后续说法（12月2日）",
+                    "labelEn": "OnlineKhabar: follow-up accounts from operator and regulator team (2 December)",
+                    "url": "https://www.onlinekhabar.com/2026/12/2069554/telecoms-billing-system-is-crippling-the-network-causing-a-loss-of-10-billion-in-five-years"
                   }
                 ]
               }
@@ -134,6 +162,25 @@
             "category": "本国部委最新动态",
             "categoryEn": "Ministry and regulator developments",
             "items": [
+              {
+                "id": "np-minister-digital-accessibility-20261203",
+                "date": "2026-12-03",
+                "title": "通信部长呼吁在技术与通信服务中考虑无障碍",
+                "titleEn": "Communications minister calls for accessible technology and services",
+                "badge": "部长公开表态 · 非新规",
+                "badgeEn": "Minister's public remarks · not a new rule",
+                "text": "Artha Khabar报道，通信部长Bikram Timilsina于12月3日在加德满都国际残疾人日活动中强调，人工智能等新技术可能带来排斥，应关注无障碍技术和包容性政策；他还表示，信息技术与电信服务应考虑无障碍，并主张在开发之初纳入无障碍。Radio Nepal同日报道了部长在该活动中对残疾人权利的总体表态，但未提供上述ICT细节。报道未公布具体新规、预算、技术标准、项目或采购安排。",
+                "textEn": "Artha Khabar reported that Communications Minister Bikram Timilsina said at the International Day of Persons with Disabilities event in Kathmandu on 3 December that new technologies including AI can create exclusion, and called for accessible technology and inclusive policy. He also called for accessibility in information technology and telecommunications services from the outset of development. Radio Nepal separately reported his general remarks on disability rights at the same event but did not provide those ICT details. The reports disclose no specific new regulation, budget, technical standard, project or procurement.",
+                "opportunity": "研判：部长表态提示数字无障碍值得跟踪。后续应核查通信部或监管机构是否发布正式要求、适用范围及实施安排，并关注可验证的服务需求；当前不能将讲话视为强制标准，也不能推定采购或设备订单。",
+                "opportunityEn": "Analysis: the minister's remarks make digital accessibility an area to monitor. Check whether the ministry or regulator publishes formal requirements, scope and implementation arrangements, and watch for verifiable service needs. The remarks do not establish a mandatory standard, procurement or equipment order.",
+                "links": [
+                  {
+                    "label": "Artha Khabar：部长谈技术与通信无障碍（12月3日）",
+                    "labelEn": "Artha Khabar: minister on technology and communications accessibility (3 December)",
+                    "url": "https://arthakhabar.com/en/2026/12/03/138649/"
+                  }
+                ]
+              },
               {
                 "id": "np-ciaa-ntc-fibre-charges-20261130",
                 "date": "2026-11-30",
@@ -319,26 +366,28 @@
       }
     },
     "stats": {
-      "news": 6,
-      "opportunities": 6,
+      "news": 8,
+      "opportunities": 8,
       "telegram": 0,
       "countryCounts": {
-        "np": 6
+        "np": 8
       }
     }
   },
   "issues": [
     {
       "issue": "W49-50",
-      "generated": "2026-12-02",
+      "generated": "2026-12-03",
       "windowStart": "2026-11-28",
       "windowEnd": "2026-12-11",
       "period": "2026年11月28日—12月11日 · 尼泊尔独立版",
       "periodEn": "28 November–11 December 2026 · Nepal edition",
       "sourceFile": "nepal-w49-50.html",
-      "status": "12月2日复核：媒体称Ncell已于11月30日关闭加德满都谷地三个地区的3G服务，全国退网仍为计划；Nepal Telecom短时网络故障的最终根因仍待调查。投资法律改革、WorldLink有条件报修承诺和MCC延期申请持续跟踪。",
-      "statusEn": "2 December review: media report that Ncell switched off 3G in three Kathmandu Valley districts on 30 November; nationwide shutdown remains planned. Nepal Telecom's final network-outage cause remains under investigation. Investment-law reform, WorldLink's conditional repair commitment and the MCC extension request remain under review.",
+      "status": "12月3日复核：Ncell高管就2029年后牌照和资产处置的不确定性发声；Nepal Telecom故障出现后续报道，最终根因仍待核实。",
+      "statusEn": "3 December review: an Ncell executive discussed uncertainty over licensing and assets after 2029; follow-up reporting on Nepal Telecom's outage is available, but the final root cause remains unconfirmed.",
       "summary": [
+        "通信部长在残疾人日活动中呼吁关注AI与通信服务无障碍；媒体未报道具体新规、预算或采购。",
+        "Ncell高管称2029年后牌照及资产处置、2023年股权交易认可存在不确定，影响长期投资；这是公司立场，并非监管新决定。",
         "尼泊尔反腐委员会就历史光纤合同起诉Nepal Telecom前高管等7人；案件仍为检方指控，未见本案定罪结论。",
         "媒体称Ncell于11月30日关闭加德满都谷地三个地区的3G服务；全国退网目标为12月17日，仍待运营商后续确认。",
         "外长11月29日表示政府正研究投资相关法律改革；拟修改法律及具体条款尚未公布，ICT投资影响待核实。",
@@ -347,6 +396,8 @@
         "媒体于11月28日至29日报道尼泊尔拟就MCC输电及道路项目申请延长最多一年；内阁决定的具体日期未披露，延期仍须美方审议。"
       ],
       "summaryEn": [
+        "At a disability rights event, the communications minister called for accessible AI and communications services; the reporting disclosed no new regulation, budget or procurement.",
+        "An Ncell executive says uncertainty over licensing and assets after 2029 and recognition of its 2023 share transaction affects long-term investment; this is the company's position, not a new regulatory decision.",
         "Nepal's anti-corruption commission has filed charges against seven individuals including a former Nepal Telecom executive over a historical optical-fibre contract; the allegations do not establish a conviction in this case.",
         "Media report that Ncell switched off 3G in three Kathmandu Valley districts on 30 November. Nationwide completion is targeted for 17 December and remains to be confirmed by the operator.",
         "On 29 November the foreign minister said the government is considering investment-related legal reforms. The laws and provisions to be changed remain undisclosed and any ICT investment impact is unverified.",
@@ -364,6 +415,25 @@
               "category": "本国运营商最新动态",
               "categoryEn": "Operator developments",
               "items": [
+                {
+                  "id": "np-ncell-licence-investment-position-20261203",
+                  "date": "2026-12-03",
+                  "title": "Ncell高管：牌照与股权不确定性影响长期投资",
+                  "titleEn": "Ncell executive: licence and ownership uncertainty weighs on long-term investment",
+                  "badge": "Ncell高管署名观点 · 非监管决定",
+                  "badgeEn": "Ncell executive's authored position · not a regulatory decision",
+                  "text": "Fiscal Nepal于12月3日转载Ncell首席企业与监管事务官Dilli Ram Shrestha的署名文章；来源为Arthaniti杂志，原始发表日期未注明。Shrestha表示，公司2029年后运营许可和资产如何处理缺乏明确安排，2023年主要股权交易的法律认可也尚不清晰；他认为这些不确定性影响长期规划和投资，并呼吁澄清适用法律及检讨牌照续期和行业收费。上述内容是Ncell高管立场，不是监管机构的新决定；文章本身不证明牌照已撤销、股权交易已获批准或资产将以某种方式处置。",
+                  "textEn": "On 3 December Fiscal Nepal republished an article by Ncell Chief Corporate and Regulatory Affairs Officer Dilli Ram Shrestha, sourced from Arthaniti magazine; the original publication date is not stated. He says arrangements for the company's operating permission and assets after 2029 remain unclear, as does legal recognition of its major 2023 share transaction. In his view, the uncertainty affects long-term planning and investment; he calls for clarity on applicable laws and review of licence renewal and sector fees. These are the Ncell executive's positions, not a new regulatory decision. The article does not establish that the licence has been revoked, the share transaction approved, or assets destined for a particular outcome.",
+                  "opportunity": "研判：运营商提出的长期确定性问题可能影响投资与网络规划，但不能据此推定资本开支调整或设备采购结果。应跟踪NTA与通信部正式文件、牌照和股权审批状态、法案审议及Ncell实际投资公告；核实明确项目与预算后再判断设备和服务机会。",
+                  "opportunityEn": "Analysis: the operator's concerns about long-term certainty may matter to investment and network planning, but do not establish a capital-spending change or procurement outcome. Track formal NTA and ministry documents, licence and share-transaction status, legislative proceedings and Ncell's actual investment announcements; assess equipment and service opportunities only after project scope and budget are disclosed.",
+                  "links": [
+                    {
+                      "label": "Fiscal Nepal：转载Ncell高管署名文章（12月3日）",
+                      "labelEn": "Fiscal Nepal: republished Ncell executive article (3 December)",
+                      "url": "https://www.fiscalnepal.com/2026/12/03/29126/investing-in-nepals-telecommunications-sector-is-becoming-increasingly-difficult/"
+                    }
+                  ]
+                },
                 {
                   "id": "np-ncell-kathmandu-3g-shutdown-20261130",
                   "date": "2026-11-30",
@@ -395,8 +465,8 @@
                   "titleEn": "Nepal Telecom restores service after brief network disruption; cause under review",
                   "badge": "运营商公告及媒体报道 · 服务连续性",
                   "badgeEn": "Operator notice and media reporting · service continuity",
-                  "text": "NepaliTelecom于11月30日报道，Nepal Telecom公告确认当日上午网络系统出现突发技术故障，技术团队采取措施后服务恢复，并就用户受到的不便致歉；报道称语音、短信及数据用户受到影响。OnlineKhabar引述运营商助理发言人称，服务于当地时间10:47至11:03中断，约16分钟；初步排查指向传输与计费系统间的连接，但确切原因仍在调查。该媒体英文稿同时将事件称作周日早晨，与NepaliTelecom引用的11月30日运营商公告日期存在星期表述差异；具体影响范围、最终根因及持续时间仍须以运营商后续完整调查为准。",
-                  "textEn": "NepaliTelecom reported on 30 November that Nepal Telecom's public notice acknowledged an unexpected network-system technical problem that morning, said its technical team took corrective measures and service resumed, and apologised for inconvenience. The publication reported impacts on voice, SMS and data users. OnlineKhabar quoted the operator's assistant spokesperson as saying services were interrupted from 10:47 to 11:03 local time, about 16 minutes; preliminary checks pointed to a connection between transmission and billing systems, but the exact cause remained under investigation. Its English article also calls the incident Sunday morning, creating a weekday discrepancy with the 30 November date in the operator notice cited by NepaliTelecom. The full impact, final root cause and duration require confirmation in the operator's follow-up investigation.",
+                  "text": "NepaliTelecom于11月30日报道，Nepal Telecom公告确认当日上午网络系统出现突发技术故障，采取措施后服务恢复；报道称语音、短信及数据用户受到影响。OnlineKhabar此前引述运营商助理发言人称，服务于当地时间10:47至11:03中断约16分钟，初步排查指向传输与计费系统间连接；其英文稿将事件称为周日，与运营商公告日期的星期表述有差异。OnlineKhabar 12月2日后续报道引述Nepal Telecom发言人称计费系统数据库出现问题，并引述一名监管机构现场团队成员称服务器与存储间连接中断；这些是报道中的归属式说法，非公开完整事故调查结论。具体影响范围、最终根因及持续时间仍须以运营商后续完整调查为准。",
+                  "textEn": "NepaliTelecom reported on 30 November that Nepal Telecom's public notice acknowledged an unexpected network-system problem that morning and said service resumed after corrective measures. The publication reported impacts on voice, SMS and data users. OnlineKhabar earlier quoted the assistant spokesperson as saying service was interrupted from 10:47 to 11:03 local time, about 16 minutes, with initial checks pointing to the transmission–billing connection; its English article called the event Sunday, differing in weekday from the date of the operator notice. In a 2 December follow-up, OnlineKhabar quoted a Nepal Telecom spokesperson saying there was a billing database problem and a member of the regulator's site team saying the connection between server and storage had been lost. These are attributed reported accounts, not a published complete investigation. Full impact, final root cause and duration still require confirmation in the operator's follow-up investigation.",
                   "opportunity": "研判：短时中断值得关注服务连续性和故障恢复。若最终确认传输与计费链路存在故障，可进一步核查跨系统监控、告警和冗余；目前不足以确认故障设备、责任厂商或新采购。跟踪运营商最终事故报告、受影响业务和地区、恢复时间及监管回应；若有正式改造或采购公告，再核实范围、预算和供应商。",
                   "opportunityEn": "Analysis: the short disruption warrants attention to service continuity and recovery. If the transmission–billing link is confirmed as the cause, cross-system monitoring, alarms and redundancy merit further review. Current reporting does not establish a failed component, responsible vendor or new procurement. Track the operator's final incident report, affected services and locations, restoration timing and regulatory response; verify scope, budget and suppliers if a formal upgrade or procurement notice appears.",
                   "links": [
@@ -409,6 +479,11 @@
                       "label": "OnlineKhabar：运营商发言人与初步排查（11月30日）",
                       "labelEn": "OnlineKhabar: operator spokesperson and preliminary checks (30 November)",
                       "url": "https://english.onlinekhabar.com/nepal-telecom-services-disrupted-for-16-minutes.html"
+                    },
+                    {
+                      "label": "OnlineKhabar：运营商与监管现场人员后续说法（12月2日）",
+                      "labelEn": "OnlineKhabar: follow-up accounts from operator and regulator team (2 December)",
+                      "url": "https://www.onlinekhabar.com/2026/12/2069554/telecoms-billing-system-is-crippling-the-network-causing-a-loss-of-10-billion-in-five-years"
                     }
                   ]
                 }
@@ -420,6 +495,25 @@
               "category": "本国部委最新动态",
               "categoryEn": "Ministry and regulator developments",
               "items": [
+                {
+                  "id": "np-minister-digital-accessibility-20261203",
+                  "date": "2026-12-03",
+                  "title": "通信部长呼吁在技术与通信服务中考虑无障碍",
+                  "titleEn": "Communications minister calls for accessible technology and services",
+                  "badge": "部长公开表态 · 非新规",
+                  "badgeEn": "Minister's public remarks · not a new rule",
+                  "text": "Artha Khabar报道，通信部长Bikram Timilsina于12月3日在加德满都国际残疾人日活动中强调，人工智能等新技术可能带来排斥，应关注无障碍技术和包容性政策；他还表示，信息技术与电信服务应考虑无障碍，并主张在开发之初纳入无障碍。Radio Nepal同日报道了部长在该活动中对残疾人权利的总体表态，但未提供上述ICT细节。报道未公布具体新规、预算、技术标准、项目或采购安排。",
+                  "textEn": "Artha Khabar reported that Communications Minister Bikram Timilsina said at the International Day of Persons with Disabilities event in Kathmandu on 3 December that new technologies including AI can create exclusion, and called for accessible technology and inclusive policy. He also called for accessibility in information technology and telecommunications services from the outset of development. Radio Nepal separately reported his general remarks on disability rights at the same event but did not provide those ICT details. The reports disclose no specific new regulation, budget, technical standard, project or procurement.",
+                  "opportunity": "研判：部长表态提示数字无障碍值得跟踪。后续应核查通信部或监管机构是否发布正式要求、适用范围及实施安排，并关注可验证的服务需求；当前不能将讲话视为强制标准，也不能推定采购或设备订单。",
+                  "opportunityEn": "Analysis: the minister's remarks make digital accessibility an area to monitor. Check whether the ministry or regulator publishes formal requirements, scope and implementation arrangements, and watch for verifiable service needs. The remarks do not establish a mandatory standard, procurement or equipment order.",
+                  "links": [
+                    {
+                      "label": "Artha Khabar：部长谈技术与通信无障碍（12月3日）",
+                      "labelEn": "Artha Khabar: minister on technology and communications accessibility (3 December)",
+                      "url": "https://arthakhabar.com/en/2026/12/03/138649/"
+                    }
+                  ]
+                },
                 {
                   "id": "np-ciaa-ntc-fibre-charges-20261130",
                   "date": "2026-11-30",
@@ -605,11 +699,11 @@
         }
       },
       "stats": {
-        "news": 6,
-        "opportunities": 6,
+        "news": 8,
+        "opportunities": 8,
         "telegram": 0,
         "countryCounts": {
-          "np": 6
+          "np": 8
         }
       },
       "current": true
