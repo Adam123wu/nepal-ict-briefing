@@ -44,31 +44,35 @@
   },
   "report": {
     "issue": "W49-50",
-    "generated": "2026-12-03",
+    "generated": "2026-12-05",
     "windowStart": "2026-11-28",
     "windowEnd": "2026-12-11",
     "period": "2026年11月28日—12月11日 · 尼泊尔独立版",
     "periodEn": "28 November–11 December 2026 · Nepal edition",
     "sourceFile": "nepal-w49-50.html",
-    "status": "12月3日复核：Ncell高管就2029年后牌照和资产处置的不确定性发声；Nepal Telecom故障出现后续报道，最终根因仍待核实。",
-    "statusEn": "3 December review: an Ncell executive discussed uncertainty over licensing and assets after 2029; follow-up reporting on Nepal Telecom's outage is available, but the final root cause remains unconfirmed.",
+    "status": "12月5日复核：NTA公布月度用户订阅指标；尼印扫码支付准备推进但尚未确认商用上线；Nepal Telecom反驳计费系统报道。",
+    "statusEn": "5 December review: NTA published monthly subscription indicators; reciprocal Nepal–India QR payments remain under preparation; Nepal Telecom disputed billing-system reporting.",
     "summary": [
+      "NTA公布Kartik 2083月度电信数据：Nepal Telecom光纤订阅数居第二；统计期与报告发布日期不同。",
+      "尼泊尔赴印跨境扫码支付仍在准备，正式上线日期及适用范围待确认。",
       "通信部长在残疾人日活动中呼吁关注AI与通信服务无障碍；媒体未报道具体新规、预算或采购。",
       "Ncell高管称2029年后牌照及资产处置、2023年股权交易认可存在不确定，影响长期投资；这是公司立场，并非监管新决定。",
       "尼泊尔反腐委员会就历史光纤合同起诉Nepal Telecom前高管等7人；案件仍为检方指控，未见本案定罪结论。",
       "媒体称Ncell于11月30日关闭加德满都谷地三个地区的3G服务；全国退网目标为12月17日，仍待运营商后续确认。",
       "外长11月29日表示政府正研究投资相关法律改革；拟修改法律及具体条款尚未公布，ICT投资影响待核实。",
-      "Nepal Telecom于11月30日发生短时网络故障后恢复；媒体引述运营商称中断约16分钟，最终原因仍待调查。",
+      "Nepal Telecom于11月30日发生网络故障；公司12月4日反驳计费系统导致网络中断及损失的报道，最终根因仍待核实。",
       "WorldLink推出有条件的两小时故障处理承诺：媒体报道适用于200 Mbps及以上套餐，未按时解决可补偿两天服务；正式条款及实际履约效果待核实。",
       "媒体于11月28日至29日报道尼泊尔拟就MCC输电及道路项目申请延长最多一年；内阁决定的具体日期未披露，延期仍须美方审议。"
     ],
     "summaryEn": [
+      "NTA published Kartik 2083 indicators showing Nepal Telecom second in fibre subscriptions; the reporting period differs from the publication date.",
+      "Reciprocal Nepal-to-India QR payments remain under preparation; the commercial launch and final scope await confirmation.",
       "At a disability rights event, the communications minister called for accessible AI and communications services; the reporting disclosed no new regulation, budget or procurement.",
       "An Ncell executive says uncertainty over licensing and assets after 2029 and recognition of its 2023 share transaction affects long-term investment; this is the company's position, not a new regulatory decision.",
       "Nepal's anti-corruption commission has filed charges against seven individuals including a former Nepal Telecom executive over a historical optical-fibre contract; the allegations do not establish a conviction in this case.",
       "Media report that Ncell switched off 3G in three Kathmandu Valley districts on 30 November. Nationwide completion is targeted for 17 December and remains to be confirmed by the operator.",
       "On 29 November the foreign minister said the government is considering investment-related legal reforms. The laws and provisions to be changed remain undisclosed and any ICT investment impact is unverified.",
-      "Nepal Telecom services resumed after a brief network disruption on 30 November. Media quoting the operator report an interruption of about 16 minutes; the final cause remains under investigation.",
+      "Nepal Telecom experienced a network disruption on 30 November. On 4 December the company disputed reporting linking its billing system to outages and alleged losses; the final root cause remains unconfirmed.",
       "WorldLink announced a conditional two-hour fault-resolution commitment: media report it applies to packages of 200 Mbps or above, with two days of service as compensation if the deadline is missed. Formal terms and actual performance remain to be verified.",
       "On 28–29 November, media reported that Nepal intends to seek up to a one-year extension for the MCC electricity transmission and road projects. The Cabinet decision date was not disclosed, and the extension remains subject to US review."
     ],
@@ -82,6 +86,30 @@
             "category": "本国运营商最新动态",
             "categoryEn": "Operator developments",
             "items": [
+              {
+                "id": "np-nta-kartik-telecom-indicators-20261204",
+                "date": "2026-12-04",
+                "title": "NTA公布Kartik电信数据：Nepal Telecom光纤订阅数居第二",
+                "titleEn": "NTA publishes Kartik telecom indicators: Nepal Telecom ranks second in fibre subscriptions",
+                "badge": "监管机构数据发布 · 统计期并非发布日",
+                "badgeEn": "Regulator data release · reporting period differs from publication date",
+                "text": "尼泊尔电信管理局（NTA）官网将Kartik 2083期电信指标报告的发布日期列为12月4日。报告第7页列出4G订阅数：Nepal Telecom 14,735,565、Ncell 12,146,589，合计26,882,154；第11页列出光纤宽带订阅数：WorldLink 1,119,485、Nepal Telecom 390,485、Dish Media 375,577、Vianet 372,325。报告第7页注明数据截至2026年10月底；上述为Kartik 2083报告中的存量数据，而非12月4日当日数据；订阅数不等于去重后的个人用户数。报告同时将含光纤、ADSL及无线的固定宽带总订阅列为Nepal Telecom 416,503，排名第二，该口径不同于其390,485条光纤订阅。",
+                "textEn": "The Nepal Telecommunications Authority (NTA) lists 4 December as the publication date of its Kartik 2083 telecommunications indicators report. Page 7 records 14,735,565 Nepal Telecom 4G subscriptions and 12,146,589 Ncell 4G subscriptions, totalling 26,882,154. On page 11, fibre subscriptions are WorldLink 1,119,485, Nepal Telecom 390,485, Dish Media 375,577 and Vianet 372,325. Page 7 states that its data are as of the end of October 2026. These are stock figures from the Kartik 2083 report, not activity on 4 December; subscriptions are not deduplicated individual users. The same report ranks Nepal Telecom second with 416,503 fixed-broadband subscriptions across fibre, ADSL and wireless, a different measure from its 390,485 fibre subscriptions.",
+                "opportunity": "研判：监管数据有助于比较运营商移动与固网客户规模，但不能单凭订阅数推断收入、服务质量、套餐促成的因果关系或设备采购。跟踪后续NTA指标、运营商披露的扩容与覆盖计划；若出现正式项目或招标，再核对采购范围、预算和厂商。",
+                "opportunityEn": "Analysis: the regulator’s data help compare operators’ mobile and fixed-network subscription bases, but subscriptions alone do not establish revenue, service quality, the causal effect of a particular package, or equipment procurement. Track subsequent NTA indicators and operator disclosures on capacity and coverage; verify scope, budget and vendors only when a formal project or tender appears.",
+                "links": [
+                  {
+                    "label": "NTA：Kartik 2083电信指标报告（第7、11页）",
+                    "labelEn": "NTA: Kartik 2083 telecommunications indicators (pages 7 and 11)",
+                    "url": "https://www.nta.gov.np/uploads/contents/MIS_2083%20Kartik.pdf"
+                  },
+                  {
+                    "label": "NTA：报告目录（列明12月4日发布）",
+                    "labelEn": "NTA: report index (lists 4 December publication)",
+                    "url": "https://www.nta.gov.np/mispdf"
+                  }
+                ]
+              },
               {
                 "id": "np-ncell-licence-investment-position-20261203",
                 "date": "2026-12-03",
@@ -132,10 +160,10 @@
                 "titleEn": "Nepal Telecom restores service after brief network disruption; cause under review",
                 "badge": "运营商公告及媒体报道 · 服务连续性",
                 "badgeEn": "Operator notice and media reporting · service continuity",
-                "text": "NepaliTelecom于11月30日报道，Nepal Telecom公告确认当日上午网络系统出现突发技术故障，采取措施后服务恢复；报道称语音、短信及数据用户受到影响。OnlineKhabar此前引述运营商助理发言人称，服务于当地时间10:47至11:03中断约16分钟，初步排查指向传输与计费系统间连接；其英文稿将事件称为周日，与运营商公告日期的星期表述有差异。OnlineKhabar 12月2日后续报道引述Nepal Telecom发言人称计费系统数据库出现问题，并引述一名监管机构现场团队成员称服务器与存储间连接中断；这些是报道中的归属式说法，非公开完整事故调查结论。具体影响范围、最终根因及持续时间仍须以运营商后续完整调查为准。",
-                "textEn": "NepaliTelecom reported on 30 November that Nepal Telecom's public notice acknowledged an unexpected network-system problem that morning and said service resumed after corrective measures. The publication reported impacts on voice, SMS and data users. OnlineKhabar earlier quoted the assistant spokesperson as saying service was interrupted from 10:47 to 11:03 local time, about 16 minutes, with initial checks pointing to the transmission–billing connection; its English article called the event Sunday, differing in weekday from the date of the operator notice. In a 2 December follow-up, OnlineKhabar quoted a Nepal Telecom spokesperson saying there was a billing database problem and a member of the regulator's site team saying the connection between server and storage had been lost. These are attributed reported accounts, not a published complete investigation. Full impact, final root cause and duration still require confirmation in the operator's follow-up investigation.",
-                "opportunity": "研判：短时中断值得关注服务连续性和故障恢复。若最终确认传输与计费链路存在故障，可进一步核查跨系统监控、告警和冗余；目前不足以确认故障设备、责任厂商或新采购。跟踪运营商最终事故报告、受影响业务和地区、恢复时间及监管回应；若有正式改造或采购公告，再核实范围、预算和供应商。",
-                "opportunityEn": "Analysis: the short disruption warrants attention to service continuity and recovery. If the transmission–billing link is confirmed as the cause, cross-system monitoring, alarms and redundancy merit further review. Current reporting does not establish a failed component, responsible vendor or new procurement. Track the operator's final incident report, affected services and locations, restoration timing and regulatory response; verify scope, budget and suppliers if a formal upgrade or procurement notice appears.",
+                "text": "NepaliTelecom于11月30日报道，Nepal Telecom公告确认当日上午网络系统出现突发技术故障，采取措施后服务恢复；报道称语音、短信及数据用户受到影响。OnlineKhabar此前引述运营商助理发言人称，服务于当地时间10:47至11:03中断约16分钟，初步排查指向传输与计费系统间连接；其英文稿将事件称为周日，与运营商公告日期的星期表述有差异。OnlineKhabar 12月2日后续报道引述Nepal Telecom发言人称计费系统数据库出现问题，并引述一名监管机构现场团队成员称服务器与存储间连接中断；这些是报道中的归属式说法，非公开完整事故调查结论。具体影响范围、最终根因及持续时间仍须以运营商后续完整调查为准。 12月4日，OnlineKhabar刊出Nepal Telecom的回函：公司反驳此前关于计费系统造成网络中断及五年损失超过100亿卢比的报道；媒体则表示掌握通信部委员会报告。公司还称曾有两轮计费系统采购未选出承包商，并于2026年9月23日启动新一轮国际招标。双方说法尚有争议，尚未取得可独立核实的完整委员会报告或本次故障的最终调查结论。",
+                "textEn": "NepaliTelecom reported on 30 November that Nepal Telecom's public notice acknowledged an unexpected network-system problem that morning and said service resumed after corrective measures. The publication reported impacts on voice, SMS and data users. OnlineKhabar earlier quoted the assistant spokesperson as saying service was interrupted from 10:47 to 11:03 local time, about 16 minutes, with initial checks pointing to the transmission–billing connection; its English article called the event Sunday, differing in weekday from the date of the operator notice. In a 2 December follow-up, OnlineKhabar quoted a Nepal Telecom spokesperson saying there was a billing database problem and a member of the regulator's site team saying the connection between server and storage had been lost. These are attributed reported accounts, not a published complete investigation. Full impact, final root cause and duration still require confirmation in the operator's follow-up investigation. On 4 December OnlineKhabar published Nepal Telecom’s rebuttal: the company disputed the earlier report linking the billing system to network disruptions and alleged losses exceeding NPR 10 billion over five years, while the outlet said it possessed a communications-ministry committee report. The company also said two earlier billing-system procurements had not selected a contractor and a fresh international tender began on 23 September 2026. These accounts remain contested; the complete committee report and final investigation into this outage have not been independently obtained.",
+                "opportunity": "研判：短时中断值得关注服务连续性和故障恢复，但媒体及运营商对计费系统的说法存在争议，不能据此确定故障设备、责任厂家或损失金额。公司所述9月23日新一轮计费系统招标应与本次故障区分；核查原始招标文件、进度及是否中标，不将已有招标推断为新增采购。继续跟踪完整事故报告、受影响业务及监管回应。",
+                "opportunityEn": "Analysis: the interruption warrants attention to service continuity and recovery, but the outlet and operator dispute the billing-system claims; the failed equipment, responsible vendor and alleged losses are not established. Separate the 23 September billing tender described by the company from this outage; verify the original tender, progress and any award, rather than infer new procurement. Continue tracking the full incident report, affected services and regulatory response.",
                 "links": [
                   {
                     "label": "NepaliTelecom：故障与运营商公告（11月30日）",
@@ -151,6 +179,11 @@
                     "label": "OnlineKhabar：运营商与监管现场人员后续说法（12月2日）",
                     "labelEn": "OnlineKhabar: follow-up accounts from operator and regulator team (2 December)",
                     "url": "https://www.onlinekhabar.com/2026/12/2069554/telecoms-billing-system-is-crippling-the-network-causing-a-loss-of-10-billion-in-five-years"
+                  },
+                  {
+                    "label": "OnlineKhabar：Nepal Telecom回应计费系统报道（12月4日）",
+                    "labelEn": "OnlineKhabar: Nepal Telecom rebuttal of billing-system report (4 December)",
+                    "url": "https://english.onlinekhabar.com/nepal-telecom-rejects-report-billing-system.html"
                   }
                 ]
               }
@@ -220,6 +253,30 @@
             "category": "本国政治与大选进展及内幕",
             "categoryEn": "Politics and elections",
             "items": [
+              {
+                "id": "np-nepal-india-reciprocal-qr-plans-20261203",
+                "date": "2026-12-03",
+                "title": "尼泊尔赴印跨境扫码支付准备推进，商用时间待定",
+                "titleEn": "Nepal prepares reciprocal QR payments in India; commercial launch remains unconfirmed",
+                "badge": "外长及支付机构表态 · 尚未商用",
+                "badgeEn": "Minister and payment-provider statements · not yet launched",
+                "text": "《加德满都邮报》12月3日报道，尼泊尔外长Shisir Khanal称尼印跨境零售扫码支付的技术准备已取得进展，费用分歧已解决，并预计未来数周可能运营；具体商业上线日期、参与机构和交易限额尚未公布。Fonepay负责人称，按拟议安排，尼泊尔商业银行及部分获授权开发银行的手机银行应用可用于赴印付款，eSewa、Khalti等电子钱包暂不适用；这是机构对拟议安排的说明，最终范围以正式公告为准。NepaliTelecom同期称服务正准备内部及银行封闭测试；两篇报道对测试阶段描述不完全一致，不能据此认定已开放或全部测试完成。印度赴尼旅客既有扫码支付不等于尼泊尔赴印方向已开通。",
+                "textEn": "The Kathmandu Post reported on 3 December that Nepal’s foreign minister Shisir Khanal said technical preparations for reciprocal Nepal–India retail QR payments had advanced and fee differences had been resolved, with operation expected in the coming weeks. A commercial launch date, participating providers and transaction limits had not been announced. Fonepay’s CEO said the proposed service would use mobile banking apps of commercial banks and certain authorised development banks, while wallets such as eSewa and Khalti would not be eligible under the proposed arrangement; final scope awaits formal confirmation. NepaliTelecom separately reported that internal and closed-bank testing was being prepared. The accounts do not describe the testing stage identically, so they do not establish a public launch or that every test is complete. Existing payments by Indian visitors in Nepal do not establish the reverse service is live.",
+                "opportunity": "研判：跨境数字支付准备可能增加对连接、系统互通和交易可靠性的关注，但目前没有可验证的ICT采购或供应商授标。跟踪尼泊尔央行、参与银行和支付机构公布的测试结果、准入范围、限额及正式上线日期，并核实赴印联网方式；未出现项目和预算前不建立采购机会。",
+                "opportunityEn": "Analysis: cross-border payment preparations may increase attention to connectivity, interoperability and transaction reliability, but no ICT procurement or supplier award is established. Track official test results, eligibility, limits and launch dates from Nepal Rastra Bank, participating banks and payment providers, as well as connectivity arrangements for travel in India; do not create a procurement opportunity without a verified project and budget.",
+                "links": [
+                  {
+                    "label": "加德满都邮报：尼泊尔赴印扫码支付准备（12月3日）",
+                    "labelEn": "The Kathmandu Post: preparations for Nepal-to-India QR payments (3 December)",
+                    "url": "https://kathmandupost.com/money/2026/12/03/nepalis-could-make-digital-payments-in-india-within-weeks"
+                  },
+                  {
+                    "label": "NepaliTelecom：银行应用与拟议测试（12月3日）",
+                    "labelEn": "NepaliTelecom: bank apps and planned testing (3 December)",
+                    "url": "https://www.nepalitelecom.com/2026/12/nepalis-pay-in-india-using-bank-apps-not-digital-wallets.html"
+                  }
+                ]
+              },
               {
                 "id": "np-mcc-compact-extension-reported-20261128",
                 "date": "2026-11-28",
@@ -366,42 +423,46 @@
       }
     },
     "stats": {
-      "news": 8,
-      "opportunities": 8,
+      "news": 10,
+      "opportunities": 10,
       "telegram": 0,
       "countryCounts": {
-        "np": 8
+        "np": 10
       }
     }
   },
   "issues": [
     {
       "issue": "W49-50",
-      "generated": "2026-12-03",
+      "generated": "2026-12-05",
       "windowStart": "2026-11-28",
       "windowEnd": "2026-12-11",
       "period": "2026年11月28日—12月11日 · 尼泊尔独立版",
       "periodEn": "28 November–11 December 2026 · Nepal edition",
       "sourceFile": "nepal-w49-50.html",
-      "status": "12月3日复核：Ncell高管就2029年后牌照和资产处置的不确定性发声；Nepal Telecom故障出现后续报道，最终根因仍待核实。",
-      "statusEn": "3 December review: an Ncell executive discussed uncertainty over licensing and assets after 2029; follow-up reporting on Nepal Telecom's outage is available, but the final root cause remains unconfirmed.",
+      "status": "12月5日复核：NTA公布月度用户订阅指标；尼印扫码支付准备推进但尚未确认商用上线；Nepal Telecom反驳计费系统报道。",
+      "statusEn": "5 December review: NTA published monthly subscription indicators; reciprocal Nepal–India QR payments remain under preparation; Nepal Telecom disputed billing-system reporting.",
       "summary": [
+        "NTA公布Kartik 2083月度电信数据：Nepal Telecom光纤订阅数居第二；统计期与报告发布日期不同。",
+        "尼泊尔赴印跨境扫码支付仍在准备，正式上线日期及适用范围待确认。",
         "通信部长在残疾人日活动中呼吁关注AI与通信服务无障碍；媒体未报道具体新规、预算或采购。",
         "Ncell高管称2029年后牌照及资产处置、2023年股权交易认可存在不确定，影响长期投资；这是公司立场，并非监管新决定。",
         "尼泊尔反腐委员会就历史光纤合同起诉Nepal Telecom前高管等7人；案件仍为检方指控，未见本案定罪结论。",
         "媒体称Ncell于11月30日关闭加德满都谷地三个地区的3G服务；全国退网目标为12月17日，仍待运营商后续确认。",
         "外长11月29日表示政府正研究投资相关法律改革；拟修改法律及具体条款尚未公布，ICT投资影响待核实。",
-        "Nepal Telecom于11月30日发生短时网络故障后恢复；媒体引述运营商称中断约16分钟，最终原因仍待调查。",
+        "Nepal Telecom于11月30日发生网络故障；公司12月4日反驳计费系统导致网络中断及损失的报道，最终根因仍待核实。",
         "WorldLink推出有条件的两小时故障处理承诺：媒体报道适用于200 Mbps及以上套餐，未按时解决可补偿两天服务；正式条款及实际履约效果待核实。",
         "媒体于11月28日至29日报道尼泊尔拟就MCC输电及道路项目申请延长最多一年；内阁决定的具体日期未披露，延期仍须美方审议。"
       ],
       "summaryEn": [
+        "NTA published Kartik 2083 indicators showing Nepal Telecom second in fibre subscriptions; the reporting period differs from the publication date.",
+        "Reciprocal Nepal-to-India QR payments remain under preparation; the commercial launch and final scope await confirmation.",
         "At a disability rights event, the communications minister called for accessible AI and communications services; the reporting disclosed no new regulation, budget or procurement.",
         "An Ncell executive says uncertainty over licensing and assets after 2029 and recognition of its 2023 share transaction affects long-term investment; this is the company's position, not a new regulatory decision.",
         "Nepal's anti-corruption commission has filed charges against seven individuals including a former Nepal Telecom executive over a historical optical-fibre contract; the allegations do not establish a conviction in this case.",
         "Media report that Ncell switched off 3G in three Kathmandu Valley districts on 30 November. Nationwide completion is targeted for 17 December and remains to be confirmed by the operator.",
         "On 29 November the foreign minister said the government is considering investment-related legal reforms. The laws and provisions to be changed remain undisclosed and any ICT investment impact is unverified.",
-        "Nepal Telecom services resumed after a brief network disruption on 30 November. Media quoting the operator report an interruption of about 16 minutes; the final cause remains under investigation.",
+        "Nepal Telecom experienced a network disruption on 30 November. On 4 December the company disputed reporting linking its billing system to outages and alleged losses; the final root cause remains unconfirmed.",
         "WorldLink announced a conditional two-hour fault-resolution commitment: media report it applies to packages of 200 Mbps or above, with two days of service as compensation if the deadline is missed. Formal terms and actual performance remain to be verified.",
         "On 28–29 November, media reported that Nepal intends to seek up to a one-year extension for the MCC electricity transmission and road projects. The Cabinet decision date was not disclosed, and the extension remains subject to US review."
       ],
@@ -415,6 +476,30 @@
               "category": "本国运营商最新动态",
               "categoryEn": "Operator developments",
               "items": [
+                {
+                  "id": "np-nta-kartik-telecom-indicators-20261204",
+                  "date": "2026-12-04",
+                  "title": "NTA公布Kartik电信数据：Nepal Telecom光纤订阅数居第二",
+                  "titleEn": "NTA publishes Kartik telecom indicators: Nepal Telecom ranks second in fibre subscriptions",
+                  "badge": "监管机构数据发布 · 统计期并非发布日",
+                  "badgeEn": "Regulator data release · reporting period differs from publication date",
+                  "text": "尼泊尔电信管理局（NTA）官网将Kartik 2083期电信指标报告的发布日期列为12月4日。报告第7页列出4G订阅数：Nepal Telecom 14,735,565、Ncell 12,146,589，合计26,882,154；第11页列出光纤宽带订阅数：WorldLink 1,119,485、Nepal Telecom 390,485、Dish Media 375,577、Vianet 372,325。报告第7页注明数据截至2026年10月底；上述为Kartik 2083报告中的存量数据，而非12月4日当日数据；订阅数不等于去重后的个人用户数。报告同时将含光纤、ADSL及无线的固定宽带总订阅列为Nepal Telecom 416,503，排名第二，该口径不同于其390,485条光纤订阅。",
+                  "textEn": "The Nepal Telecommunications Authority (NTA) lists 4 December as the publication date of its Kartik 2083 telecommunications indicators report. Page 7 records 14,735,565 Nepal Telecom 4G subscriptions and 12,146,589 Ncell 4G subscriptions, totalling 26,882,154. On page 11, fibre subscriptions are WorldLink 1,119,485, Nepal Telecom 390,485, Dish Media 375,577 and Vianet 372,325. Page 7 states that its data are as of the end of October 2026. These are stock figures from the Kartik 2083 report, not activity on 4 December; subscriptions are not deduplicated individual users. The same report ranks Nepal Telecom second with 416,503 fixed-broadband subscriptions across fibre, ADSL and wireless, a different measure from its 390,485 fibre subscriptions.",
+                  "opportunity": "研判：监管数据有助于比较运营商移动与固网客户规模，但不能单凭订阅数推断收入、服务质量、套餐促成的因果关系或设备采购。跟踪后续NTA指标、运营商披露的扩容与覆盖计划；若出现正式项目或招标，再核对采购范围、预算和厂商。",
+                  "opportunityEn": "Analysis: the regulator’s data help compare operators’ mobile and fixed-network subscription bases, but subscriptions alone do not establish revenue, service quality, the causal effect of a particular package, or equipment procurement. Track subsequent NTA indicators and operator disclosures on capacity and coverage; verify scope, budget and vendors only when a formal project or tender appears.",
+                  "links": [
+                    {
+                      "label": "NTA：Kartik 2083电信指标报告（第7、11页）",
+                      "labelEn": "NTA: Kartik 2083 telecommunications indicators (pages 7 and 11)",
+                      "url": "https://www.nta.gov.np/uploads/contents/MIS_2083%20Kartik.pdf"
+                    },
+                    {
+                      "label": "NTA：报告目录（列明12月4日发布）",
+                      "labelEn": "NTA: report index (lists 4 December publication)",
+                      "url": "https://www.nta.gov.np/mispdf"
+                    }
+                  ]
+                },
                 {
                   "id": "np-ncell-licence-investment-position-20261203",
                   "date": "2026-12-03",
@@ -465,10 +550,10 @@
                   "titleEn": "Nepal Telecom restores service after brief network disruption; cause under review",
                   "badge": "运营商公告及媒体报道 · 服务连续性",
                   "badgeEn": "Operator notice and media reporting · service continuity",
-                  "text": "NepaliTelecom于11月30日报道，Nepal Telecom公告确认当日上午网络系统出现突发技术故障，采取措施后服务恢复；报道称语音、短信及数据用户受到影响。OnlineKhabar此前引述运营商助理发言人称，服务于当地时间10:47至11:03中断约16分钟，初步排查指向传输与计费系统间连接；其英文稿将事件称为周日，与运营商公告日期的星期表述有差异。OnlineKhabar 12月2日后续报道引述Nepal Telecom发言人称计费系统数据库出现问题，并引述一名监管机构现场团队成员称服务器与存储间连接中断；这些是报道中的归属式说法，非公开完整事故调查结论。具体影响范围、最终根因及持续时间仍须以运营商后续完整调查为准。",
-                  "textEn": "NepaliTelecom reported on 30 November that Nepal Telecom's public notice acknowledged an unexpected network-system problem that morning and said service resumed after corrective measures. The publication reported impacts on voice, SMS and data users. OnlineKhabar earlier quoted the assistant spokesperson as saying service was interrupted from 10:47 to 11:03 local time, about 16 minutes, with initial checks pointing to the transmission–billing connection; its English article called the event Sunday, differing in weekday from the date of the operator notice. In a 2 December follow-up, OnlineKhabar quoted a Nepal Telecom spokesperson saying there was a billing database problem and a member of the regulator's site team saying the connection between server and storage had been lost. These are attributed reported accounts, not a published complete investigation. Full impact, final root cause and duration still require confirmation in the operator's follow-up investigation.",
-                  "opportunity": "研判：短时中断值得关注服务连续性和故障恢复。若最终确认传输与计费链路存在故障，可进一步核查跨系统监控、告警和冗余；目前不足以确认故障设备、责任厂商或新采购。跟踪运营商最终事故报告、受影响业务和地区、恢复时间及监管回应；若有正式改造或采购公告，再核实范围、预算和供应商。",
-                  "opportunityEn": "Analysis: the short disruption warrants attention to service continuity and recovery. If the transmission–billing link is confirmed as the cause, cross-system monitoring, alarms and redundancy merit further review. Current reporting does not establish a failed component, responsible vendor or new procurement. Track the operator's final incident report, affected services and locations, restoration timing and regulatory response; verify scope, budget and suppliers if a formal upgrade or procurement notice appears.",
+                  "text": "NepaliTelecom于11月30日报道，Nepal Telecom公告确认当日上午网络系统出现突发技术故障，采取措施后服务恢复；报道称语音、短信及数据用户受到影响。OnlineKhabar此前引述运营商助理发言人称，服务于当地时间10:47至11:03中断约16分钟，初步排查指向传输与计费系统间连接；其英文稿将事件称为周日，与运营商公告日期的星期表述有差异。OnlineKhabar 12月2日后续报道引述Nepal Telecom发言人称计费系统数据库出现问题，并引述一名监管机构现场团队成员称服务器与存储间连接中断；这些是报道中的归属式说法，非公开完整事故调查结论。具体影响范围、最终根因及持续时间仍须以运营商后续完整调查为准。 12月4日，OnlineKhabar刊出Nepal Telecom的回函：公司反驳此前关于计费系统造成网络中断及五年损失超过100亿卢比的报道；媒体则表示掌握通信部委员会报告。公司还称曾有两轮计费系统采购未选出承包商，并于2026年9月23日启动新一轮国际招标。双方说法尚有争议，尚未取得可独立核实的完整委员会报告或本次故障的最终调查结论。",
+                  "textEn": "NepaliTelecom reported on 30 November that Nepal Telecom's public notice acknowledged an unexpected network-system problem that morning and said service resumed after corrective measures. The publication reported impacts on voice, SMS and data users. OnlineKhabar earlier quoted the assistant spokesperson as saying service was interrupted from 10:47 to 11:03 local time, about 16 minutes, with initial checks pointing to the transmission–billing connection; its English article called the event Sunday, differing in weekday from the date of the operator notice. In a 2 December follow-up, OnlineKhabar quoted a Nepal Telecom spokesperson saying there was a billing database problem and a member of the regulator's site team saying the connection between server and storage had been lost. These are attributed reported accounts, not a published complete investigation. Full impact, final root cause and duration still require confirmation in the operator's follow-up investigation. On 4 December OnlineKhabar published Nepal Telecom’s rebuttal: the company disputed the earlier report linking the billing system to network disruptions and alleged losses exceeding NPR 10 billion over five years, while the outlet said it possessed a communications-ministry committee report. The company also said two earlier billing-system procurements had not selected a contractor and a fresh international tender began on 23 September 2026. These accounts remain contested; the complete committee report and final investigation into this outage have not been independently obtained.",
+                  "opportunity": "研判：短时中断值得关注服务连续性和故障恢复，但媒体及运营商对计费系统的说法存在争议，不能据此确定故障设备、责任厂家或损失金额。公司所述9月23日新一轮计费系统招标应与本次故障区分；核查原始招标文件、进度及是否中标，不将已有招标推断为新增采购。继续跟踪完整事故报告、受影响业务及监管回应。",
+                  "opportunityEn": "Analysis: the interruption warrants attention to service continuity and recovery, but the outlet and operator dispute the billing-system claims; the failed equipment, responsible vendor and alleged losses are not established. Separate the 23 September billing tender described by the company from this outage; verify the original tender, progress and any award, rather than infer new procurement. Continue tracking the full incident report, affected services and regulatory response.",
                   "links": [
                     {
                       "label": "NepaliTelecom：故障与运营商公告（11月30日）",
@@ -484,6 +569,11 @@
                       "label": "OnlineKhabar：运营商与监管现场人员后续说法（12月2日）",
                       "labelEn": "OnlineKhabar: follow-up accounts from operator and regulator team (2 December)",
                       "url": "https://www.onlinekhabar.com/2026/12/2069554/telecoms-billing-system-is-crippling-the-network-causing-a-loss-of-10-billion-in-five-years"
+                    },
+                    {
+                      "label": "OnlineKhabar：Nepal Telecom回应计费系统报道（12月4日）",
+                      "labelEn": "OnlineKhabar: Nepal Telecom rebuttal of billing-system report (4 December)",
+                      "url": "https://english.onlinekhabar.com/nepal-telecom-rejects-report-billing-system.html"
                     }
                   ]
                 }
@@ -553,6 +643,30 @@
               "category": "本国政治与大选进展及内幕",
               "categoryEn": "Politics and elections",
               "items": [
+                {
+                  "id": "np-nepal-india-reciprocal-qr-plans-20261203",
+                  "date": "2026-12-03",
+                  "title": "尼泊尔赴印跨境扫码支付准备推进，商用时间待定",
+                  "titleEn": "Nepal prepares reciprocal QR payments in India; commercial launch remains unconfirmed",
+                  "badge": "外长及支付机构表态 · 尚未商用",
+                  "badgeEn": "Minister and payment-provider statements · not yet launched",
+                  "text": "《加德满都邮报》12月3日报道，尼泊尔外长Shisir Khanal称尼印跨境零售扫码支付的技术准备已取得进展，费用分歧已解决，并预计未来数周可能运营；具体商业上线日期、参与机构和交易限额尚未公布。Fonepay负责人称，按拟议安排，尼泊尔商业银行及部分获授权开发银行的手机银行应用可用于赴印付款，eSewa、Khalti等电子钱包暂不适用；这是机构对拟议安排的说明，最终范围以正式公告为准。NepaliTelecom同期称服务正准备内部及银行封闭测试；两篇报道对测试阶段描述不完全一致，不能据此认定已开放或全部测试完成。印度赴尼旅客既有扫码支付不等于尼泊尔赴印方向已开通。",
+                  "textEn": "The Kathmandu Post reported on 3 December that Nepal’s foreign minister Shisir Khanal said technical preparations for reciprocal Nepal–India retail QR payments had advanced and fee differences had been resolved, with operation expected in the coming weeks. A commercial launch date, participating providers and transaction limits had not been announced. Fonepay’s CEO said the proposed service would use mobile banking apps of commercial banks and certain authorised development banks, while wallets such as eSewa and Khalti would not be eligible under the proposed arrangement; final scope awaits formal confirmation. NepaliTelecom separately reported that internal and closed-bank testing was being prepared. The accounts do not describe the testing stage identically, so they do not establish a public launch or that every test is complete. Existing payments by Indian visitors in Nepal do not establish the reverse service is live.",
+                  "opportunity": "研判：跨境数字支付准备可能增加对连接、系统互通和交易可靠性的关注，但目前没有可验证的ICT采购或供应商授标。跟踪尼泊尔央行、参与银行和支付机构公布的测试结果、准入范围、限额及正式上线日期，并核实赴印联网方式；未出现项目和预算前不建立采购机会。",
+                  "opportunityEn": "Analysis: cross-border payment preparations may increase attention to connectivity, interoperability and transaction reliability, but no ICT procurement or supplier award is established. Track official test results, eligibility, limits and launch dates from Nepal Rastra Bank, participating banks and payment providers, as well as connectivity arrangements for travel in India; do not create a procurement opportunity without a verified project and budget.",
+                  "links": [
+                    {
+                      "label": "加德满都邮报：尼泊尔赴印扫码支付准备（12月3日）",
+                      "labelEn": "The Kathmandu Post: preparations for Nepal-to-India QR payments (3 December)",
+                      "url": "https://kathmandupost.com/money/2026/12/03/nepalis-could-make-digital-payments-in-india-within-weeks"
+                    },
+                    {
+                      "label": "NepaliTelecom：银行应用与拟议测试（12月3日）",
+                      "labelEn": "NepaliTelecom: bank apps and planned testing (3 December)",
+                      "url": "https://www.nepalitelecom.com/2026/12/nepalis-pay-in-india-using-bank-apps-not-digital-wallets.html"
+                    }
+                  ]
+                },
                 {
                   "id": "np-mcc-compact-extension-reported-20261128",
                   "date": "2026-11-28",
@@ -699,11 +813,11 @@
         }
       },
       "stats": {
-        "news": 8,
-        "opportunities": 8,
+        "news": 10,
+        "opportunities": 10,
         "telegram": 0,
         "countryCounts": {
-          "np": 8
+          "np": 10
         }
       },
       "current": true
@@ -6601,12 +6715,12 @@
     ],
     "status": {
       "version": 1,
-      "lastCheckedAt": "2026-12-04T07:45:10+05:45",
+      "lastCheckedAt": "2026-12-05T14:52:41+05:45",
       "topics": {
         "ntc-realtime-billing-tender": {
           "reportItemId": "np-ntc-crtb-tender-20260923",
           "fingerprint": "913208cbed153a09e73c2c1adce7e714b04a756ec5c43f16cea92070480bbaf4",
-          "lastCheckedAt": "2026-12-04T07:45:10+05:45",
+          "lastCheckedAt": "2026-12-05T14:52:41+05:45",
           "lastChangeAt": "2026-10-20T11:48:26+05:45",
           "evidenceUrls": []
         }
