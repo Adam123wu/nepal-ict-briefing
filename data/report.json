@@ -1,13 +1,13 @@
 {
   "issue": "W49-50",
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "windowStart": "2026-11-28",
   "windowEnd": "2026-12-11",
   "period": "2026年11月28日—12月11日 · 尼泊尔独立版",
   "periodEn": "28 November–11 December 2026 · Nepal edition",
   "sourceFile": "nepal-w49-50.html",
-  "status": "12月5日复核：NTA公布月度用户订阅指标；尼印扫码支付准备推进但尚未确认商用上线；Nepal Telecom反驳计费系统报道。",
-  "statusEn": "5 December review: NTA published monthly subscription indicators; reciprocal Nepal–India QR payments remain under preparation; Nepal Telecom disputed billing-system reporting.",
+  "status": "12月6日复核：内阁建议颁布投资及基建相关条例，条文和总统颁布情况待核实；运营商与监管动态持续跟踪。",
+  "statusEn": "6 December review: the Cabinet recommended an investment and infrastructure ordinance; its provisions and presidential issuance remain unconfirmed. Operator and regulatory developments remain under review.",
   "summary": [
     "NTA公布Kartik 2083月度电信数据：Nepal Telecom光纤订阅数居第二；统计期与报告发布日期不同。",
     "尼泊尔赴印跨境扫码支付仍在准备，正式上线日期及适用范围待确认。",
@@ -15,7 +15,7 @@
     "Ncell高管称2029年后牌照及资产处置、2023年股权交易认可存在不确定，影响长期投资；这是公司立场，并非监管新决定。",
     "尼泊尔反腐委员会就历史光纤合同起诉Nepal Telecom前高管等7人；案件仍为检方指控，未见本案定罪结论。",
     "媒体称Ncell于11月30日关闭加德满都谷地三个地区的3G服务；全国退网目标为12月17日，仍待运营商后续确认。",
-    "外长11月29日表示政府正研究投资相关法律改革；拟修改法律及具体条款尚未公布，ICT投资影响待核实。",
+    "12月5日内阁建议总统颁布投资、基础设施及良治相关条例；具体条文与总统颁布情况尚待核实。",
     "Nepal Telecom于11月30日发生网络故障；公司12月4日反驳计费系统导致网络中断及损失的报道，最终根因仍待核实。",
     "WorldLink推出有条件的两小时故障处理承诺：媒体报道适用于200 Mbps及以上套餐，未按时解决可补偿两天服务；正式条款及实际履约效果待核实。",
     "媒体于11月28日至29日报道尼泊尔拟就MCC输电及道路项目申请延长最多一年；内阁决定的具体日期未披露，延期仍须美方审议。"
@@ -27,7 +27,7 @@
     "An Ncell executive says uncertainty over licensing and assets after 2029 and recognition of its 2023 share transaction affects long-term investment; this is the company's position, not a new regulatory decision.",
     "Nepal's anti-corruption commission has filed charges against seven individuals including a former Nepal Telecom executive over a historical optical-fibre contract; the allegations do not establish a conviction in this case.",
     "Media report that Ncell switched off 3G in three Kathmandu Valley districts on 30 November. Nationwide completion is targeted for 17 December and remains to be confirmed by the operator.",
-    "On 29 November the foreign minister said the government is considering investment-related legal reforms. The laws and provisions to be changed remain undisclosed and any ICT investment impact is unverified.",
+    "On 5 December the Cabinet recommended an ordinance on investment, infrastructure and governance; the provisions and presidential issuance remain unconfirmed.",
     "Nepal Telecom experienced a network disruption on 30 November. On 4 December the company disputed reporting linking its billing system to outages and alleged losses; the final root cause remains unconfirmed.",
     "WorldLink announced a conditional two-hour fault-resolution commitment: media report it applies to packages of 200 Mbps or above, with two days of service as compensation if the deadline is missed. Formal terms and actual performance remain to be verified.",
     "On 28–29 November, media reported that Nepal intends to seek up to a one-year extension for the MCC electricity transmission and road projects. The Cabinet decision date was not disclosed, and the extension remains subject to US review."
@@ -343,14 +343,14 @@
             {
               "id": "np-investment-legal-reform-minister-20261129",
               "date": "2026-11-29",
-              "title": "外长称政府研究投资法律改革，具体条款尚待公布",
-              "titleEn": "Foreign minister says investment-law reforms are under consideration; details remain pending",
-              "badge": "外长公开表态 · 法律改革研究阶段",
-              "badgeEn": "Foreign minister's public remarks · legal reform under consideration",
-              "text": "OnlineKhabar报道，外交部长Shishir Khanal于11月29日在加德满都第六选区与居民交流时表示，政府正研究法律和监管调整，以改善产业、商业与投资环境；报道说拟修改的法律及便利措施将在未来数周公布。另一家媒体转述的时间说法不同，具体公布及立法时间尚不确定；现有报道未列明将修改的法律、条文或对电信和ICT外资的直接影响。作为此前背景，Radio Nepal报道，总理及部长会议办公室在11月27日公布的工作进展中称，国家电信政策草案仍在修改，旨在便利外国科技企业审批的特别投资政策仍在研究；这两项属于前期进展，不代表本期出台新规。",
-              "textEn": "OnlineKhabar reported that Foreign Minister Shishir Khanal told residents of Kathmandu constituency 6 on 29 November that the government was considering legal and regulatory changes to improve conditions for industry, business and investment. It reported that the laws and facilitation measures under consideration would be announced in the coming weeks. Another outlet gave a different timeframe, so the publication and legislative schedule remain uncertain; the reports do not identify the laws, provisions or direct effects on telecom and ICT foreign investment. As earlier background, Radio Nepal reported that the Office of the Prime Minister and Council of Ministers' progress update released on 27 November said the draft national telecommunications policy remained under revision and a special policy to facilitate approvals for foreign technology firms was under study. These are previous-period developments, not new rules enacted in this issue.",
-              "opportunity": "研判：投资便利是政府表态方向，尚不能推断审批已简化或特定ICT投资项目获批。应追踪议会、主管部门和政府公报中正式提案、拟修改条文、审批范围及生效日期，并核实外资科技企业政策是否形成正式文件；在此之前，不把意向视为已生效法规或设备采购。",
-              "opportunityEn": "Analysis: investment facilitation is a stated government objective, not evidence that approvals have been simplified or a particular ICT investment approved. Track formal proposals, proposed provisions, approval scope and effective dates through Parliament, responsible ministries and the government gazette, and check whether a formal foreign-tech policy is published. These intentions do not establish an effective rule or equipment procurement.",
+              "title": "内阁建议颁布投资及基建相关条例，条文与生效情况待核实",
+              "titleEn": "Cabinet recommends investment and infrastructure ordinance; text and effect remain unconfirmed",
+              "badge": "内阁建议 · 总统颁布情况待核实",
+              "badgeEn": "Cabinet recommendation · presidential issuance unconfirmed",
+              "text": "OnlineKhabar报道，外交部长Shishir Khanal于11月29日在加德满都第六选区与居民交流时表示，政府正研究法律和监管调整，以改善产业、商业与投资环境；报道说拟修改的法律及便利措施将在未来数周公布。另一家媒体转述的时间说法不同，具体公布及立法时间尚不确定；现有报道未列明将修改的法律、条文或对电信和ICT外资的直接影响。作为此前背景，Radio Nepal报道，总理及部长会议办公室在11月27日公布的工作进展中称，国家电信政策草案仍在修改，旨在便利外国科技企业审批的特别投资政策仍在研究；这两项属于前期进展，不代表本期出台新规。 后续进展：据人民评论12月5日援引通信部长秘书处，内阁当天决定向总统建议颁布涉及投资便利、基础设施和良治法律修订的条例。具体拟修改法律及条文尚未由该报道列明；截至12月6日复核，尚未核实总统已颁布该项条例或其生效，不能把建议视为现行法规。",
+              "textEn": "OnlineKhabar reported that Foreign Minister Shishir Khanal told residents of Kathmandu constituency 6 on 29 November that the government was considering legal and regulatory changes to improve conditions for industry, business and investment. It reported that the laws and facilitation measures under consideration would be announced in the coming weeks. Another outlet gave a different timeframe, so the publication and legislative schedule remain uncertain; the reports do not identify the laws, provisions or direct effects on telecom and ICT foreign investment. As earlier background, Radio Nepal reported that the Office of the Prime Minister and Council of Ministers' progress update released on 27 November said the draft national telecommunications policy remained under revision and a special policy to facilitate approvals for foreign technology firms was under study. These are previous-period developments, not new rules enacted in this issue. Update: on 5 December, People’s Review cited the communications minister’s secretariat saying that the Cabinet decided that day to recommend presidential issuance of an ordinance amending laws related to investment facilitation, infrastructure and good governance. The report does not identify the laws or provisions to be amended. As of this 6 December review, presidential issuance and commencement have not been confirmed; a recommendation is not an effective rule.",
+              "opportunity": "研判：内阁建议使投资政策改革进入更具体的程序阶段，仍不能据此认定审批已简化或特定ICT项目获批。应跟踪总统府及政府公报是否公布该条例、正式文本、具体修改条款与生效日期；同时向主管部门核实外资科技企业审批政策及适用范围。没有项目与预算前，不推断设备采购。",
+              "opportunityEn": "Analysis: the Cabinet recommendation advances the investment-policy discussion to a more specific procedural stage, but it does not establish simplified approvals or approval of a particular ICT project. Track presidential and gazette announcements for issuance, the official text, amended provisions and commencement; also verify the scope of any foreign-tech approval policy with the responsible ministry. Do not infer equipment procurement without a project and budget.",
               "links": [
                 {
                   "label": "OnlineKhabar：外长谈投资法律改革（11月29日）",
@@ -361,6 +361,11 @@
                   "label": "Radio Nepal：总理办公室前期政策进展报道（11月28日，回顾截至11月27日）",
                   "labelEn": "Radio Nepal: earlier PMO policy progress (28 November report, covering through 27 November)",
                   "url": "https://radionepalonline.com/en/2026/11/28/439345.html"
+                },
+                {
+                  "label": "People’s Review：内阁建议总统颁布投资及基建相关条例（12月5日）",
+                  "labelEn": "People’s Review: Cabinet recommends investment and infrastructure ordinance (5 December)",
+                  "url": "https://peoplesreview.com.np/2026/12/05/cabinet-meetings-five-decisions/"
                 }
               ]
             }
