@@ -44,15 +44,16 @@
   },
   "report": {
     "issue": "W49-50",
-    "generated": "2026-12-06",
+    "generated": "2026-12-07",
     "windowStart": "2026-11-28",
     "windowEnd": "2026-12-11",
     "period": "2026年11月28日—12月11日 · 尼泊尔独立版",
     "periodEn": "28 November–11 December 2026 · Nepal edition",
     "sourceFile": "nepal-w49-50.html",
-    "status": "12月6日复核：内阁建议颁布投资及基建相关条例，条文和总统颁布情况待核实；运营商与监管动态持续跟踪。",
-    "statusEn": "6 December review: the Cabinet recommended an investment and infrastructure ordinance; its provisions and presidential issuance remain unconfirmed. Operator and regulatory developments remain under review.",
+    "status": "12月7日复核：通信部长谈达尔楚拉偏远地区覆盖计划；投资条例仍待核实总统颁布及生效。",
+    "statusEn": "7 December review: the communications minister discussed remote Darchula coverage plans; presidential issuance and commencement of the investment ordinance remain unconfirmed.",
     "summary": [
+      "通信部长谈及向Api Himal大本营及达尔楚拉偏远地区扩展通信，具体站点、招标和开通时间待核实。",
       "NTA公布Kartik 2083月度电信数据：Nepal Telecom光纤订阅数居第二；统计期与报告发布日期不同。",
       "尼泊尔赴印跨境扫码支付仍在准备，正式上线日期及适用范围待确认。",
       "通信部长在残疾人日活动中呼吁关注AI与通信服务无障碍；媒体未报道具体新规、预算或采购。",
@@ -65,6 +66,7 @@
       "媒体于11月28日至29日报道尼泊尔拟就MCC输电及道路项目申请延长最多一年；内阁决定的具体日期未披露，延期仍须美方审议。"
     ],
     "summaryEn": [
+      "The communications minister discussed extending service to Api Himal Base Camp and remote Darchula; specific sites, tender details and launch timing remain unverified.",
       "NTA published Kartik 2083 indicators showing Nepal Telecom second in fibre subscriptions; the reporting period differs from the publication date.",
       "Reciprocal Nepal-to-India QR payments remain under preparation; the commercial launch and final scope await confirmation.",
       "At a disability rights event, the communications minister called for accessible AI and communications services; the reporting disclosed no new regulation, budget or procurement.",
@@ -195,6 +197,40 @@
             "category": "本国部委最新动态",
             "categoryEn": "Ministry and regulator developments",
             "items": [
+              {
+                "id": "np-apihimal-connectivity-plan-20261207",
+                "date": "2026-12-07",
+                "title": "通信部长回应 Apihimal 大本营及达尔楚拉偏远地区通信需求",
+                "titleEn": "Communications minister addresses connectivity gaps in Api Himal and remote Darchula",
+                "badge": "部长表态 · 规划及采购进度待核实",
+                "badgeEn": "Ministerial remarks · plans and procurement status require verification",
+                "text": "Radio Nepal、TechPana及Nepal News报道，12月7日通信部长Bikram Timilsina与议员及地方代表会面时表示，政府计划改善达尔楚拉偏远地区通信，并将推进向Api Himal大本营提供通信服务所需的技术与基础设施工作。代表团提出，Tinkar尚无电信服务，Chhangru的Nepal Telecom覆盖有限，Malikarjun部分地区存在信号问题。部长称正在评估塔站及供电、电池和容量问题，设备采购和新增塔站程序正在推进，并再次提及全国约1,600个新站点的计划。该全国计划此前于11月18日已有公开表态，不是12月7日新提出的1,600站项目；报道未披露大本营实际开通日期、具体招标编号、预算或供应商，不能据此认定项目已完工或授标。",
+                "textEn": "Radio Nepal, TechPana and Nepal News reported that, at a 7 December meeting with lawmakers and local representatives, Communications Minister Bikram Timilsina said the government planned to improve connectivity in remote Darchula and would advance the technical and infrastructure work needed to bring service to Api Himal Base Camp. The delegation cited a lack of telecom service in Tinkar, limited Nepal Telecom coverage in Chhangru and signal gaps in parts of Malikarjun. The minister said tower status, electricity, batteries and capacity were being assessed, that equipment procurement and processes for additional towers were progressing, and again referred to a nationwide plan for approximately 1,600 new sites. This nationwide plan had already been discussed publicly on 18 November and is not a new 1,600-site project announced on 7 December. The reports do not provide an actual Base Camp service date, specific tender ID, budget or supplier; they do not establish project completion or an award.",
+                "opportunity": "研判：山区覆盖与塔站供电、备用电池和容量是值得核验的客户需求，目前仅有部长表态，不能确认设备清单或新增订单。下一步跟踪通信部、Nepal Telecom及采购平台的正式项目公告、招标编号、范围和预算，核对站点选址、供电条件、投标及授标状态；品牌与厂商尚未披露。",
+                "opportunityEn": "Analysis: mountain coverage, site power, backup batteries and capacity are customer needs to verify. The minister’s remarks do not establish an equipment list or a new order. Track formal notices from the communications ministry, Nepal Telecom and the procurement platform for project and tender IDs, scope and budget; check site selection, power conditions, bidding and award status. Brands and suppliers are undisclosed.",
+                "links": [
+                  {
+                    "label": "Radio Nepal：部长与代表团会面（12月7日）",
+                    "labelEn": "Radio Nepal: minister meets delegation (7 December)",
+                    "url": "https://radionepalonline.com/2026/12/07/753966.html"
+                  },
+                  {
+                    "label": "TechPana：部长谈达尔楚拉覆盖计划（12月7日）",
+                    "labelEn": "TechPana: minister on Darchula connectivity plans (7 December)",
+                    "url": "https://techpana.com/ne/articles/nepal-government-expand-basecamp-telecom/"
+                  },
+                  {
+                    "label": "Nepal News：部长会见代表团（12月7日）",
+                    "labelEn": "Nepal News: minister meets delegation (7 December)",
+                    "url": "https://english.nepalnews.com/s/nation/telecom-services-to-reach-api-himal-base-camp-soon-says-minister-timilsina/"
+                  },
+                  {
+                    "label": "Technology Khabar：全国站点计划早前表态（11月18日）",
+                    "labelEn": "Technology Khabar: prior nationwide site-plan remarks (18 November)",
+                    "url": "https://www.technologykhabar.com/2026/11/18/260824/"
+                  }
+                ]
+              },
               {
                 "id": "np-minister-digital-accessibility-20261203",
                 "date": "2026-12-03",
@@ -428,26 +464,27 @@
       }
     },
     "stats": {
-      "news": 10,
-      "opportunities": 10,
+      "news": 11,
+      "opportunities": 11,
       "telegram": 0,
       "countryCounts": {
-        "np": 10
+        "np": 11
       }
     }
   },
   "issues": [
     {
       "issue": "W49-50",
-      "generated": "2026-12-06",
+      "generated": "2026-12-07",
       "windowStart": "2026-11-28",
       "windowEnd": "2026-12-11",
       "period": "2026年11月28日—12月11日 · 尼泊尔独立版",
       "periodEn": "28 November–11 December 2026 · Nepal edition",
       "sourceFile": "nepal-w49-50.html",
-      "status": "12月6日复核：内阁建议颁布投资及基建相关条例，条文和总统颁布情况待核实；运营商与监管动态持续跟踪。",
-      "statusEn": "6 December review: the Cabinet recommended an investment and infrastructure ordinance; its provisions and presidential issuance remain unconfirmed. Operator and regulatory developments remain under review.",
+      "status": "12月7日复核：通信部长谈达尔楚拉偏远地区覆盖计划；投资条例仍待核实总统颁布及生效。",
+      "statusEn": "7 December review: the communications minister discussed remote Darchula coverage plans; presidential issuance and commencement of the investment ordinance remain unconfirmed.",
       "summary": [
+        "通信部长谈及向Api Himal大本营及达尔楚拉偏远地区扩展通信，具体站点、招标和开通时间待核实。",
         "NTA公布Kartik 2083月度电信数据：Nepal Telecom光纤订阅数居第二；统计期与报告发布日期不同。",
         "尼泊尔赴印跨境扫码支付仍在准备，正式上线日期及适用范围待确认。",
         "通信部长在残疾人日活动中呼吁关注AI与通信服务无障碍；媒体未报道具体新规、预算或采购。",
@@ -460,6 +497,7 @@
         "媒体于11月28日至29日报道尼泊尔拟就MCC输电及道路项目申请延长最多一年；内阁决定的具体日期未披露，延期仍须美方审议。"
       ],
       "summaryEn": [
+        "The communications minister discussed extending service to Api Himal Base Camp and remote Darchula; specific sites, tender details and launch timing remain unverified.",
         "NTA published Kartik 2083 indicators showing Nepal Telecom second in fibre subscriptions; the reporting period differs from the publication date.",
         "Reciprocal Nepal-to-India QR payments remain under preparation; the commercial launch and final scope await confirmation.",
         "At a disability rights event, the communications minister called for accessible AI and communications services; the reporting disclosed no new regulation, budget or procurement.",
@@ -590,6 +628,40 @@
               "category": "本国部委最新动态",
               "categoryEn": "Ministry and regulator developments",
               "items": [
+                {
+                  "id": "np-apihimal-connectivity-plan-20261207",
+                  "date": "2026-12-07",
+                  "title": "通信部长回应 Apihimal 大本营及达尔楚拉偏远地区通信需求",
+                  "titleEn": "Communications minister addresses connectivity gaps in Api Himal and remote Darchula",
+                  "badge": "部长表态 · 规划及采购进度待核实",
+                  "badgeEn": "Ministerial remarks · plans and procurement status require verification",
+                  "text": "Radio Nepal、TechPana及Nepal News报道，12月7日通信部长Bikram Timilsina与议员及地方代表会面时表示，政府计划改善达尔楚拉偏远地区通信，并将推进向Api Himal大本营提供通信服务所需的技术与基础设施工作。代表团提出，Tinkar尚无电信服务，Chhangru的Nepal Telecom覆盖有限，Malikarjun部分地区存在信号问题。部长称正在评估塔站及供电、电池和容量问题，设备采购和新增塔站程序正在推进，并再次提及全国约1,600个新站点的计划。该全国计划此前于11月18日已有公开表态，不是12月7日新提出的1,600站项目；报道未披露大本营实际开通日期、具体招标编号、预算或供应商，不能据此认定项目已完工或授标。",
+                  "textEn": "Radio Nepal, TechPana and Nepal News reported that, at a 7 December meeting with lawmakers and local representatives, Communications Minister Bikram Timilsina said the government planned to improve connectivity in remote Darchula and would advance the technical and infrastructure work needed to bring service to Api Himal Base Camp. The delegation cited a lack of telecom service in Tinkar, limited Nepal Telecom coverage in Chhangru and signal gaps in parts of Malikarjun. The minister said tower status, electricity, batteries and capacity were being assessed, that equipment procurement and processes for additional towers were progressing, and again referred to a nationwide plan for approximately 1,600 new sites. This nationwide plan had already been discussed publicly on 18 November and is not a new 1,600-site project announced on 7 December. The reports do not provide an actual Base Camp service date, specific tender ID, budget or supplier; they do not establish project completion or an award.",
+                  "opportunity": "研判：山区覆盖与塔站供电、备用电池和容量是值得核验的客户需求，目前仅有部长表态，不能确认设备清单或新增订单。下一步跟踪通信部、Nepal Telecom及采购平台的正式项目公告、招标编号、范围和预算，核对站点选址、供电条件、投标及授标状态；品牌与厂商尚未披露。",
+                  "opportunityEn": "Analysis: mountain coverage, site power, backup batteries and capacity are customer needs to verify. The minister’s remarks do not establish an equipment list or a new order. Track formal notices from the communications ministry, Nepal Telecom and the procurement platform for project and tender IDs, scope and budget; check site selection, power conditions, bidding and award status. Brands and suppliers are undisclosed.",
+                  "links": [
+                    {
+                      "label": "Radio Nepal：部长与代表团会面（12月7日）",
+                      "labelEn": "Radio Nepal: minister meets delegation (7 December)",
+                      "url": "https://radionepalonline.com/2026/12/07/753966.html"
+                    },
+                    {
+                      "label": "TechPana：部长谈达尔楚拉覆盖计划（12月7日）",
+                      "labelEn": "TechPana: minister on Darchula connectivity plans (7 December)",
+                      "url": "https://techpana.com/ne/articles/nepal-government-expand-basecamp-telecom/"
+                    },
+                    {
+                      "label": "Nepal News：部长会见代表团（12月7日）",
+                      "labelEn": "Nepal News: minister meets delegation (7 December)",
+                      "url": "https://english.nepalnews.com/s/nation/telecom-services-to-reach-api-himal-base-camp-soon-says-minister-timilsina/"
+                    },
+                    {
+                      "label": "Technology Khabar：全国站点计划早前表态（11月18日）",
+                      "labelEn": "Technology Khabar: prior nationwide site-plan remarks (18 November)",
+                      "url": "https://www.technologykhabar.com/2026/11/18/260824/"
+                    }
+                  ]
+                },
                 {
                   "id": "np-minister-digital-accessibility-20261203",
                   "date": "2026-12-03",
@@ -823,11 +895,11 @@
         }
       },
       "stats": {
-        "news": 10,
-        "opportunities": 10,
+        "news": 11,
+        "opportunities": 11,
         "telegram": 0,
         "countryCounts": {
-          "np": 10
+          "np": 11
         }
       },
       "current": true
@@ -6682,12 +6754,12 @@
     ],
     "status": {
       "version": 1,
-      "lastCheckedAt": "2026-12-06T14:39:35+05:45",
+      "lastCheckedAt": "2026-12-07T15:37:48+05:45",
       "topics": {
         "ntc-realtime-billing-tender": {
           "reportItemId": "np-ntc-crtb-tender-20260923",
           "fingerprint": "913208cbed153a09e73c2c1adce7e714b04a756ec5c43f16cea92070480bbaf4",
-          "lastCheckedAt": "2026-12-06T14:39:35+05:45",
+          "lastCheckedAt": "2026-12-07T15:37:48+05:45",
           "lastChangeAt": "2026-10-20T11:48:26+05:45",
           "evidenceUrls": []
         }
