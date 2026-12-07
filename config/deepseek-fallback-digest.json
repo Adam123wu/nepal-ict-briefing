@@ -1,44 +1,12 @@
 {
-  "status": "pending_codex_review",
-  "statusEn": "Pending Codex review",
-  "generatedAt": "2026-12-07T02:17:02.435705+00:00",
+  "status": "clear",
+  "statusEn": "Clear after Codex review",
+  "generatedAt": "2026-12-07T18:37:52Z",
   "reviewDate": "2026-12-07",
   "sourceCandidateGeneratedAt": "2026-12-07T02:16:43.983180+00:00",
   "model": "deepseek-flash",
-  "note": "DeepSeek 已读取可访问的公开网页正文，生成中英文摘要和条件性影响分析。内容未经 Codex 人工式审校，日期由来源链接推定，不能视为独立事实核验；不计入已核验新闻或商机。",
-  "noteEn": "DeepSeek read accessible public webpage text and generated bilingual summaries and conditional analysis. This is not Codex editorial review or independent fact verification. Dates are inferred from source URLs; entries are excluded from reviewed-news and opportunity counts.",
-  "usage": {
-    "prompt_tokens": 5105,
-    "completion_tokens": 733,
-    "total_tokens": 5838,
-    "prompt_tokens_details": {
-      "cached_tokens": 384
-    },
-    "prompt_cache_hit_tokens": 384,
-    "prompt_cache_miss_tokens": 4721
-  },
-  "items": [
-    {
-      "id": "5ca05c1cf073dd70c222",
-      "date": "2026-12-06",
-      "url": "https://radionepalonline.com/en/2026/12/06/439669.html",
-      "sourceId": "np-radio-nepal",
-      "sourceName": "Radio Nepal public broadcaster",
-      "sourceTier": "T1",
-      "title": "外交部长卡纳尔在多哈与卡塔尔劳工部长阿尔马里博士举行双边会谈",
-      "titleEn": "Foreign Minister Khanal holds bilateral talks with Qatari Labour Minister Dr. Al Marri in Doha",
-      "section": "政府与监管动态",
-      "sectionEn": "Government & regulation",
-      "status": "DeepSeek 正文分析 · 待 Codex 核验",
-      "statusEn": "DeepSeek article analysis · pending Codex review",
-      "summary": "据Radio Nepal报道，外交部长希西尔·卡纳尔在多哈出席第24届多哈论坛期间，与卡塔尔劳工部长阿里·本·赛义德·本·萨米赫·阿尔马里举行双边会谈。报道称，双方讨论集中在加强尼泊尔与卡塔尔在劳工领域的双边合作，以及保障在海湾国家就业的尼泊尔工人的权利、利益与福利。报道还称，卡纳尔感谢卡塔尔政府对尼泊尔移民工人的持续支持，双方重申致力于促进安全、有序和体面的劳工移民。报道指出，卡塔尔仍是尼泊尔主要的外国就业目的地之一。上述内容均为该报道的表述，会谈是否达成具体成果尚不明确。",
-      "summaryEn": "Radio Nepal reported that Foreign Minister Shisir Khanal held a bilateral meeting with Qatari Minister of Labour Dr. Ali bin Saeed bin Samikh Al Marri in Doha, on the sidelines of the 24th Doha Forum. The report said discussions focused on strengthening Nepal-Qatar cooperation in the labour sector and on safeguarding the rights, interests and welfare of Nepali workers in the Gulf nation. It also said Khanal thanked Qatar's government for its continued support for Nepali migrant workers, and that both sides reaffirmed a commitment to safe, orderly and dignified labour migration. Qatar remains a major foreign employment destination for Nepal, according to the report. The meeting's concrete outcomes are not specified.",
-      "analysis": "若报道所述会谈内容准确，其潜在影响主要面向在卡塔尔务工的尼泊尔劳工，而非尼泊尔国内消费者或ICT用户；目前没有信息显示会谈涉及电信、数字服务或技术合作。报道仅描述会谈议题与双方表态，未提及任何协议、数字或时间表，因此无法判断是否会产生可执行的政策变化。需要进一步核实尼泊尔外交部或卡塔尔劳工部的会后声明或联合表态，以确认是否形成具体承诺。证据缺口包括会谈成果文件、后续落实机制以及劳工权益改善的可衡量指标。",
-      "analysisEn": "If the reported talks proceeded as described, the likely impact would fall mainly on Nepali workers in Qatar rather than on domestic consumers or ICT users; nothing in the report indicates discussion of telecommunications, digital services or technology cooperation. The article describes topics and statements only, giving no agreements, figures or timelines, so it is not possible to judge whether any enforceable policy change will follow. A next verification step would be to check post-meeting statements from Nepal's Ministry of Foreign Affairs or Qatar's labour ministry, or any joint readout, to confirm whether specific commitments were made. Evidence gaps include outcome documents, follow-up mechanisms and measurable indicators of labour-rights improvements.",
-      "sourceSha256": "d95194dcf6641f2f422efbc2dfd3f1b1b57918e4de82c8d6c713cf9774a28775",
-      "sourceTextChars": 861,
-      "dateBasis": "URL-derived; event date requires review",
-      "evidenceId": "5ca05c1cf073dd70c222:1"
-    }
-  ]
+  "note": "兜底候选已逐条核验并处理。",
+  "noteEn": "Fallback source articles were reviewed individually and dispositioned.",
+  "usage": null,
+  "items": []
 }
