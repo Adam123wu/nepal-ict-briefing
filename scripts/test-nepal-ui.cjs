@@ -83,6 +83,12 @@ const server=http.createServer((req,res)=>{
  assert.equal((await page.locator(`[data-issue="${portal.report.issue}"] .accordion`).innerText()).includes('对外关系与市场影响'),external.items.length>0,'External-relations heading must reflect current-period content rather than a fixed placeholder');
  for(const language of ['English','中文']){
   await page.getByRole('button',{name:language,exact:true}).click();
+  if(language==='English' && competitorHasNews){
+   const reportItem=sections.find(section=>section.category==='ICT 竞争对手最新动态').items[0];
+   const card=page.locator('.news-card').filter({hasText:reportItem.titleEn});
+   if(reportItem.badgeEn)assert((await card.innerText()).includes(reportItem.badgeEn),'English badge must retain the report’s qualification');
+   if(reportItem.links?.[0]?.labelEn)assert((await card.innerText()).includes(reportItem.links[0].labelEn),'English sources must retain their labels');
+  }
   const typography=await page.locator('.social-story').first().evaluate(el=>{
    const style=s=>getComputedStyle(el.querySelector(s));
    return {title:parseFloat(style('h3').fontSize),body:parseFloat(style('.story-summary').fontSize),link:parseFloat(style('.story-source').fontSize),line:parseFloat(style('.story-summary').lineHeight)};

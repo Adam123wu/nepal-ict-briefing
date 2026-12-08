@@ -13,11 +13,12 @@ type Item = {
   titleEn: string;
   date: string;
   badge: string;
+  badgeEn?: string;
   text: string;
   textEn: string;
   opportunity: string;
   opportunityEn: string;
-  links: {label: string; url: string}[];
+  links: {label: string; labelEn?: string; url: string}[];
 };
 
 const trackedIds = new Set(tracking.topics.filter((topic) => topic.enabled).map((topic) => topic.reportItemId));
@@ -79,13 +80,13 @@ export function BriefingView({ countries, language, showCompetitorWatch = true, 
             {competitor && showCompetitorWatch && <CompetitorWatch en={isEnglish}/>}
             {!competitor && !section.items.length && <p className="section-sub">{index===10 ? (isEnglish ? "See Important social updates above. Cross-platform mentions of existing stories are not counted as additional events." : "请见上方重要社媒快讯。同一事件的多平台传播不重复计入新闻。") : (isEnglish ? "No additional current-period event has been verified for this topic. Historical announcements and uncorroborated claims are excluded." : "本期未核实到本专题可新增的独立事件；不以历史公告或未证实线索填充。")}</p>}
             {section.items.map((item, itemIndex) => <article className="news-card" key={`${country}-${section.category}-${item.title}-${itemIndex}`}>
-              <div className="feed-meta"><span>{item.date || (isEnglish ? "Current period" : "本期")}</span>{item.badge && <Badge tone="green">{isEnglish ? englishBadge(item.badge) : item.badge}</Badge>}</div>
+              <div className="feed-meta"><span>{item.date || (isEnglish ? "Current period" : "本期")}</span>{item.badge && <Badge tone="green">{isEnglish ? (item.badgeEn || englishBadge(item.badge)) : item.badge}</Badge>}</div>
               <h3 className="news-title">{isEnglish ? item.titleEn : item.title}</h3>
               {item.id && <a className={`tracking-button ${trackedIds.has(item.id) ? "tracking-button-active" : ""}`} href={trackingRequestUrl(item, language)} target="_blank" rel="noreferrer">
                 {trackedIds.has(item.id) ? <BellRing size={14}/> : <Bell size={14}/>} {trackedIds.has(item.id) ? (isEnglish ? "Tracking daily" : "每日跟踪中") : (isEnglish ? "Track updates" : "持续跟踪")}
               </a>}
               <p className="news-text">{isEnglish ? item.textEn : item.text}</p>
-              {item.links?.map((link) => <a className="feed-link" href={link.url} target="_blank" rel="noreferrer" key={link.url}>{isEnglish ? "Source" : link.label} <ExternalLink size={11} style={{display: "inline"}}/></a>)}
+              {item.links?.map((link) => <a className="feed-link" href={link.url} target="_blank" rel="noreferrer" key={link.url}>{isEnglish ? (link.labelEn || "Source") : link.label} <ExternalLink size={11} style={{display: "inline"}}/></a>)}
               {item.opportunity && <div className="opportunity">{isEnglish ? item.opportunityEn : item.opportunity}</div>}
             </article>)}
           </div>}
