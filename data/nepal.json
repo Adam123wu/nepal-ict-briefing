@@ -44,39 +44,43 @@
   },
   "report": {
     "issue": "W49-50",
-    "generated": "2026-12-07",
+    "generated": "2026-12-08",
     "windowStart": "2026-11-28",
     "windowEnd": "2026-12-11",
     "period": "2026年11月28日—12月11日 · 尼泊尔独立版",
     "periodEn": "28 November–11 December 2026 · Nepal edition",
     "sourceFile": "nepal-w49-50.html",
-    "status": "12月7日复核：通信部长谈达尔楚拉偏远地区覆盖计划；投资条例仍待核实总统颁布及生效。",
-    "statusEn": "7 December review: the communications minister discussed remote Darchula coverage plans; presidential issuance and commencement of the investment ordinance remain unconfirmed.",
+    "status": "12月8日复核：媒体报道亚信及浩鲸申请Nepal Telecom计费招标；MCC延期程序与投资条例仍须核对正式文件。",
+    "statusEn": "8 December review: media report AsiaInfo and Whale Cloud applications for Nepal Telecom’s billing tender; MCC extension procedures and investment ordinances require formal documentation.",
     "summary": [
+      "媒体称亚信与浩鲸申请 Nepal Telecom 计费系统招标；官方名单、资格与中标结果待核实。",
+      "政府宣布博特科西洪灾失踪人员死亡，拉苏瓦地区公布救助进展；未披露新增通信中断。",
       "通信部长谈及向Api Himal大本营及达尔楚拉偏远地区扩展通信，具体站点、招标和开通时间待核实。",
       "NTA公布Kartik 2083月度电信数据：Nepal Telecom光纤订阅数居第二；统计期与报告发布日期不同。",
       "尼泊尔赴印跨境扫码支付仍在准备，正式上线日期及适用范围待确认。",
       "通信部长在残疾人日活动中呼吁关注AI与通信服务无障碍；媒体未报道具体新规、预算或采购。",
-      "Ncell高管称2029年后牌照及资产处置、2023年股权交易认可存在不确定，影响长期投资；这是公司立场，并非监管新决定。",
+      "Ncell牌照及资产前景仍待明确；媒体称电信监管机构已就草案提建议，正式条文及立法结果尚未确定。",
       "尼泊尔反腐委员会就历史光纤合同起诉Nepal Telecom前高管等7人；案件仍为检方指控，未见本案定罪结论。",
       "媒体称Ncell于11月30日关闭加德满都谷地三个地区的3G服务；全国退网目标为12月17日，仍待运营商后续确认。",
-      "12月5日内阁建议总统颁布投资、基础设施及良治相关条例；具体条文与总统颁布情况尚待核实。",
+      "内阁建议总统颁布投资等条例；12月8日报道称总统府正在审阅，正式条文及生效状态待核。",
       "Nepal Telecom于11月30日发生网络故障；公司12月4日反驳计费系统导致网络中断及损失的报道，最终根因仍待核实。",
       "WorldLink推出有条件的两小时故障处理承诺：媒体报道适用于200 Mbps及以上套餐，未按时解决可补偿两天服务；正式条款及实际履约效果待核实。",
-      "媒体于11月28日至29日报道尼泊尔拟就MCC输电及道路项目申请延长最多一年；内阁决定的具体日期未披露，延期仍须美方审议。"
+      "媒体报道尼美同意MCC项目延期至2029年8月30日；董事会后续程序的报道不一，正式修订文本待核。"
     ],
     "summaryEn": [
+      "Media report AsiaInfo and Whale Cloud applied for Nepal Telecom’s billing tender; the official bidder list, qualification and award remain unverified.",
+      "Authorities declared people missing in the Bhotekoshi floods dead and Rasuwa reported relief progress; no new communications outage was disclosed.",
       "The communications minister discussed extending service to Api Himal Base Camp and remote Darchula; specific sites, tender details and launch timing remain unverified.",
       "NTA published Kartik 2083 indicators showing Nepal Telecom second in fibre subscriptions; the reporting period differs from the publication date.",
       "Reciprocal Nepal-to-India QR payments remain under preparation; the commercial launch and final scope await confirmation.",
       "At a disability rights event, the communications minister called for accessible AI and communications services; the reporting disclosed no new regulation, budget or procurement.",
-      "An Ncell executive says uncertainty over licensing and assets after 2029 and recognition of its 2023 share transaction affects long-term investment; this is the company's position, not a new regulatory decision.",
+      "Ncell’s licence and asset outlook remains uncertain. Media report regulator suggestions on a draft telecom law; final terms and the legislative outcome are not established.",
       "Nepal's anti-corruption commission has filed charges against seven individuals including a former Nepal Telecom executive over a historical optical-fibre contract; the allegations do not establish a conviction in this case.",
       "Media report that Ncell switched off 3G in three Kathmandu Valley districts on 30 November. Nationwide completion is targeted for 17 December and remains to be confirmed by the operator.",
-      "On 5 December the Cabinet recommended an ordinance on investment, infrastructure and governance; the provisions and presidential issuance remain unconfirmed.",
+      "The Cabinet recommended investment-related ordinances; on 8 December media reported presidential review, while the official text and commencement remain unconfirmed.",
       "Nepal Telecom experienced a network disruption on 30 November. On 4 December the company disputed reporting linking its billing system to outages and alleged losses; the final root cause remains unconfirmed.",
       "WorldLink announced a conditional two-hour fault-resolution commitment: media report it applies to packages of 200 Mbps or above, with two days of service as compensation if the deadline is missed. Formal terms and actual performance remain to be verified.",
-      "On 28–29 November, media reported that Nepal intends to seek up to a one-year extension for the MCC electricity transmission and road projects. The Cabinet decision date was not disclosed, and the extension remains subject to US review."
+      "Media report that Nepal and MCC agreed to extend the compact through 30 August 2029; reporting differs on subsequent board procedure and the formal amendment requires verification."
     ],
     "countries": {
       "np": {
@@ -115,19 +119,29 @@
               {
                 "id": "np-ncell-licence-investment-position-20261203",
                 "date": "2026-12-03",
-                "title": "Ncell高管：牌照与股权不确定性影响长期投资",
-                "titleEn": "Ncell executive: licence and ownership uncertainty weighs on long-term investment",
-                "badge": "Ncell高管署名观点 · 非监管决定",
-                "badgeEn": "Ncell executive's authored position · not a regulatory decision",
-                "text": "Fiscal Nepal于12月3日转载Ncell首席企业与监管事务官Dilli Ram Shrestha的署名文章；来源为Arthaniti杂志，原始发表日期未注明。Shrestha表示，公司2029年后运营许可和资产如何处理缺乏明确安排，2023年主要股权交易的法律认可也尚不清晰；他认为这些不确定性影响长期规划和投资，并呼吁澄清适用法律及检讨牌照续期和行业收费。上述内容是Ncell高管立场，不是监管机构的新决定；文章本身不证明牌照已撤销、股权交易已获批准或资产将以某种方式处置。",
-                "textEn": "On 3 December Fiscal Nepal republished an article by Ncell Chief Corporate and Regulatory Affairs Officer Dilli Ram Shrestha, sourced from Arthaniti magazine; the original publication date is not stated. He says arrangements for the company's operating permission and assets after 2029 remain unclear, as does legal recognition of its major 2023 share transaction. In his view, the uncertainty affects long-term planning and investment; he calls for clarity on applicable laws and review of licence renewal and sector fees. These are the Ncell executive's positions, not a new regulatory decision. The article does not establish that the licence has been revoked, the share transaction approved, or assets destined for a particular outcome.",
-                "opportunity": "研判：运营商提出的长期确定性问题可能影响投资与网络规划，但不能据此推定资本开支调整或设备采购结果。应跟踪NTA与通信部正式文件、牌照和股权审批状态、法案审议及Ncell实际投资公告；核实明确项目与预算后再判断设备和服务机会。 进一步核对Arthaniti原文日期；出现正式项目文件前不纳入采购管线。",
-                "opportunityEn": "Analysis: the operator's concerns about long-term certainty may matter to investment and network planning, but do not establish a capital-spending change or procurement outcome. Track formal NTA and ministry documents, licence and share-transaction status, legislative proceedings and Ncell's actual investment announcements; assess equipment and service opportunities only after project scope and budget are disclosed. Check the original Arthaniti publication date and do not add this to the procurement pipeline without formal project documents.",
+                "title": "Ncell牌照与资产前景：监管建议仍在草案阶段",
+                "titleEn": "Ncell licence and assets outlook: reported regulator proposals remain a draft",
+                "badge": "企业立场与媒体报道的监管建议 · 尚未立法",
+                "badgeEn": "Company position and reported regulator proposals · not enacted",
+                "text": "Fiscal Nepal于12月3日转载Ncell首席企业与监管事务官Dilli Ram Shrestha的署名文章；来源为Arthaniti杂志，原始发表日期未注明。Shrestha表示，公司2029年后运营许可和资产如何处理缺乏明确安排，2023年主要股权交易的法律认可也尚不清晰；他认为这些不确定性影响长期规划和投资，并呼吁澄清适用法律及检讨牌照续期和行业收费。上述内容是Ncell高管立场，不是监管机构的新决定；文章本身不证明牌照已撤销、股权交易已获批准或资产将以某种方式处置。 Nepal News于12月8日报道，电信监管机构已就电信法草案向通信部提交有关牌照期限、续期和外资持股的建议；报道引述部委发言人称草案仍在讨论，尚需经过立法程序。报道所述细节来自媒体审阅的草案和建议，本次未取得官方原始文件，不能认定最终条款或预测Ncell牌照结果。现行《电信法》第33条规定，在相关电信服务外资投入超过50%的条件下，许可期届满后的相关土地、建筑、设备等资产归政府所有；原许可人可依条款按确定价格购买资产并重新取得许可，条文并非直接规定整家公司股权自动移交。",
+                "textEn": "On 3 December Fiscal Nepal republished an article by Ncell Chief Corporate and Regulatory Affairs Officer Dilli Ram Shrestha, sourced from Arthaniti magazine; the original publication date is not stated. He says arrangements for the company's operating permission and assets after 2029 remain unclear, as does legal recognition of its major 2023 share transaction. In his view, the uncertainty affects long-term planning and investment; he calls for clarity on applicable laws and review of licence renewal and sector fees. These are the Ncell executive's positions, not a new regulatory decision. The article does not establish that the licence has been revoked, the share transaction approved, or assets destined for a particular outcome. On 8 December Nepal News reported that the telecom regulator had sent the communications ministry suggestions on draft legislation concerning licence duration, renewal and foreign ownership; it quoted a ministry spokesperson saying the bill remained under discussion and would require the legislative process. The reported details come from drafts and recommendations reviewed by the newspaper; the underlying official documents have not been obtained in this review, so final terms and Ncell’s licence outcome cannot be established. Section 33 of the existing Telecommunications Act states that, where the specified foreign-investment threshold exceeds 50 percent, related land, buildings, plant, equipment and structures transfer to government ownership after the licence expires; the previous licensee may purchase the assets at a determined price and obtain a new licence under the provision. It does not directly say the company’s shares automatically transfer.",
+                "opportunity": "研判：运营商提出的长期确定性问题可能影响投资与网络规划，但不能据此推定资本开支调整或设备采购结果。应跟踪NTA与通信部正式文件、牌照和股权审批状态、法案审议及Ncell实际投资公告；核实明确项目与预算后再判断设备和服务机会。 进一步核对Arthaniti原文日期；出现正式项目文件前不纳入采购管线。 跟踪部委正式草案、NTA提交意见及议会程序，核实资产处置与许可续期适用条件；在正式立法前不据报道中的草案假定准入变化。",
+                "opportunityEn": "Analysis: the operator's concerns about long-term certainty may matter to investment and network planning, but do not establish a capital-spending change or procurement outcome. Track formal NTA and ministry documents, licence and share-transaction status, legislative proceedings and Ncell's actual investment announcements; assess equipment and service opportunities only after project scope and budget are disclosed. Check the original Arthaniti publication date and do not add this to the procurement pipeline without formal project documents. Obtain the ministry’s official draft and regulator submission and follow parliamentary proceedings; verify the conditions for asset treatment and licence renewal. Do not assume access rules have changed before legislation is enacted.",
                 "links": [
                   {
                     "label": "Fiscal Nepal：转载Ncell高管署名文章（12月3日）",
                     "labelEn": "Fiscal Nepal: republished Ncell executive article (3 December)",
                     "url": "https://www.fiscalnepal.com/2026/12/03/29126/investing-in-nepals-telecommunications-sector-is-becoming-increasingly-difficult/"
+                  },
+                  {
+                    "label": "Nepal News：电信法草案及监管建议报道（12月8日）",
+                    "labelEn": "Nepal News: report on draft telecom law and regulator proposals (8 December)",
+                    "url": "https://english.nepalnews.com/s/business/governments-proposed-telecom-law-could-change-ncells-post-2029-ownership-obligations/"
+                  },
+                  {
+                    "label": "NTA：现行《电信法》第33条（英文版）",
+                    "labelEn": "NTA: existing Telecommunications Act, section 33 (English)",
+                    "url": "https://www.nta.gov.np/uploads/contents/Telecom%20Act%20Upto%20date%20Eng.pdf"
                   }
                 ]
               },
@@ -290,6 +304,35 @@
             "categoryEn": "Politics and elections",
             "items": [
               {
+                "id": "np-bhotekoshi-flood-missing-declared-20261206",
+                "date": "2026-12-06",
+                "title": "博特科西洪灾失踪人员死亡宣告：地区公布损失与救助进展",
+                "titleEn": "Bhotekoshi flood: missing persons declared dead as district reports losses and relief",
+                "badge": "国家民生与灾后救助 · 非新的通信中断",
+                "badgeEn": "National affairs and disaster relief · not a new communications outage",
+                "text": "尼泊尔政府根据12月1日决定，对8月26日博特科西洪灾后失踪人员作出死亡宣告，以便办理死亡登记及相关救助手续。灾害管理机构公布的全国宣告数字为3,915人，其中尼泊尔人3,292人、外国人623人；这是被宣告死亡的失踪者人数，并非经遗体身份确认人数或可直接与此前死亡、失踪统计相加的洪灾总死亡人数。OnlineKhabar于12月6日引述拉苏瓦地区行政办公室称，该地区登记失踪人员1,538人，并报告17具遗体身份已确认；1,538属于地区口径，不能与全国宣告数相加。报道称政府已向地方灾害管理基金拨付2.444亿尼泊尔卢比，用于受灾地区和遇难者家属救助；该报道未披露通信设施受损或新增电信中断。",
+                "textEn": "Following the Nepal government’s decision of 1 December, people missing since the Bhotekoshi flood of 26 August were officially declared dead, enabling death registration and related relief procedures. The national disaster authority’s published declaration covers 3,915 missing persons: 3,292 Nepali and 623 foreign nationals. This is the number of missing people officially declared dead, not a count of identified remains or a flood death total that can simply be added to earlier fatality and missing-person figures. On 6 December OnlineKhabar cited the Rasuwa District Administration Office as reporting 1,538 people reported missing in that district, with 17 bodies identified. The district figure must not be added to the national declaration. The report said NPR 244.4 million had been disbursed to local disaster-management funds for affected areas and bereaved families; it did not report damage to communications infrastructure or a new telecom outage.",
+                "opportunity": "分析：这是灾后民生、死亡登记和救助的重大进展。跟踪地区办公室公布的登记、救助及重建安排，并向NTA和运营商核实通信服务状态；现有来源没有确认本次新增通信中断、通信项目或ICT采购，不将救灾金额视为设备预算。",
+                "opportunityEn": "Analysis: this is a significant development in post-disaster administration, death registration and relief. Monitor district notices on registration, relief and rebuilding, and verify communications-service status with NTA and operators. The available sources do not establish a new communications outage, a telecom project or ICT procurement; the relief sum is not an equipment budget.",
+                "links": [
+                  {
+                    "label": "拉苏瓦地区行政办公室：宣告死亡人员资料",
+                    "labelEn": "Rasuwa District Administration: details of missing people declared dead",
+                    "url": "https://daorasuwa.moha.gov.np/en/page/details-of-those-declared-dead-after-going-missing-in-the-rasuwa-bhotekoshi"
+                  },
+                  {
+                    "label": "OnlineKhabar：拉苏瓦地区损失与救助情况（12月6日）",
+                    "labelEn": "OnlineKhabar: Rasuwa district losses and relief (6 December)",
+                    "url": "https://english.onlinekhabar.com/rasuwa-floods-govt-releases-fund.html"
+                  },
+                  {
+                    "label": "美联社：灾害管理机构全国宣告数据（12月6日）",
+                    "labelEn": "Associated Press: disaster authority's national declaration figures (6 December)",
+                    "url": "https://apnews.com/article/037e70a431bac42c0cae7be13f83740b"
+                  }
+                ]
+              },
+              {
                 "id": "np-nepal-india-reciprocal-qr-plans-20261203",
                 "date": "2026-12-03",
                 "title": "尼泊尔赴印跨境扫码支付准备推进，商用时间待定",
@@ -316,14 +359,14 @@
               {
                 "id": "np-mcc-compact-extension-reported-20261128",
                 "date": "2026-11-28",
-                "title": "媒体：尼泊尔拟申请延长MCC基建项目期限，仍待美方审议",
-                "titleEn": "Media: Nepal to seek MCC infrastructure extension, pending US review",
-                "badge": "11月28—29日媒体披露 · 内阁决定日期未披露",
-                "badgeEn": "Reported 28–29 November · Cabinet decision date undisclosed",
-                "text": "Kathmandu Post于11月28日、OnlineKhabar及New Business Age于11月29日报道，尼泊尔内阁已授权财政部就美国千年挑战公司（MCC）资助的输电及道路项目申请延长最多一年；媒体引述政府人士称，延期以项目成本不增加为条件。报道未披露内阁决定的具体日期：11月28日是首篇报道日期，不是已确认的决策日期。申请仍须送交MCC董事会审议，延期尚未确定。MCC官方资料确认该项目于2023年8月30日生效，涵盖电力输电和道路工程，但其项目背景页面未证实本次延期获批。",
-                "textEn": "Kathmandu Post reported on 28 November, followed by OnlineKhabar and New Business Age on 29 November, that Nepal's Cabinet authorised the Finance Ministry to seek an extension of up to one year for Millennium Challenge Corporation (MCC)-funded electricity transmission and road projects. The reports cite government sources saying the extension is conditional on no increase in project costs. They do not disclose the Cabinet decision date: 28 November is the first reporting date, not a confirmed decision date. The request remains subject to MCC board consideration; an extension is not confirmed. MCC's official project page confirms that the compact entered into force on 30 August 2023 and covers electricity transmission and roads, but does not confirm approval of this extension.",
-                "opportunity": "研判：这关系到大型基础设施项目的实施窗口及尼美合作，尚非新的ICT采购或授标。应跟踪财政部正式申请、MCC董事会决定、经确认的修订期限及项目执行机构采购公告；在正式批准前不要将延长一年视为既成事实，也不要推断通信设备需求或厂商参与。",
-                "opportunityEn": "Analysis: the reported request concerns delivery timing for major infrastructure and Nepal–US cooperation, not a new ICT procurement or award. Track the Finance Ministry's formal request, the MCC board decision, any confirmed revised deadline and notices from the implementing entity. Do not treat an extra year as final before approval or infer telecom equipment needs or vendor participation.",
+                "title": "媒体：尼美同意MCC项目延期一年，批准程序仍待核实",
+                "titleEn": "Media: Nepal and MCC agree one-year extension; approval procedure requires verification",
+                "badge": "12月8日后续 · 报道对董事会程序有分歧",
+                "badgeEn": "8 December update · reports differ on board procedure",
+                "text": "11月28日至29日媒体曾报道尼泊尔授权财政部申请延长MCC输电与道路项目。12月8日Radio Nepal报道，尼泊尔与美国千年挑战公司（MCC）同意将项目期限延长一年至2029年8月30日，项目范围和预算不变。OnlineKhabar引述美国驻尼使馆称，修订协议双方签署后生效；《加德满都邮报》同日早间则报道协议已签但仍待MCC董事会审议。媒体对后续批准程序的描述不一致，尚未取得正式修订文本或董事会决定；签署和审批的确切状态需继续向MCC和执行机构核实，不推断新增资金或通信采购。",
+                "textEn": "Media reported on 28–29 November that Nepal had authorised its Finance Ministry to seek an extension of MCC electricity transmission and road projects. On 8 December Radio Nepal reported that Nepal and the US Millennium Challenge Corporation (MCC) agreed a one-year extension through 30 August 2029, within the existing scope and budget. OnlineKhabar quoted a US Embassy spokesperson saying the amendment takes effect after both parties sign; The Kathmandu Post reported earlier that day that the agreement was signed but still awaited MCC board consideration. Accounts of subsequent approval procedure differ; the formal amendment and board decision have not been obtained. Confirm the exact signing and approval status with MCC and the implementing agency rather than infer new funding or telecom procurement.",
+                "opportunity": "研判：延期关系到输电和道路项目执行窗口，不构成新的ICT订单。跟踪MCC及MCA-Nepal正式修订文本、董事会决定与采购公告；核实延长期限、合同状态及预算，不能推断设备厂商或新增资金。",
+                "opportunityEn": "Analysis: the extension concerns the delivery window for electricity and road projects; it does not establish a new ICT order. Check the MCC and MCA-Nepal amendment, board decision and procurement notices; verify the deadline, contract status and budget without inferring equipment vendors or additional funding.",
                 "links": [
                   {
                     "label": "Kathmandu Post：延期申请报道（11月28日）",
@@ -344,6 +387,21 @@
                     "label": "MCC：尼泊尔项目官方背景",
                     "labelEn": "MCC: official Nepal compact background",
                     "url": "https://www.mcc.gov/where-we-work/program/nepal-compact/"
+                  },
+                  {
+                    "label": "Radio Nepal：尼美同意延期一年（12月8日）",
+                    "labelEn": "Radio Nepal: Nepal and MCC agree one-year extension (8 December)",
+                    "url": "https://radionepalonline.com/en/2026/12/08/439750.html"
+                  },
+                  {
+                    "label": "OnlineKhabar：引述美国使馆说明（12月8日）",
+                    "labelEn": "OnlineKhabar: US Embassy comments (8 December)",
+                    "url": "https://www.onlinekhabar.com/2026/12/2072584/mcc-compact-in-nepal-extended-to-expire-in-2029"
+                  },
+                  {
+                    "label": "Kathmandu Post：董事会程序报道（12月8日）",
+                    "labelEn": "Kathmandu Post: reported board procedure (8 December)",
+                    "url": "https://kathmandupost.com/national/2026/12/08/nepal-us-formalise-extension-of-mcc-projects-by-a-year"
                   }
                 ]
               }
@@ -391,7 +449,42 @@
           {
             "category": "ICT 竞争对手最新动态",
             "categoryEn": "ICT equipment vendors and competitors",
-            "items": [],
+            "items": [
+              {
+                "id": "np-ntc-billing-bidders-reported-20261207",
+                "date": "2026-12-07",
+                "title": "媒体：Nepal Telecom计费系统招标收到亚信与浩鲸申请",
+                "titleEn": "Media: AsiaInfo and Whale Cloud apply for Nepal Telecom billing tender",
+                "badge": "媒体报道投标人 · 非中标结果",
+                "badgeEn": "Reported applicants · not an award",
+                "text": "Bizmandu于12月7日和Technology Khabar于12月8日报道，Nepal Telecom融合实时计费及客户支持系统招标收到两家中国企业AsiaInfo（亚信）和Whale Cloud（浩鲸）的申请。官方延期公告对应标号NDCL/CTO/ICB/02/083-84，并列出12月7日中午为投标截止时间；公告本身没有列出申请者。NepaliTelecom于12月8日报道估算采购额约35亿尼泊尔卢比，该金额为媒体估计而非已签合同金额。投标主体完整法定名称、正式开标名单、资格审查、评标结果及授标状态尚待官方文件核实；不能把申请视为合格、中标或签约，也不能据此确认硬件制造商。",
+                "textEn": "Bizmandu on 7 December and Technology Khabar on 8 December reported that Nepal Telecom received applications from China-based AsiaInfo and Whale Cloud for its convergent real-time billing and customer-support system. Nepal Telecom’s official extension notice identifies tender NDCL/CTO/ICB/02/083-84 and sets the submission deadline at noon on 7 December; the notice itself does not list applicants. NepaliTelecom reported an estimated procurement value of about NPR 3.5 billion on 8 December; this is a media estimate, not a signed contract price. The full legal identities, official opening list, qualification, evaluation and award status remain to be verified against official records. An application is not proof of qualification, award, contract execution or a hardware manufacturer.",
+                "opportunity": "客户及阶段：Nepal Telecom计费与客户支持系统进入投标截止后的核验阶段，已公开的亚信和浩鲸名称均是媒体报道而非官方开标名单。跟踪原始开标记录、投标资格和技术评审、授标及合同公告；核对系统范围、数据迁移、接口与运维要求。投标金额、最终入围名单、设备制造商和中标结果尚不确定。",
+                "opportunityEn": "Customer and stage: Nepal Telecom’s billing and customer-support procurement has passed the stated submission deadline; the reported AsiaInfo and Whale Cloud names come from media rather than an official opening list. Track original opening records, bidder qualifications, technical evaluation, award and contract notices; verify system scope, data migration, interfaces and support requirements. Bid prices, final qualified bidders, equipment manufacturers and award remain unknown.",
+                "links": [
+                  {
+                    "label": "Nepal Telecom：招标延期公告",
+                    "labelEn": "Nepal Telecom: tender deadline extension",
+                    "url": "https://cms.ntc.net.np/storage/media/i0OCpWZ9z7Pg50OznKy2hf3sSKZzCyMQTWhrvUwq.pdf"
+                  },
+                  {
+                    "label": "Bizmandu：两家企业申请报道（12月7日）",
+                    "labelEn": "Bizmandu: reported applications by two firms (7 December)",
+                    "url": "https://bizmandu.com/content/20261207153957.html"
+                  },
+                  {
+                    "label": "Technology Khabar：申请企业报道（12月8日）",
+                    "labelEn": "Technology Khabar: reported applicants (8 December)",
+                    "url": "https://www.technologykhabar.com/2026/12/08/262605/"
+                  },
+                  {
+                    "label": "NepaliTelecom：项目估值与申请进展（12月8日）",
+                    "labelEn": "NepaliTelecom: reported estimate and applications (8 December)",
+                    "url": "https://www.nepalitelecom.com/2026/12/nepal-telecoms-new-billing-system-2026-contract-attracts-two-applicants.html"
+                  }
+                ]
+              }
+            ],
             "displayCategory": "竞争格局与设备商动态",
             "displayCategoryEn": "Competition & equipment vendors"
           },
@@ -423,14 +516,14 @@
               {
                 "id": "np-investment-legal-reform-minister-20261129",
                 "date": "2026-11-29",
-                "title": "内阁建议颁布投资及基建相关条例，条文与生效情况待核实",
-                "titleEn": "Cabinet recommends investment and infrastructure ordinance; text and effect remain unconfirmed",
-                "badge": "内阁建议 · 总统颁布情况待核实",
-                "badgeEn": "Cabinet recommendation · presidential issuance unconfirmed",
-                "text": "OnlineKhabar报道，外交部长Shishir Khanal于11月29日在加德满都第六选区与居民交流时表示，政府正研究法律和监管调整，以改善产业、商业与投资环境；报道说拟修改的法律及便利措施将在未来数周公布。另一家媒体转述的时间说法不同，具体公布及立法时间尚不确定；现有报道未列明将修改的法律、条文或对电信和ICT外资的直接影响。作为此前背景，Radio Nepal报道，总理及部长会议办公室在11月27日公布的工作进展中称，国家电信政策草案仍在修改，旨在便利外国科技企业审批的特别投资政策仍在研究；这两项属于前期进展，不代表本期出台新规。 后续进展：据人民评论12月5日援引通信部长秘书处，内阁当天决定向总统建议颁布涉及投资便利、基础设施和良治法律修订的条例。具体拟修改法律及条文尚未由该报道列明；截至12月6日复核，尚未核实总统已颁布该项条例或其生效，不能把建议视为现行法规。",
-                "textEn": "OnlineKhabar reported that Foreign Minister Shishir Khanal told residents of Kathmandu constituency 6 on 29 November that the government was considering legal and regulatory changes to improve conditions for industry, business and investment. It reported that the laws and facilitation measures under consideration would be announced in the coming weeks. Another outlet gave a different timeframe, so the publication and legislative schedule remain uncertain; the reports do not identify the laws, provisions or direct effects on telecom and ICT foreign investment. As earlier background, Radio Nepal reported that the Office of the Prime Minister and Council of Ministers' progress update released on 27 November said the draft national telecommunications policy remained under revision and a special policy to facilitate approvals for foreign technology firms was under study. These are previous-period developments, not new rules enacted in this issue. Update: on 5 December, People’s Review cited the communications minister’s secretariat saying that the Cabinet decided that day to recommend presidential issuance of an ordinance amending laws related to investment facilitation, infrastructure and good governance. The report does not identify the laws or provisions to be amended. As of this 6 December review, presidential issuance and commencement have not been confirmed; a recommendation is not an effective rule.",
-                "opportunity": "研判：内阁建议使投资政策改革进入更具体的程序阶段，仍不能据此认定审批已简化或特定ICT项目获批。应跟踪总统府及政府公报是否公布该条例、正式文本、具体修改条款与生效日期；同时向主管部门核实外资科技企业审批政策及适用范围。没有项目与预算前，不推断设备采购。 优先获取12月5日内阁决定与拟议条例原文，不能将此前草案默认视为最终文本。",
-                "opportunityEn": "Analysis: the Cabinet recommendation advances the investment-policy discussion to a more specific procedural stage, but it does not establish simplified approvals or approval of a particular ICT project. Track presidential and gazette announcements for issuance, the official text, amended provisions and commencement; also verify the scope of any foreign-tech approval policy with the responsible ministry. Do not infer equipment procurement without a project and budget. Obtain the 5 December Cabinet decision and the proposed ordinance text; do not assume an earlier draft is the final text.",
+                "title": "总统府审阅投资等拟议条例，正式条文与生效状态待核",
+                "titleEn": "President’s Office reviews investment-related ordinances; text and commencement unconfirmed",
+                "badge": "总统府审阅 · 未确认颁布或生效",
+                "badgeEn": "Presidential review · issuance and commencement unconfirmed",
+                "text": "OnlineKhabar报道，外交部长Shishir Khanal于11月29日在加德满都第六选区与居民交流时表示，政府正研究法律和监管调整，以改善产业、商业与投资环境；报道说拟修改的法律及便利措施将在未来数周公布。另一家媒体转述的时间说法不同，具体公布及立法时间尚不确定；现有报道未列明将修改的法律、条文或对电信和ICT外资的直接影响。作为此前背景，Radio Nepal报道，总理及部长会议办公室在11月27日公布的工作进展中称，国家电信政策草案仍在修改，旨在便利外国科技企业审批的特别投资政策仍在研究；这两项属于前期进展，不代表本期出台新规。 后续进展：据人民评论12月5日援引通信部长秘书处，内阁当天决定向总统建议颁布涉及投资便利、基础设施和良治法律修订的条例。具体拟修改法律及条文尚未由该报道列明；截至12月6日复核，尚未核实总统已颁布该项条例或其生效，不能把建议视为现行法规。 12月8日《加德满都邮报》引述总统府官员及法务部长称，相关提案已送总统府并由总统审阅。报道还称拟议调整可能允许规定限额内的信息技术服务对外付款无需逐笔获得央行批准；该内容来自媒体对拟议变更的描述，尚未获得最终官方文本，具体限额及是否被采纳均待核，不能视为现行规则。",
+                "textEn": "OnlineKhabar reported that Foreign Minister Shishir Khanal told residents of Kathmandu constituency 6 on 29 November that the government was considering legal and regulatory changes to improve conditions for industry, business and investment. It reported that the laws and facilitation measures under consideration would be announced in the coming weeks. Another outlet gave a different timeframe, so the publication and legislative schedule remain uncertain; the reports do not identify the laws, provisions or direct effects on telecom and ICT foreign investment. As earlier background, Radio Nepal reported that the Office of the Prime Minister and Council of Ministers' progress update released on 27 November said the draft national telecommunications policy remained under revision and a special policy to facilitate approvals for foreign technology firms was under study. These are previous-period developments, not new rules enacted in this issue. Update: on 5 December, People’s Review cited the communications minister’s secretariat saying that the Cabinet decided that day to recommend presidential issuance of an ordinance amending laws related to investment facilitation, infrastructure and good governance. The report does not identify the laws or provisions to be amended. As of this 6 December review, presidential issuance and commencement have not been confirmed; a recommendation is not an effective rule. On 8 December The Kathmandu Post quoted the law minister and a President’s Office official saying the proposals had been sent to the President’s Office and were under review. The report also described a proposed change that would permit foreign payments for information-technology services within a prescribed limit without case-by-case central-bank approval. This is media reporting on a proposal; the final official text, limit and adoption remain unverified and it is not a current rule.",
+                "opportunity": "研判：内阁建议使投资政策改革进入更具体的程序阶段，仍不能据此认定审批已简化或特定ICT项目获批。应跟踪总统府及政府公报是否公布该条例、正式文本、具体修改条款与生效日期；同时向主管部门核实外资科技企业审批政策及适用范围。没有项目与预算前，不推断设备采购。 优先获取12月5日内阁决定与拟议条例原文，不能将此前草案默认视为最终文本。 如正式文本公布，应核对IT服务对外付款的适用主体、额度与审批条件，再评估影响。",
+                "opportunityEn": "Analysis: the Cabinet recommendation advances the investment-policy discussion to a more specific procedural stage, but it does not establish simplified approvals or approval of a particular ICT project. Track presidential and gazette announcements for issuance, the official text, amended provisions and commencement; also verify the scope of any foreign-tech approval policy with the responsible ministry. Do not infer equipment procurement without a project and budget. Obtain the 5 December Cabinet decision and the proposed ordinance text; do not assume an earlier draft is the final text. If an official text is published, verify covered entities, limits and approval conditions for foreign payments for IT services before assessing the impact.",
                 "links": [
                   {
                     "label": "OnlineKhabar：外长谈投资法律改革（11月29日）",
@@ -446,6 +539,11 @@
                     "label": "People’s Review：内阁建议总统颁布投资及基建相关条例（12月5日）",
                     "labelEn": "People’s Review: Cabinet recommends investment and infrastructure ordinance (5 December)",
                     "url": "https://peoplesreview.com.np/2026/12/05/cabinet-meetings-five-decisions/"
+                  },
+                  {
+                    "label": "Kathmandu Post：条例提案及总统府审阅（12月8日）",
+                    "labelEn": "Kathmandu Post: ordinance proposals and presidential review (8 December)",
+                    "url": "https://kathmandupost.com/national/2026/12/08/more-than-half-a-dozen-ordinances-propose-changes-to-31-laws"
                   }
                 ]
               }
@@ -464,50 +562,54 @@
       }
     },
     "stats": {
-      "news": 11,
-      "opportunities": 11,
+      "news": 13,
+      "opportunities": 13,
       "telegram": 0,
       "countryCounts": {
-        "np": 11
+        "np": 13
       }
     }
   },
   "issues": [
     {
       "issue": "W49-50",
-      "generated": "2026-12-07",
+      "generated": "2026-12-08",
       "windowStart": "2026-11-28",
       "windowEnd": "2026-12-11",
       "period": "2026年11月28日—12月11日 · 尼泊尔独立版",
       "periodEn": "28 November–11 December 2026 · Nepal edition",
       "sourceFile": "nepal-w49-50.html",
-      "status": "12月7日复核：通信部长谈达尔楚拉偏远地区覆盖计划；投资条例仍待核实总统颁布及生效。",
-      "statusEn": "7 December review: the communications minister discussed remote Darchula coverage plans; presidential issuance and commencement of the investment ordinance remain unconfirmed.",
+      "status": "12月8日复核：媒体报道亚信及浩鲸申请Nepal Telecom计费招标；MCC延期程序与投资条例仍须核对正式文件。",
+      "statusEn": "8 December review: media report AsiaInfo and Whale Cloud applications for Nepal Telecom’s billing tender; MCC extension procedures and investment ordinances require formal documentation.",
       "summary": [
+        "媒体称亚信与浩鲸申请 Nepal Telecom 计费系统招标；官方名单、资格与中标结果待核实。",
+        "政府宣布博特科西洪灾失踪人员死亡，拉苏瓦地区公布救助进展；未披露新增通信中断。",
         "通信部长谈及向Api Himal大本营及达尔楚拉偏远地区扩展通信，具体站点、招标和开通时间待核实。",
         "NTA公布Kartik 2083月度电信数据：Nepal Telecom光纤订阅数居第二；统计期与报告发布日期不同。",
         "尼泊尔赴印跨境扫码支付仍在准备，正式上线日期及适用范围待确认。",
         "通信部长在残疾人日活动中呼吁关注AI与通信服务无障碍；媒体未报道具体新规、预算或采购。",
-        "Ncell高管称2029年后牌照及资产处置、2023年股权交易认可存在不确定，影响长期投资；这是公司立场，并非监管新决定。",
+        "Ncell牌照及资产前景仍待明确；媒体称电信监管机构已就草案提建议，正式条文及立法结果尚未确定。",
         "尼泊尔反腐委员会就历史光纤合同起诉Nepal Telecom前高管等7人；案件仍为检方指控，未见本案定罪结论。",
         "媒体称Ncell于11月30日关闭加德满都谷地三个地区的3G服务；全国退网目标为12月17日，仍待运营商后续确认。",
-        "12月5日内阁建议总统颁布投资、基础设施及良治相关条例；具体条文与总统颁布情况尚待核实。",
+        "内阁建议总统颁布投资等条例；12月8日报道称总统府正在审阅，正式条文及生效状态待核。",
         "Nepal Telecom于11月30日发生网络故障；公司12月4日反驳计费系统导致网络中断及损失的报道，最终根因仍待核实。",
         "WorldLink推出有条件的两小时故障处理承诺：媒体报道适用于200 Mbps及以上套餐，未按时解决可补偿两天服务；正式条款及实际履约效果待核实。",
-        "媒体于11月28日至29日报道尼泊尔拟就MCC输电及道路项目申请延长最多一年；内阁决定的具体日期未披露，延期仍须美方审议。"
+        "媒体报道尼美同意MCC项目延期至2029年8月30日；董事会后续程序的报道不一，正式修订文本待核。"
       ],
       "summaryEn": [
+        "Media report AsiaInfo and Whale Cloud applied for Nepal Telecom’s billing tender; the official bidder list, qualification and award remain unverified.",
+        "Authorities declared people missing in the Bhotekoshi floods dead and Rasuwa reported relief progress; no new communications outage was disclosed.",
         "The communications minister discussed extending service to Api Himal Base Camp and remote Darchula; specific sites, tender details and launch timing remain unverified.",
         "NTA published Kartik 2083 indicators showing Nepal Telecom second in fibre subscriptions; the reporting period differs from the publication date.",
         "Reciprocal Nepal-to-India QR payments remain under preparation; the commercial launch and final scope await confirmation.",
         "At a disability rights event, the communications minister called for accessible AI and communications services; the reporting disclosed no new regulation, budget or procurement.",
-        "An Ncell executive says uncertainty over licensing and assets after 2029 and recognition of its 2023 share transaction affects long-term investment; this is the company's position, not a new regulatory decision.",
+        "Ncell’s licence and asset outlook remains uncertain. Media report regulator suggestions on a draft telecom law; final terms and the legislative outcome are not established.",
         "Nepal's anti-corruption commission has filed charges against seven individuals including a former Nepal Telecom executive over a historical optical-fibre contract; the allegations do not establish a conviction in this case.",
         "Media report that Ncell switched off 3G in three Kathmandu Valley districts on 30 November. Nationwide completion is targeted for 17 December and remains to be confirmed by the operator.",
-        "On 5 December the Cabinet recommended an ordinance on investment, infrastructure and governance; the provisions and presidential issuance remain unconfirmed.",
+        "The Cabinet recommended investment-related ordinances; on 8 December media reported presidential review, while the official text and commencement remain unconfirmed.",
         "Nepal Telecom experienced a network disruption on 30 November. On 4 December the company disputed reporting linking its billing system to outages and alleged losses; the final root cause remains unconfirmed.",
         "WorldLink announced a conditional two-hour fault-resolution commitment: media report it applies to packages of 200 Mbps or above, with two days of service as compensation if the deadline is missed. Formal terms and actual performance remain to be verified.",
-        "On 28–29 November, media reported that Nepal intends to seek up to a one-year extension for the MCC electricity transmission and road projects. The Cabinet decision date was not disclosed, and the extension remains subject to US review."
+        "Media report that Nepal and MCC agreed to extend the compact through 30 August 2029; reporting differs on subsequent board procedure and the formal amendment requires verification."
       ],
       "countries": {
         "np": {
@@ -546,19 +648,29 @@
                 {
                   "id": "np-ncell-licence-investment-position-20261203",
                   "date": "2026-12-03",
-                  "title": "Ncell高管：牌照与股权不确定性影响长期投资",
-                  "titleEn": "Ncell executive: licence and ownership uncertainty weighs on long-term investment",
-                  "badge": "Ncell高管署名观点 · 非监管决定",
-                  "badgeEn": "Ncell executive's authored position · not a regulatory decision",
-                  "text": "Fiscal Nepal于12月3日转载Ncell首席企业与监管事务官Dilli Ram Shrestha的署名文章；来源为Arthaniti杂志，原始发表日期未注明。Shrestha表示，公司2029年后运营许可和资产如何处理缺乏明确安排，2023年主要股权交易的法律认可也尚不清晰；他认为这些不确定性影响长期规划和投资，并呼吁澄清适用法律及检讨牌照续期和行业收费。上述内容是Ncell高管立场，不是监管机构的新决定；文章本身不证明牌照已撤销、股权交易已获批准或资产将以某种方式处置。",
-                  "textEn": "On 3 December Fiscal Nepal republished an article by Ncell Chief Corporate and Regulatory Affairs Officer Dilli Ram Shrestha, sourced from Arthaniti magazine; the original publication date is not stated. He says arrangements for the company's operating permission and assets after 2029 remain unclear, as does legal recognition of its major 2023 share transaction. In his view, the uncertainty affects long-term planning and investment; he calls for clarity on applicable laws and review of licence renewal and sector fees. These are the Ncell executive's positions, not a new regulatory decision. The article does not establish that the licence has been revoked, the share transaction approved, or assets destined for a particular outcome.",
-                  "opportunity": "研判：运营商提出的长期确定性问题可能影响投资与网络规划，但不能据此推定资本开支调整或设备采购结果。应跟踪NTA与通信部正式文件、牌照和股权审批状态、法案审议及Ncell实际投资公告；核实明确项目与预算后再判断设备和服务机会。 进一步核对Arthaniti原文日期；出现正式项目文件前不纳入采购管线。",
-                  "opportunityEn": "Analysis: the operator's concerns about long-term certainty may matter to investment and network planning, but do not establish a capital-spending change or procurement outcome. Track formal NTA and ministry documents, licence and share-transaction status, legislative proceedings and Ncell's actual investment announcements; assess equipment and service opportunities only after project scope and budget are disclosed. Check the original Arthaniti publication date and do not add this to the procurement pipeline without formal project documents.",
+                  "title": "Ncell牌照与资产前景：监管建议仍在草案阶段",
+                  "titleEn": "Ncell licence and assets outlook: reported regulator proposals remain a draft",
+                  "badge": "企业立场与媒体报道的监管建议 · 尚未立法",
+                  "badgeEn": "Company position and reported regulator proposals · not enacted",
+                  "text": "Fiscal Nepal于12月3日转载Ncell首席企业与监管事务官Dilli Ram Shrestha的署名文章；来源为Arthaniti杂志，原始发表日期未注明。Shrestha表示，公司2029年后运营许可和资产如何处理缺乏明确安排，2023年主要股权交易的法律认可也尚不清晰；他认为这些不确定性影响长期规划和投资，并呼吁澄清适用法律及检讨牌照续期和行业收费。上述内容是Ncell高管立场，不是监管机构的新决定；文章本身不证明牌照已撤销、股权交易已获批准或资产将以某种方式处置。 Nepal News于12月8日报道，电信监管机构已就电信法草案向通信部提交有关牌照期限、续期和外资持股的建议；报道引述部委发言人称草案仍在讨论，尚需经过立法程序。报道所述细节来自媒体审阅的草案和建议，本次未取得官方原始文件，不能认定最终条款或预测Ncell牌照结果。现行《电信法》第33条规定，在相关电信服务外资投入超过50%的条件下，许可期届满后的相关土地、建筑、设备等资产归政府所有；原许可人可依条款按确定价格购买资产并重新取得许可，条文并非直接规定整家公司股权自动移交。",
+                  "textEn": "On 3 December Fiscal Nepal republished an article by Ncell Chief Corporate and Regulatory Affairs Officer Dilli Ram Shrestha, sourced from Arthaniti magazine; the original publication date is not stated. He says arrangements for the company's operating permission and assets after 2029 remain unclear, as does legal recognition of its major 2023 share transaction. In his view, the uncertainty affects long-term planning and investment; he calls for clarity on applicable laws and review of licence renewal and sector fees. These are the Ncell executive's positions, not a new regulatory decision. The article does not establish that the licence has been revoked, the share transaction approved, or assets destined for a particular outcome. On 8 December Nepal News reported that the telecom regulator had sent the communications ministry suggestions on draft legislation concerning licence duration, renewal and foreign ownership; it quoted a ministry spokesperson saying the bill remained under discussion and would require the legislative process. The reported details come from drafts and recommendations reviewed by the newspaper; the underlying official documents have not been obtained in this review, so final terms and Ncell’s licence outcome cannot be established. Section 33 of the existing Telecommunications Act states that, where the specified foreign-investment threshold exceeds 50 percent, related land, buildings, plant, equipment and structures transfer to government ownership after the licence expires; the previous licensee may purchase the assets at a determined price and obtain a new licence under the provision. It does not directly say the company’s shares automatically transfer.",
+                  "opportunity": "研判：运营商提出的长期确定性问题可能影响投资与网络规划，但不能据此推定资本开支调整或设备采购结果。应跟踪NTA与通信部正式文件、牌照和股权审批状态、法案审议及Ncell实际投资公告；核实明确项目与预算后再判断设备和服务机会。 进一步核对Arthaniti原文日期；出现正式项目文件前不纳入采购管线。 跟踪部委正式草案、NTA提交意见及议会程序，核实资产处置与许可续期适用条件；在正式立法前不据报道中的草案假定准入变化。",
+                  "opportunityEn": "Analysis: the operator's concerns about long-term certainty may matter to investment and network planning, but do not establish a capital-spending change or procurement outcome. Track formal NTA and ministry documents, licence and share-transaction status, legislative proceedings and Ncell's actual investment announcements; assess equipment and service opportunities only after project scope and budget are disclosed. Check the original Arthaniti publication date and do not add this to the procurement pipeline without formal project documents. Obtain the ministry’s official draft and regulator submission and follow parliamentary proceedings; verify the conditions for asset treatment and licence renewal. Do not assume access rules have changed before legislation is enacted.",
                   "links": [
                     {
                       "label": "Fiscal Nepal：转载Ncell高管署名文章（12月3日）",
                       "labelEn": "Fiscal Nepal: republished Ncell executive article (3 December)",
                       "url": "https://www.fiscalnepal.com/2026/12/03/29126/investing-in-nepals-telecommunications-sector-is-becoming-increasingly-difficult/"
+                    },
+                    {
+                      "label": "Nepal News：电信法草案及监管建议报道（12月8日）",
+                      "labelEn": "Nepal News: report on draft telecom law and regulator proposals (8 December)",
+                      "url": "https://english.nepalnews.com/s/business/governments-proposed-telecom-law-could-change-ncells-post-2029-ownership-obligations/"
+                    },
+                    {
+                      "label": "NTA：现行《电信法》第33条（英文版）",
+                      "labelEn": "NTA: existing Telecommunications Act, section 33 (English)",
+                      "url": "https://www.nta.gov.np/uploads/contents/Telecom%20Act%20Upto%20date%20Eng.pdf"
                     }
                   ]
                 },
@@ -721,6 +833,35 @@
               "categoryEn": "Politics and elections",
               "items": [
                 {
+                  "id": "np-bhotekoshi-flood-missing-declared-20261206",
+                  "date": "2026-12-06",
+                  "title": "博特科西洪灾失踪人员死亡宣告：地区公布损失与救助进展",
+                  "titleEn": "Bhotekoshi flood: missing persons declared dead as district reports losses and relief",
+                  "badge": "国家民生与灾后救助 · 非新的通信中断",
+                  "badgeEn": "National affairs and disaster relief · not a new communications outage",
+                  "text": "尼泊尔政府根据12月1日决定，对8月26日博特科西洪灾后失踪人员作出死亡宣告，以便办理死亡登记及相关救助手续。灾害管理机构公布的全国宣告数字为3,915人，其中尼泊尔人3,292人、外国人623人；这是被宣告死亡的失踪者人数，并非经遗体身份确认人数或可直接与此前死亡、失踪统计相加的洪灾总死亡人数。OnlineKhabar于12月6日引述拉苏瓦地区行政办公室称，该地区登记失踪人员1,538人，并报告17具遗体身份已确认；1,538属于地区口径，不能与全国宣告数相加。报道称政府已向地方灾害管理基金拨付2.444亿尼泊尔卢比，用于受灾地区和遇难者家属救助；该报道未披露通信设施受损或新增电信中断。",
+                  "textEn": "Following the Nepal government’s decision of 1 December, people missing since the Bhotekoshi flood of 26 August were officially declared dead, enabling death registration and related relief procedures. The national disaster authority’s published declaration covers 3,915 missing persons: 3,292 Nepali and 623 foreign nationals. This is the number of missing people officially declared dead, not a count of identified remains or a flood death total that can simply be added to earlier fatality and missing-person figures. On 6 December OnlineKhabar cited the Rasuwa District Administration Office as reporting 1,538 people reported missing in that district, with 17 bodies identified. The district figure must not be added to the national declaration. The report said NPR 244.4 million had been disbursed to local disaster-management funds for affected areas and bereaved families; it did not report damage to communications infrastructure or a new telecom outage.",
+                  "opportunity": "分析：这是灾后民生、死亡登记和救助的重大进展。跟踪地区办公室公布的登记、救助及重建安排，并向NTA和运营商核实通信服务状态；现有来源没有确认本次新增通信中断、通信项目或ICT采购，不将救灾金额视为设备预算。",
+                  "opportunityEn": "Analysis: this is a significant development in post-disaster administration, death registration and relief. Monitor district notices on registration, relief and rebuilding, and verify communications-service status with NTA and operators. The available sources do not establish a new communications outage, a telecom project or ICT procurement; the relief sum is not an equipment budget.",
+                  "links": [
+                    {
+                      "label": "拉苏瓦地区行政办公室：宣告死亡人员资料",
+                      "labelEn": "Rasuwa District Administration: details of missing people declared dead",
+                      "url": "https://daorasuwa.moha.gov.np/en/page/details-of-those-declared-dead-after-going-missing-in-the-rasuwa-bhotekoshi"
+                    },
+                    {
+                      "label": "OnlineKhabar：拉苏瓦地区损失与救助情况（12月6日）",
+                      "labelEn": "OnlineKhabar: Rasuwa district losses and relief (6 December)",
+                      "url": "https://english.onlinekhabar.com/rasuwa-floods-govt-releases-fund.html"
+                    },
+                    {
+                      "label": "美联社：灾害管理机构全国宣告数据（12月6日）",
+                      "labelEn": "Associated Press: disaster authority's national declaration figures (6 December)",
+                      "url": "https://apnews.com/article/037e70a431bac42c0cae7be13f83740b"
+                    }
+                  ]
+                },
+                {
                   "id": "np-nepal-india-reciprocal-qr-plans-20261203",
                   "date": "2026-12-03",
                   "title": "尼泊尔赴印跨境扫码支付准备推进，商用时间待定",
@@ -747,14 +888,14 @@
                 {
                   "id": "np-mcc-compact-extension-reported-20261128",
                   "date": "2026-11-28",
-                  "title": "媒体：尼泊尔拟申请延长MCC基建项目期限，仍待美方审议",
-                  "titleEn": "Media: Nepal to seek MCC infrastructure extension, pending US review",
-                  "badge": "11月28—29日媒体披露 · 内阁决定日期未披露",
-                  "badgeEn": "Reported 28–29 November · Cabinet decision date undisclosed",
-                  "text": "Kathmandu Post于11月28日、OnlineKhabar及New Business Age于11月29日报道，尼泊尔内阁已授权财政部就美国千年挑战公司（MCC）资助的输电及道路项目申请延长最多一年；媒体引述政府人士称，延期以项目成本不增加为条件。报道未披露内阁决定的具体日期：11月28日是首篇报道日期，不是已确认的决策日期。申请仍须送交MCC董事会审议，延期尚未确定。MCC官方资料确认该项目于2023年8月30日生效，涵盖电力输电和道路工程，但其项目背景页面未证实本次延期获批。",
-                  "textEn": "Kathmandu Post reported on 28 November, followed by OnlineKhabar and New Business Age on 29 November, that Nepal's Cabinet authorised the Finance Ministry to seek an extension of up to one year for Millennium Challenge Corporation (MCC)-funded electricity transmission and road projects. The reports cite government sources saying the extension is conditional on no increase in project costs. They do not disclose the Cabinet decision date: 28 November is the first reporting date, not a confirmed decision date. The request remains subject to MCC board consideration; an extension is not confirmed. MCC's official project page confirms that the compact entered into force on 30 August 2023 and covers electricity transmission and roads, but does not confirm approval of this extension.",
-                  "opportunity": "研判：这关系到大型基础设施项目的实施窗口及尼美合作，尚非新的ICT采购或授标。应跟踪财政部正式申请、MCC董事会决定、经确认的修订期限及项目执行机构采购公告；在正式批准前不要将延长一年视为既成事实，也不要推断通信设备需求或厂商参与。",
-                  "opportunityEn": "Analysis: the reported request concerns delivery timing for major infrastructure and Nepal–US cooperation, not a new ICT procurement or award. Track the Finance Ministry's formal request, the MCC board decision, any confirmed revised deadline and notices from the implementing entity. Do not treat an extra year as final before approval or infer telecom equipment needs or vendor participation.",
+                  "title": "媒体：尼美同意MCC项目延期一年，批准程序仍待核实",
+                  "titleEn": "Media: Nepal and MCC agree one-year extension; approval procedure requires verification",
+                  "badge": "12月8日后续 · 报道对董事会程序有分歧",
+                  "badgeEn": "8 December update · reports differ on board procedure",
+                  "text": "11月28日至29日媒体曾报道尼泊尔授权财政部申请延长MCC输电与道路项目。12月8日Radio Nepal报道，尼泊尔与美国千年挑战公司（MCC）同意将项目期限延长一年至2029年8月30日，项目范围和预算不变。OnlineKhabar引述美国驻尼使馆称，修订协议双方签署后生效；《加德满都邮报》同日早间则报道协议已签但仍待MCC董事会审议。媒体对后续批准程序的描述不一致，尚未取得正式修订文本或董事会决定；签署和审批的确切状态需继续向MCC和执行机构核实，不推断新增资金或通信采购。",
+                  "textEn": "Media reported on 28–29 November that Nepal had authorised its Finance Ministry to seek an extension of MCC electricity transmission and road projects. On 8 December Radio Nepal reported that Nepal and the US Millennium Challenge Corporation (MCC) agreed a one-year extension through 30 August 2029, within the existing scope and budget. OnlineKhabar quoted a US Embassy spokesperson saying the amendment takes effect after both parties sign; The Kathmandu Post reported earlier that day that the agreement was signed but still awaited MCC board consideration. Accounts of subsequent approval procedure differ; the formal amendment and board decision have not been obtained. Confirm the exact signing and approval status with MCC and the implementing agency rather than infer new funding or telecom procurement.",
+                  "opportunity": "研判：延期关系到输电和道路项目执行窗口，不构成新的ICT订单。跟踪MCC及MCA-Nepal正式修订文本、董事会决定与采购公告；核实延长期限、合同状态及预算，不能推断设备厂商或新增资金。",
+                  "opportunityEn": "Analysis: the extension concerns the delivery window for electricity and road projects; it does not establish a new ICT order. Check the MCC and MCA-Nepal amendment, board decision and procurement notices; verify the deadline, contract status and budget without inferring equipment vendors or additional funding.",
                   "links": [
                     {
                       "label": "Kathmandu Post：延期申请报道（11月28日）",
@@ -775,6 +916,21 @@
                       "label": "MCC：尼泊尔项目官方背景",
                       "labelEn": "MCC: official Nepal compact background",
                       "url": "https://www.mcc.gov/where-we-work/program/nepal-compact/"
+                    },
+                    {
+                      "label": "Radio Nepal：尼美同意延期一年（12月8日）",
+                      "labelEn": "Radio Nepal: Nepal and MCC agree one-year extension (8 December)",
+                      "url": "https://radionepalonline.com/en/2026/12/08/439750.html"
+                    },
+                    {
+                      "label": "OnlineKhabar：引述美国使馆说明（12月8日）",
+                      "labelEn": "OnlineKhabar: US Embassy comments (8 December)",
+                      "url": "https://www.onlinekhabar.com/2026/12/2072584/mcc-compact-in-nepal-extended-to-expire-in-2029"
+                    },
+                    {
+                      "label": "Kathmandu Post：董事会程序报道（12月8日）",
+                      "labelEn": "Kathmandu Post: reported board procedure (8 December)",
+                      "url": "https://kathmandupost.com/national/2026/12/08/nepal-us-formalise-extension-of-mcc-projects-by-a-year"
                     }
                   ]
                 }
@@ -822,7 +978,42 @@
             {
               "category": "ICT 竞争对手最新动态",
               "categoryEn": "ICT equipment vendors and competitors",
-              "items": [],
+              "items": [
+                {
+                  "id": "np-ntc-billing-bidders-reported-20261207",
+                  "date": "2026-12-07",
+                  "title": "媒体：Nepal Telecom计费系统招标收到亚信与浩鲸申请",
+                  "titleEn": "Media: AsiaInfo and Whale Cloud apply for Nepal Telecom billing tender",
+                  "badge": "媒体报道投标人 · 非中标结果",
+                  "badgeEn": "Reported applicants · not an award",
+                  "text": "Bizmandu于12月7日和Technology Khabar于12月8日报道，Nepal Telecom融合实时计费及客户支持系统招标收到两家中国企业AsiaInfo（亚信）和Whale Cloud（浩鲸）的申请。官方延期公告对应标号NDCL/CTO/ICB/02/083-84，并列出12月7日中午为投标截止时间；公告本身没有列出申请者。NepaliTelecom于12月8日报道估算采购额约35亿尼泊尔卢比，该金额为媒体估计而非已签合同金额。投标主体完整法定名称、正式开标名单、资格审查、评标结果及授标状态尚待官方文件核实；不能把申请视为合格、中标或签约，也不能据此确认硬件制造商。",
+                  "textEn": "Bizmandu on 7 December and Technology Khabar on 8 December reported that Nepal Telecom received applications from China-based AsiaInfo and Whale Cloud for its convergent real-time billing and customer-support system. Nepal Telecom’s official extension notice identifies tender NDCL/CTO/ICB/02/083-84 and sets the submission deadline at noon on 7 December; the notice itself does not list applicants. NepaliTelecom reported an estimated procurement value of about NPR 3.5 billion on 8 December; this is a media estimate, not a signed contract price. The full legal identities, official opening list, qualification, evaluation and award status remain to be verified against official records. An application is not proof of qualification, award, contract execution or a hardware manufacturer.",
+                  "opportunity": "客户及阶段：Nepal Telecom计费与客户支持系统进入投标截止后的核验阶段，已公开的亚信和浩鲸名称均是媒体报道而非官方开标名单。跟踪原始开标记录、投标资格和技术评审、授标及合同公告；核对系统范围、数据迁移、接口与运维要求。投标金额、最终入围名单、设备制造商和中标结果尚不确定。",
+                  "opportunityEn": "Customer and stage: Nepal Telecom’s billing and customer-support procurement has passed the stated submission deadline; the reported AsiaInfo and Whale Cloud names come from media rather than an official opening list. Track original opening records, bidder qualifications, technical evaluation, award and contract notices; verify system scope, data migration, interfaces and support requirements. Bid prices, final qualified bidders, equipment manufacturers and award remain unknown.",
+                  "links": [
+                    {
+                      "label": "Nepal Telecom：招标延期公告",
+                      "labelEn": "Nepal Telecom: tender deadline extension",
+                      "url": "https://cms.ntc.net.np/storage/media/i0OCpWZ9z7Pg50OznKy2hf3sSKZzCyMQTWhrvUwq.pdf"
+                    },
+                    {
+                      "label": "Bizmandu：两家企业申请报道（12月7日）",
+                      "labelEn": "Bizmandu: reported applications by two firms (7 December)",
+                      "url": "https://bizmandu.com/content/20261207153957.html"
+                    },
+                    {
+                      "label": "Technology Khabar：申请企业报道（12月8日）",
+                      "labelEn": "Technology Khabar: reported applicants (8 December)",
+                      "url": "https://www.technologykhabar.com/2026/12/08/262605/"
+                    },
+                    {
+                      "label": "NepaliTelecom：项目估值与申请进展（12月8日）",
+                      "labelEn": "NepaliTelecom: reported estimate and applications (8 December)",
+                      "url": "https://www.nepalitelecom.com/2026/12/nepal-telecoms-new-billing-system-2026-contract-attracts-two-applicants.html"
+                    }
+                  ]
+                }
+              ],
               "displayCategory": "竞争格局与设备商动态",
               "displayCategoryEn": "Competition & equipment vendors"
             },
@@ -854,14 +1045,14 @@
                 {
                   "id": "np-investment-legal-reform-minister-20261129",
                   "date": "2026-11-29",
-                  "title": "内阁建议颁布投资及基建相关条例，条文与生效情况待核实",
-                  "titleEn": "Cabinet recommends investment and infrastructure ordinance; text and effect remain unconfirmed",
-                  "badge": "内阁建议 · 总统颁布情况待核实",
-                  "badgeEn": "Cabinet recommendation · presidential issuance unconfirmed",
-                  "text": "OnlineKhabar报道，外交部长Shishir Khanal于11月29日在加德满都第六选区与居民交流时表示，政府正研究法律和监管调整，以改善产业、商业与投资环境；报道说拟修改的法律及便利措施将在未来数周公布。另一家媒体转述的时间说法不同，具体公布及立法时间尚不确定；现有报道未列明将修改的法律、条文或对电信和ICT外资的直接影响。作为此前背景，Radio Nepal报道，总理及部长会议办公室在11月27日公布的工作进展中称，国家电信政策草案仍在修改，旨在便利外国科技企业审批的特别投资政策仍在研究；这两项属于前期进展，不代表本期出台新规。 后续进展：据人民评论12月5日援引通信部长秘书处，内阁当天决定向总统建议颁布涉及投资便利、基础设施和良治法律修订的条例。具体拟修改法律及条文尚未由该报道列明；截至12月6日复核，尚未核实总统已颁布该项条例或其生效，不能把建议视为现行法规。",
-                  "textEn": "OnlineKhabar reported that Foreign Minister Shishir Khanal told residents of Kathmandu constituency 6 on 29 November that the government was considering legal and regulatory changes to improve conditions for industry, business and investment. It reported that the laws and facilitation measures under consideration would be announced in the coming weeks. Another outlet gave a different timeframe, so the publication and legislative schedule remain uncertain; the reports do not identify the laws, provisions or direct effects on telecom and ICT foreign investment. As earlier background, Radio Nepal reported that the Office of the Prime Minister and Council of Ministers' progress update released on 27 November said the draft national telecommunications policy remained under revision and a special policy to facilitate approvals for foreign technology firms was under study. These are previous-period developments, not new rules enacted in this issue. Update: on 5 December, People’s Review cited the communications minister’s secretariat saying that the Cabinet decided that day to recommend presidential issuance of an ordinance amending laws related to investment facilitation, infrastructure and good governance. The report does not identify the laws or provisions to be amended. As of this 6 December review, presidential issuance and commencement have not been confirmed; a recommendation is not an effective rule.",
-                  "opportunity": "研判：内阁建议使投资政策改革进入更具体的程序阶段，仍不能据此认定审批已简化或特定ICT项目获批。应跟踪总统府及政府公报是否公布该条例、正式文本、具体修改条款与生效日期；同时向主管部门核实外资科技企业审批政策及适用范围。没有项目与预算前，不推断设备采购。 优先获取12月5日内阁决定与拟议条例原文，不能将此前草案默认视为最终文本。",
-                  "opportunityEn": "Analysis: the Cabinet recommendation advances the investment-policy discussion to a more specific procedural stage, but it does not establish simplified approvals or approval of a particular ICT project. Track presidential and gazette announcements for issuance, the official text, amended provisions and commencement; also verify the scope of any foreign-tech approval policy with the responsible ministry. Do not infer equipment procurement without a project and budget. Obtain the 5 December Cabinet decision and the proposed ordinance text; do not assume an earlier draft is the final text.",
+                  "title": "总统府审阅投资等拟议条例，正式条文与生效状态待核",
+                  "titleEn": "President’s Office reviews investment-related ordinances; text and commencement unconfirmed",
+                  "badge": "总统府审阅 · 未确认颁布或生效",
+                  "badgeEn": "Presidential review · issuance and commencement unconfirmed",
+                  "text": "OnlineKhabar报道，外交部长Shishir Khanal于11月29日在加德满都第六选区与居民交流时表示，政府正研究法律和监管调整，以改善产业、商业与投资环境；报道说拟修改的法律及便利措施将在未来数周公布。另一家媒体转述的时间说法不同，具体公布及立法时间尚不确定；现有报道未列明将修改的法律、条文或对电信和ICT外资的直接影响。作为此前背景，Radio Nepal报道，总理及部长会议办公室在11月27日公布的工作进展中称，国家电信政策草案仍在修改，旨在便利外国科技企业审批的特别投资政策仍在研究；这两项属于前期进展，不代表本期出台新规。 后续进展：据人民评论12月5日援引通信部长秘书处，内阁当天决定向总统建议颁布涉及投资便利、基础设施和良治法律修订的条例。具体拟修改法律及条文尚未由该报道列明；截至12月6日复核，尚未核实总统已颁布该项条例或其生效，不能把建议视为现行法规。 12月8日《加德满都邮报》引述总统府官员及法务部长称，相关提案已送总统府并由总统审阅。报道还称拟议调整可能允许规定限额内的信息技术服务对外付款无需逐笔获得央行批准；该内容来自媒体对拟议变更的描述，尚未获得最终官方文本，具体限额及是否被采纳均待核，不能视为现行规则。",
+                  "textEn": "OnlineKhabar reported that Foreign Minister Shishir Khanal told residents of Kathmandu constituency 6 on 29 November that the government was considering legal and regulatory changes to improve conditions for industry, business and investment. It reported that the laws and facilitation measures under consideration would be announced in the coming weeks. Another outlet gave a different timeframe, so the publication and legislative schedule remain uncertain; the reports do not identify the laws, provisions or direct effects on telecom and ICT foreign investment. As earlier background, Radio Nepal reported that the Office of the Prime Minister and Council of Ministers' progress update released on 27 November said the draft national telecommunications policy remained under revision and a special policy to facilitate approvals for foreign technology firms was under study. These are previous-period developments, not new rules enacted in this issue. Update: on 5 December, People’s Review cited the communications minister’s secretariat saying that the Cabinet decided that day to recommend presidential issuance of an ordinance amending laws related to investment facilitation, infrastructure and good governance. The report does not identify the laws or provisions to be amended. As of this 6 December review, presidential issuance and commencement have not been confirmed; a recommendation is not an effective rule. On 8 December The Kathmandu Post quoted the law minister and a President’s Office official saying the proposals had been sent to the President’s Office and were under review. The report also described a proposed change that would permit foreign payments for information-technology services within a prescribed limit without case-by-case central-bank approval. This is media reporting on a proposal; the final official text, limit and adoption remain unverified and it is not a current rule.",
+                  "opportunity": "研判：内阁建议使投资政策改革进入更具体的程序阶段，仍不能据此认定审批已简化或特定ICT项目获批。应跟踪总统府及政府公报是否公布该条例、正式文本、具体修改条款与生效日期；同时向主管部门核实外资科技企业审批政策及适用范围。没有项目与预算前，不推断设备采购。 优先获取12月5日内阁决定与拟议条例原文，不能将此前草案默认视为最终文本。 如正式文本公布，应核对IT服务对外付款的适用主体、额度与审批条件，再评估影响。",
+                  "opportunityEn": "Analysis: the Cabinet recommendation advances the investment-policy discussion to a more specific procedural stage, but it does not establish simplified approvals or approval of a particular ICT project. Track presidential and gazette announcements for issuance, the official text, amended provisions and commencement; also verify the scope of any foreign-tech approval policy with the responsible ministry. Do not infer equipment procurement without a project and budget. Obtain the 5 December Cabinet decision and the proposed ordinance text; do not assume an earlier draft is the final text. If an official text is published, verify covered entities, limits and approval conditions for foreign payments for IT services before assessing the impact.",
                   "links": [
                     {
                       "label": "OnlineKhabar：外长谈投资法律改革（11月29日）",
@@ -877,6 +1068,11 @@
                       "label": "People’s Review：内阁建议总统颁布投资及基建相关条例（12月5日）",
                       "labelEn": "People’s Review: Cabinet recommends investment and infrastructure ordinance (5 December)",
                       "url": "https://peoplesreview.com.np/2026/12/05/cabinet-meetings-five-decisions/"
+                    },
+                    {
+                      "label": "Kathmandu Post：条例提案及总统府审阅（12月8日）",
+                      "labelEn": "Kathmandu Post: ordinance proposals and presidential review (8 December)",
+                      "url": "https://kathmandupost.com/national/2026/12/08/more-than-half-a-dozen-ordinances-propose-changes-to-31-laws"
                     }
                   ]
                 }
@@ -895,11 +1091,11 @@
         }
       },
       "stats": {
-        "news": 11,
-        "opportunities": 11,
+        "news": 13,
+        "opportunities": 13,
         "telegram": 0,
         "countryCounts": {
-          "np": 11
+          "np": 13
         }
       },
       "current": true
@@ -6776,12 +6972,12 @@
     ],
     "status": {
       "version": 1,
-      "lastCheckedAt": "2026-12-07T15:37:48+05:45",
+      "lastCheckedAt": "2026-12-08T17:37:50+05:45",
       "topics": {
         "ntc-realtime-billing-tender": {
           "reportItemId": "np-ntc-crtb-tender-20260923",
           "fingerprint": "913208cbed153a09e73c2c1adce7e714b04a756ec5c43f16cea92070480bbaf4",
-          "lastCheckedAt": "2026-12-07T15:37:48+05:45",
+          "lastCheckedAt": "2026-12-08T17:37:50+05:45",
           "lastChangeAt": "2026-10-20T11:48:26+05:45",
           "evidenceUrls": []
         }

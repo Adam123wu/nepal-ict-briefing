@@ -69,11 +69,11 @@ export function BriefingView({ countries, language, showCompetitorWatch = true, 
       {[...current.sections].sort((a,b)=>Number(a.category==='ICT 竞争对手最新动态')-Number(b.category==='ICT 竞争对手最新动态')).map((section, index) => {
         const competitor = section.category === 'ICT 竞争对手最新动态';
         if (!section.items.length && (!competitor || !showCompetitorWatch)) return null;
-        const active = open[index] ?? !competitor;
+        const active = open[index] ?? (!competitor || section.items.length > 0);
         return <Card className="accordion-section" key={`${country}-${index}-${section.category}`}>
           <button className="accordion-trigger" aria-expanded={active} aria-controls={`section-${idPrefix}-${country}-${index}`} onClick={() => setOpen((value) => ({...value, [index]: !active}))}>
             <span className="accordion-title">{competitor ? (isEnglish ? 'Competitor intelligence' : '竞争对手情报') : isEnglish ? (section.displayCategoryEn||section.categoryEn) : (section.displayCategory||section.category)}</span>
-            <span style={{display: "flex", alignItems: "center", gap: 8}}><Badge>{competitor ? `${monitoring.vendors.length} ${isEnglish?'vendors watched':'家监控'}` : `${section.items.length} ${isEnglish?'items':'条'}`}</Badge><ChevronDown size={15} style={{transform: active ? "rotate(180deg)" : "none", transition: ".18s"}}/></span>
+            <span style={{display: "flex", alignItems: "center", gap: 8}}><Badge>{competitor ? `${monitoring.vendors.length} ${isEnglish?'vendors watched':'家监控'}${section.items.length ? ` · ${section.items.length} ${isEnglish?'items':'条动态'}` : ''}` : `${section.items.length} ${isEnglish?'items':'条'}`}</Badge><ChevronDown size={15} style={{transform: active ? "rotate(180deg)" : "none", transition: ".18s"}}/></span>
           </button>
           {active && <div className="accordion-body" id={`section-${idPrefix}-${country}-${index}`}>
             {competitor && showCompetitorWatch && <CompetitorWatch en={isEnglish}/>}

@@ -70,7 +70,13 @@ const server=http.createServer((req,res)=>{
  }
  assert((await page.locator(`[data-issue="${history.issue}"] .accordion`).innerText()).includes('Nepal Telecom announces Constitution Day plans'));
  await page.getByRole('button',{name:'中文',exact:true}).click();
- assert.equal(await page.locator('.competitor-card').count(),0);
+ const competitorHasNews=sections.some(section=>section.category==='ICT 竞争对手最新动态'&&section.items.length>0);
+ assert.equal(await page.locator('.competitor-card').count(),competitorHasNews?11:0,'The competitor section should open by default when it has news');
+ if(competitorHasNews){
+  assert.equal(await page.locator(`[data-issue="${portal.report.issue}"] .accordion-trigger`).filter({hasText:'竞争对手情报'}).getAttribute('aria-expanded'),'true');
+  await page.locator('.accordion-trigger').filter({hasText:'竞争对手情报'}).click();
+  assert.equal(await page.locator('.competitor-card').count(),0,'The competitor section can be collapsed');
+ }
  await page.locator('.accordion-trigger').filter({hasText:'竞争对手情报'}).click();
  for(const title of ['运营商集团战略','华为在尼泊尔']) assert(!(await page.locator(`[data-issue="${portal.report.issue}"] .accordion`).innerText()).includes(title));
  const external=sections.find(section=>section.category==='外部关系与地缘政治');
