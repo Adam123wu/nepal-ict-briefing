@@ -44,15 +44,16 @@
   },
   "report": {
     "issue": "W49-50",
-    "generated": "2026-12-08",
+    "generated": "2026-12-09",
     "windowStart": "2026-11-28",
     "windowEnd": "2026-12-11",
     "period": "2026年11月28日—12月11日 · 尼泊尔独立版",
     "periodEn": "28 November–11 December 2026 · Nepal edition",
     "sourceFile": "nepal-w49-50.html",
-    "status": "12月8日复核：媒体报道亚信及浩鲸申请Nepal Telecom计费招标；MCC延期程序与投资条例仍须核对正式文件。",
-    "statusEn": "8 December review: media report AsiaInfo and Whale Cloud applications for Nepal Telecom’s billing tender; MCC extension procedures and investment ordinances require formal documentation.",
+    "status": "12月9日复核：总统颁布部分投资及采购条例；基建峰会推介AI数据中心及IT城，融资和授标未确认。",
+    "statusEn": "9 December review: the President issued some investment and procurement ordinances; AI data centre and IT-city summit proposals have no confirmed financing or awards.",
     "summary": [
+      "基建峰会推介拟议AI数据中心和卫星IT城，项目仍处前期研究与规划阶段，融资及授标未确认。",
       "媒体称亚信与浩鲸申请 Nepal Telecom 计费系统招标；官方名单、资格与中标结果待核实。",
       "政府宣布博特科西洪灾失踪人员死亡，拉苏瓦地区公布救助进展；未披露新增通信中断。",
       "通信部长谈及向Api Himal大本营及达尔楚拉偏远地区扩展通信，具体站点、招标和开通时间待核实。",
@@ -62,12 +63,13 @@
       "Ncell牌照及资产前景仍待明确；媒体称电信监管机构已就草案提建议，正式条文及立法结果尚未确定。",
       "尼泊尔反腐委员会就历史光纤合同起诉Nepal Telecom前高管等7人；案件仍为检方指控，未见本案定罪结论。",
       "媒体称Ncell于11月30日关闭加德满都谷地三个地区的3G服务；全国退网目标为12月17日，仍待运营商后续确认。",
-      "内阁建议总统颁布投资等条例；12月8日报道称总统府正在审阅，正式条文及生效状态待核。",
+      "总统12月8日颁布包括投资、公共采购在内的五项条例，12月9日另颁布两项；具体条文及IT支付细则待核。",
       "Nepal Telecom于11月30日发生网络故障；公司12月4日反驳计费系统导致网络中断及损失的报道，最终根因仍待核实。",
       "WorldLink推出有条件的两小时故障处理承诺：媒体报道适用于200 Mbps及以上套餐，未按时解决可补偿两天服务；正式条款及实际履约效果待核实。",
       "媒体报道尼美同意MCC项目延期至2029年8月30日；董事会后续程序的报道不一，正式修订文本待核。"
     ],
     "summaryEn": [
+      "The infrastructure summit is pitching an AI data centre and satellite IT city; both are early-stage proposals without confirmed financing or awards.",
       "Media report AsiaInfo and Whale Cloud applied for Nepal Telecom’s billing tender; the official bidder list, qualification and award remain unverified.",
       "Authorities declared people missing in the Bhotekoshi floods dead and Rasuwa reported relief progress; no new communications outage was disclosed.",
       "The communications minister discussed extending service to Api Himal Base Camp and remote Darchula; specific sites, tender details and launch timing remain unverified.",
@@ -77,7 +79,7 @@
       "Ncell’s licence and asset outlook remains uncertain. Media report regulator suggestions on a draft telecom law; final terms and the legislative outcome are not established.",
       "Nepal's anti-corruption commission has filed charges against seven individuals including a former Nepal Telecom executive over a historical optical-fibre contract; the allegations do not establish a conviction in this case.",
       "Media report that Ncell switched off 3G in three Kathmandu Valley districts on 30 November. Nationwide completion is targeted for 17 December and remains to be confirmed by the operator.",
-      "The Cabinet recommended investment-related ordinances; on 8 December media reported presidential review, while the official text and commencement remain unconfirmed.",
+      "The President issued five ordinances on 8 December, including one on investment and public procurement, and two more on 9 December; detailed provisions and IT-payment rules require verification.",
       "Nepal Telecom experienced a network disruption on 30 November. On 4 December the company disputed reporting linking its billing system to outages and alleged losses; the final root cause remains unconfirmed.",
       "WorldLink announced a conditional two-hour fault-resolution commitment: media report it applies to packages of 200 Mbps or above, with two days of service as compensation if the deadline is missed. Formal terms and actual performance remain to be verified.",
       "Media report that Nepal and MCC agreed to extend the compact through 30 August 2029; reporting differs on subsequent board procedure and the formal amendment requires verification."
@@ -295,7 +297,37 @@
           {
             "category": "本国头部客户的新机会点",
             "categoryEn": "Key-account opportunities",
-            "items": [],
+            "items": [
+              {
+                "id": "np-infrastructure-summit-digital-projects-20261209",
+                "date": "2026-12-09",
+                "title": "尼泊尔基建峰会推介 AI 数据中心和卫星 IT 城投资项目",
+                "titleEn": "Nepal infrastructure summit pitches AI data centre and satellite IT city",
+                "badge": "投资项目推介 · 非融资完成或中标",
+                "badgeEn": "Investment project showcase · not financing or award",
+                "text": "12月9日至10日尼泊尔基础设施峰会在加德满都举行。Radio Nepal于12月8日报道，拟向投资者推介的项目包括Rolwaling／Manang AI数据中心，估值约500亿尼泊尔卢比，以及Maheshphat卫星IT城，估值约550亿尼泊尔卢比。12月9日《喜马拉雅时报》报道峰会开幕，并称加德满都谷地发展局负责展示IT城项目。峰会主办方项目库将AI数据中心列为双地点可行性研究阶段，IT城列为城市总体规划阶段，并标示拟议公私合作模式；两个金额是项目估算，不是已落实投资或合同价。报道及项目库均不能证明融资已完成、建设已启动或设备供应商已经中标。",
+                "textEn": "The Nepal Infrastructure Summit is taking place in Kathmandu on 9–10 December. Radio Nepal reported on 8 December that projects to be presented to investors include an AI data centre in Rolwaling/Manang, estimated at NPR 50 billion, and Maheshphat Satellite IT City, estimated at NPR 55 billion. The Himalayan Times reported the summit opening on 9 December and said the Kathmandu Valley Development Authority was presenting the IT city. The organisers’ project bank lists the AI data centre at a dual-site feasibility stage and the IT city at an urban master-plan stage, with proposed public–private partnership models. Both amounts are project estimates, not secured funding or contract prices. The reports and project bank do not establish completed financing, construction start or an equipment award.",
+                "opportunity": "研判：两项为面向投资者的早期项目线索，尚非已确认ICT采购。关注峰会项目库、加德满都谷地发展局及主管部门的可研、选址、融资结构、供电和网络连接安排；如有正式招标，再核验项目范围、预算、采购编号、投标及授标信息。AI数据中心的项目业主、具体地点和厂商仍须进一步核实。",
+                "opportunityEn": "Analysis: these are early investment-pipeline leads, not confirmed ICT procurement. Track the summit project bank, the Kathmandu Valley Development Authority and relevant authorities for feasibility, site selection, financing structure, power and network connectivity. If a formal tender is issued, verify scope, budget, tender ID, bidders and award. The AI data centre’s project owner, specific site and suppliers require further confirmation.",
+                "links": [
+                  {
+                    "label": "峰会官方项目库：项目估算与阶段",
+                    "labelEn": "Summit project bank: project estimates and stages",
+                    "url": "https://www.nepalinfrastructuresummit.com.np/project-bank/index.html?standalone=1"
+                  },
+                  {
+                    "label": "Radio Nepal：峰会投资项目推介（12月8日）",
+                    "labelEn": "Radio Nepal: summit investment proposals (8 December)",
+                    "url": "https://radionepalonline.com/en/2026/12/08/439763.html"
+                  },
+                  {
+                    "label": "The Himalayan Times：峰会开幕与投资推介（12月9日）",
+                    "labelEn": "The Himalayan Times: summit opening and investment proposals (9 December)",
+                    "url": "https://thehimalayantimes.com/business/govt-pitches-47-projects-to-investors-as-infrastructure-summit-opens"
+                  }
+                ]
+              }
+            ],
             "displayCategory": "重点客户与商机",
             "displayCategoryEn": "Key accounts & opportunities"
           },
@@ -516,14 +548,14 @@
               {
                 "id": "np-investment-legal-reform-minister-20261129",
                 "date": "2026-11-29",
-                "title": "总统府审阅投资等拟议条例，正式条文与生效状态待核",
-                "titleEn": "President’s Office reviews investment-related ordinances; text and commencement unconfirmed",
-                "badge": "总统府审阅 · 未确认颁布或生效",
-                "badgeEn": "Presidential review · issuance and commencement unconfirmed",
-                "text": "OnlineKhabar报道，外交部长Shishir Khanal于11月29日在加德满都第六选区与居民交流时表示，政府正研究法律和监管调整，以改善产业、商业与投资环境；报道说拟修改的法律及便利措施将在未来数周公布。另一家媒体转述的时间说法不同，具体公布及立法时间尚不确定；现有报道未列明将修改的法律、条文或对电信和ICT外资的直接影响。作为此前背景，Radio Nepal报道，总理及部长会议办公室在11月27日公布的工作进展中称，国家电信政策草案仍在修改，旨在便利外国科技企业审批的特别投资政策仍在研究；这两项属于前期进展，不代表本期出台新规。 后续进展：据人民评论12月5日援引通信部长秘书处，内阁当天决定向总统建议颁布涉及投资便利、基础设施和良治法律修订的条例。具体拟修改法律及条文尚未由该报道列明；截至12月6日复核，尚未核实总统已颁布该项条例或其生效，不能把建议视为现行法规。 12月8日《加德满都邮报》引述总统府官员及法务部长称，相关提案已送总统府并由总统审阅。报道还称拟议调整可能允许规定限额内的信息技术服务对外付款无需逐笔获得央行批准；该内容来自媒体对拟议变更的描述，尚未获得最终官方文本，具体限额及是否被采纳均待核，不能视为现行规则。",
-                "textEn": "OnlineKhabar reported that Foreign Minister Shishir Khanal told residents of Kathmandu constituency 6 on 29 November that the government was considering legal and regulatory changes to improve conditions for industry, business and investment. It reported that the laws and facilitation measures under consideration would be announced in the coming weeks. Another outlet gave a different timeframe, so the publication and legislative schedule remain uncertain; the reports do not identify the laws, provisions or direct effects on telecom and ICT foreign investment. As earlier background, Radio Nepal reported that the Office of the Prime Minister and Council of Ministers' progress update released on 27 November said the draft national telecommunications policy remained under revision and a special policy to facilitate approvals for foreign technology firms was under study. These are previous-period developments, not new rules enacted in this issue. Update: on 5 December, People’s Review cited the communications minister’s secretariat saying that the Cabinet decided that day to recommend presidential issuance of an ordinance amending laws related to investment facilitation, infrastructure and good governance. The report does not identify the laws or provisions to be amended. As of this 6 December review, presidential issuance and commencement have not been confirmed; a recommendation is not an effective rule. On 8 December The Kathmandu Post quoted the law minister and a President’s Office official saying the proposals had been sent to the President’s Office and were under review. The report also described a proposed change that would permit foreign payments for information-technology services within a prescribed limit without case-by-case central-bank approval. This is media reporting on a proposal; the final official text, limit and adoption remain unverified and it is not a current rule.",
-                "opportunity": "研判：内阁建议使投资政策改革进入更具体的程序阶段，仍不能据此认定审批已简化或特定ICT项目获批。应跟踪总统府及政府公报是否公布该条例、正式文本、具体修改条款与生效日期；同时向主管部门核实外资科技企业审批政策及适用范围。没有项目与预算前，不推断设备采购。 优先获取12月5日内阁决定与拟议条例原文，不能将此前草案默认视为最终文本。 如正式文本公布，应核对IT服务对外付款的适用主体、额度与审批条件，再评估影响。",
-                "opportunityEn": "Analysis: the Cabinet recommendation advances the investment-policy discussion to a more specific procedural stage, but it does not establish simplified approvals or approval of a particular ICT project. Track presidential and gazette announcements for issuance, the official text, amended provisions and commencement; also verify the scope of any foreign-tech approval policy with the responsible ministry. Do not infer equipment procurement without a project and budget. Obtain the 5 December Cabinet decision and the proposed ordinance text; do not assume an earlier draft is the final text. If an official text is published, verify covered entities, limits and approval conditions for foreign payments for IT services before assessing the impact.",
+                "title": "总统颁布部分投资与采购条例，具体条文待核",
+                "titleEn": "President issues some investment and procurement ordinances; detailed provisions require verification",
+                "badge": "总统府已公告颁布 · 具体条款待核",
+                "badgeEn": "Issuance announced by President’s Office · detailed provisions unverified",
+                "text": "总统府12月8日公告，总统根据内阁建议颁布五项条例，其中包括为便利投资及基础设施发展而修订善治、公共采购和投资相关法律的条例；另有劳动与海外就业、社会保障、药品、建筑材料方面的四项条例。12月9日《加德满都邮报》引述总统府发言人称，总统当天另颁布国家企业便利条例和修订财政相关法律的条例。此前11月29日外长称政府正研究改善投资环境的法律与监管调整，12月5日内阁提出颁布建议。关于信息技术服务对外付款，《加德满都邮报》12月8日曾报道拟议放宽规定限额内的逐笔央行批准；截至本次复核，尚未取得完整颁布文本及相关实施细则，无法确认这一拟议条款是否纳入、其额度和生效安排。不能把所有拟议措施一概视为已生效。",
+                "textEn": "On 8 December the President’s Office announced that the President had issued five ordinances on the Cabinet’s recommendation. These include an ordinance amending laws on good governance, public procurement and investment for investment facilitation and infrastructure development, as well as four ordinances concerning labour and foreign employment, social security, drugs and construction materials. On 9 December The Kathmandu Post quoted the President’s Office spokesperson saying the President had issued two more ordinances on national enterprise facilitation and financial laws. Earlier, the foreign minister said on 29 November that the government was studying legal and regulatory changes for investment, and the Cabinet recommended ordinances on 5 December. On 8 December The Kathmandu Post had described a proposed change to case-by-case central-bank approval for foreign payments for IT services within a prescribed limit. The complete issued texts and relevant implementation rules have not been obtained in this review: whether that particular proposal was adopted, its limit and commencement remain unverified. Issuance of some ordinances does not establish that every proposed measure is in force.",
+                "opportunity": "研判：部分条例已颁布，但具体适用范围、政府公报版本与实施时间需逐条核对，不能直接推断ICT审批已简化或项目已获批。获取正式条文及尼泊尔央行细则，核实IT服务对外付款的适用主体、限额与程序；跟踪公共采购条款以及后续项目和招标，勿把政策变化等同设备订单。",
+                "opportunityEn": "Analysis: some ordinances have been issued, but scope, gazette texts and commencement must be verified provision by provision; simplified ICT approvals or project awards cannot be inferred. Obtain the official text and Nepal Rastra Bank implementation rules to check the entities, limit and process for IT-service foreign payments. Follow the procurement provisions and any subsequent project tenders without treating a policy change as an equipment order.",
                 "links": [
                   {
                     "label": "OnlineKhabar：外长谈投资法律改革（11月29日）",
@@ -544,6 +576,16 @@
                     "label": "Kathmandu Post：条例提案及总统府审阅（12月8日）",
                     "labelEn": "Kathmandu Post: ordinance proposals and presidential review (8 December)",
                     "url": "https://kathmandupost.com/national/2026/12/08/more-than-half-a-dozen-ordinances-propose-changes-to-31-laws"
+                  },
+                  {
+                    "label": "总统府：颁布五项条例公告（12月8日）",
+                    "labelEn": "President’s Office: announcement of five issued ordinances (8 December)",
+                    "url": "https://president.gov.np/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A5%87%E0%A4%B6%E0%A4%B9%E0%A4%B0%E0%A5%82-%E0%A4%9C%E0%A4%BE%E0%A4%B0%E0%A5%80-5/"
+                  },
+                  {
+                    "label": "Kathmandu Post：总统另颁布两项条例（12月9日）",
+                    "labelEn": "Kathmandu Post: President issues two further ordinances (9 December)",
+                    "url": "https://kathmandupost.com/national/2026/12/09/president-issues-two-more-ordinances-as-infrastructure-summit-opens"
                   }
                 ]
               }
@@ -562,26 +604,27 @@
       }
     },
     "stats": {
-      "news": 13,
-      "opportunities": 13,
+      "news": 14,
+      "opportunities": 14,
       "telegram": 0,
       "countryCounts": {
-        "np": 13
+        "np": 14
       }
     }
   },
   "issues": [
     {
       "issue": "W49-50",
-      "generated": "2026-12-08",
+      "generated": "2026-12-09",
       "windowStart": "2026-11-28",
       "windowEnd": "2026-12-11",
       "period": "2026年11月28日—12月11日 · 尼泊尔独立版",
       "periodEn": "28 November–11 December 2026 · Nepal edition",
       "sourceFile": "nepal-w49-50.html",
-      "status": "12月8日复核：媒体报道亚信及浩鲸申请Nepal Telecom计费招标；MCC延期程序与投资条例仍须核对正式文件。",
-      "statusEn": "8 December review: media report AsiaInfo and Whale Cloud applications for Nepal Telecom’s billing tender; MCC extension procedures and investment ordinances require formal documentation.",
+      "status": "12月9日复核：总统颁布部分投资及采购条例；基建峰会推介AI数据中心及IT城，融资和授标未确认。",
+      "statusEn": "9 December review: the President issued some investment and procurement ordinances; AI data centre and IT-city summit proposals have no confirmed financing or awards.",
       "summary": [
+        "基建峰会推介拟议AI数据中心和卫星IT城，项目仍处前期研究与规划阶段，融资及授标未确认。",
         "媒体称亚信与浩鲸申请 Nepal Telecom 计费系统招标；官方名单、资格与中标结果待核实。",
         "政府宣布博特科西洪灾失踪人员死亡，拉苏瓦地区公布救助进展；未披露新增通信中断。",
         "通信部长谈及向Api Himal大本营及达尔楚拉偏远地区扩展通信，具体站点、招标和开通时间待核实。",
@@ -591,12 +634,13 @@
         "Ncell牌照及资产前景仍待明确；媒体称电信监管机构已就草案提建议，正式条文及立法结果尚未确定。",
         "尼泊尔反腐委员会就历史光纤合同起诉Nepal Telecom前高管等7人；案件仍为检方指控，未见本案定罪结论。",
         "媒体称Ncell于11月30日关闭加德满都谷地三个地区的3G服务；全国退网目标为12月17日，仍待运营商后续确认。",
-        "内阁建议总统颁布投资等条例；12月8日报道称总统府正在审阅，正式条文及生效状态待核。",
+        "总统12月8日颁布包括投资、公共采购在内的五项条例，12月9日另颁布两项；具体条文及IT支付细则待核。",
         "Nepal Telecom于11月30日发生网络故障；公司12月4日反驳计费系统导致网络中断及损失的报道，最终根因仍待核实。",
         "WorldLink推出有条件的两小时故障处理承诺：媒体报道适用于200 Mbps及以上套餐，未按时解决可补偿两天服务；正式条款及实际履约效果待核实。",
         "媒体报道尼美同意MCC项目延期至2029年8月30日；董事会后续程序的报道不一，正式修订文本待核。"
       ],
       "summaryEn": [
+        "The infrastructure summit is pitching an AI data centre and satellite IT city; both are early-stage proposals without confirmed financing or awards.",
         "Media report AsiaInfo and Whale Cloud applied for Nepal Telecom’s billing tender; the official bidder list, qualification and award remain unverified.",
         "Authorities declared people missing in the Bhotekoshi floods dead and Rasuwa reported relief progress; no new communications outage was disclosed.",
         "The communications minister discussed extending service to Api Himal Base Camp and remote Darchula; specific sites, tender details and launch timing remain unverified.",
@@ -606,7 +650,7 @@
         "Ncell’s licence and asset outlook remains uncertain. Media report regulator suggestions on a draft telecom law; final terms and the legislative outcome are not established.",
         "Nepal's anti-corruption commission has filed charges against seven individuals including a former Nepal Telecom executive over a historical optical-fibre contract; the allegations do not establish a conviction in this case.",
         "Media report that Ncell switched off 3G in three Kathmandu Valley districts on 30 November. Nationwide completion is targeted for 17 December and remains to be confirmed by the operator.",
-        "The Cabinet recommended investment-related ordinances; on 8 December media reported presidential review, while the official text and commencement remain unconfirmed.",
+        "The President issued five ordinances on 8 December, including one on investment and public procurement, and two more on 9 December; detailed provisions and IT-payment rules require verification.",
         "Nepal Telecom experienced a network disruption on 30 November. On 4 December the company disputed reporting linking its billing system to outages and alleged losses; the final root cause remains unconfirmed.",
         "WorldLink announced a conditional two-hour fault-resolution commitment: media report it applies to packages of 200 Mbps or above, with two days of service as compensation if the deadline is missed. Formal terms and actual performance remain to be verified.",
         "Media report that Nepal and MCC agreed to extend the compact through 30 August 2029; reporting differs on subsequent board procedure and the formal amendment requires verification."
@@ -824,7 +868,37 @@
             {
               "category": "本国头部客户的新机会点",
               "categoryEn": "Key-account opportunities",
-              "items": [],
+              "items": [
+                {
+                  "id": "np-infrastructure-summit-digital-projects-20261209",
+                  "date": "2026-12-09",
+                  "title": "尼泊尔基建峰会推介 AI 数据中心和卫星 IT 城投资项目",
+                  "titleEn": "Nepal infrastructure summit pitches AI data centre and satellite IT city",
+                  "badge": "投资项目推介 · 非融资完成或中标",
+                  "badgeEn": "Investment project showcase · not financing or award",
+                  "text": "12月9日至10日尼泊尔基础设施峰会在加德满都举行。Radio Nepal于12月8日报道，拟向投资者推介的项目包括Rolwaling／Manang AI数据中心，估值约500亿尼泊尔卢比，以及Maheshphat卫星IT城，估值约550亿尼泊尔卢比。12月9日《喜马拉雅时报》报道峰会开幕，并称加德满都谷地发展局负责展示IT城项目。峰会主办方项目库将AI数据中心列为双地点可行性研究阶段，IT城列为城市总体规划阶段，并标示拟议公私合作模式；两个金额是项目估算，不是已落实投资或合同价。报道及项目库均不能证明融资已完成、建设已启动或设备供应商已经中标。",
+                  "textEn": "The Nepal Infrastructure Summit is taking place in Kathmandu on 9–10 December. Radio Nepal reported on 8 December that projects to be presented to investors include an AI data centre in Rolwaling/Manang, estimated at NPR 50 billion, and Maheshphat Satellite IT City, estimated at NPR 55 billion. The Himalayan Times reported the summit opening on 9 December and said the Kathmandu Valley Development Authority was presenting the IT city. The organisers’ project bank lists the AI data centre at a dual-site feasibility stage and the IT city at an urban master-plan stage, with proposed public–private partnership models. Both amounts are project estimates, not secured funding or contract prices. The reports and project bank do not establish completed financing, construction start or an equipment award.",
+                  "opportunity": "研判：两项为面向投资者的早期项目线索，尚非已确认ICT采购。关注峰会项目库、加德满都谷地发展局及主管部门的可研、选址、融资结构、供电和网络连接安排；如有正式招标，再核验项目范围、预算、采购编号、投标及授标信息。AI数据中心的项目业主、具体地点和厂商仍须进一步核实。",
+                  "opportunityEn": "Analysis: these are early investment-pipeline leads, not confirmed ICT procurement. Track the summit project bank, the Kathmandu Valley Development Authority and relevant authorities for feasibility, site selection, financing structure, power and network connectivity. If a formal tender is issued, verify scope, budget, tender ID, bidders and award. The AI data centre’s project owner, specific site and suppliers require further confirmation.",
+                  "links": [
+                    {
+                      "label": "峰会官方项目库：项目估算与阶段",
+                      "labelEn": "Summit project bank: project estimates and stages",
+                      "url": "https://www.nepalinfrastructuresummit.com.np/project-bank/index.html?standalone=1"
+                    },
+                    {
+                      "label": "Radio Nepal：峰会投资项目推介（12月8日）",
+                      "labelEn": "Radio Nepal: summit investment proposals (8 December)",
+                      "url": "https://radionepalonline.com/en/2026/12/08/439763.html"
+                    },
+                    {
+                      "label": "The Himalayan Times：峰会开幕与投资推介（12月9日）",
+                      "labelEn": "The Himalayan Times: summit opening and investment proposals (9 December)",
+                      "url": "https://thehimalayantimes.com/business/govt-pitches-47-projects-to-investors-as-infrastructure-summit-opens"
+                    }
+                  ]
+                }
+              ],
               "displayCategory": "重点客户与商机",
               "displayCategoryEn": "Key accounts & opportunities"
             },
@@ -1045,14 +1119,14 @@
                 {
                   "id": "np-investment-legal-reform-minister-20261129",
                   "date": "2026-11-29",
-                  "title": "总统府审阅投资等拟议条例，正式条文与生效状态待核",
-                  "titleEn": "President’s Office reviews investment-related ordinances; text and commencement unconfirmed",
-                  "badge": "总统府审阅 · 未确认颁布或生效",
-                  "badgeEn": "Presidential review · issuance and commencement unconfirmed",
-                  "text": "OnlineKhabar报道，外交部长Shishir Khanal于11月29日在加德满都第六选区与居民交流时表示，政府正研究法律和监管调整，以改善产业、商业与投资环境；报道说拟修改的法律及便利措施将在未来数周公布。另一家媒体转述的时间说法不同，具体公布及立法时间尚不确定；现有报道未列明将修改的法律、条文或对电信和ICT外资的直接影响。作为此前背景，Radio Nepal报道，总理及部长会议办公室在11月27日公布的工作进展中称，国家电信政策草案仍在修改，旨在便利外国科技企业审批的特别投资政策仍在研究；这两项属于前期进展，不代表本期出台新规。 后续进展：据人民评论12月5日援引通信部长秘书处，内阁当天决定向总统建议颁布涉及投资便利、基础设施和良治法律修订的条例。具体拟修改法律及条文尚未由该报道列明；截至12月6日复核，尚未核实总统已颁布该项条例或其生效，不能把建议视为现行法规。 12月8日《加德满都邮报》引述总统府官员及法务部长称，相关提案已送总统府并由总统审阅。报道还称拟议调整可能允许规定限额内的信息技术服务对外付款无需逐笔获得央行批准；该内容来自媒体对拟议变更的描述，尚未获得最终官方文本，具体限额及是否被采纳均待核，不能视为现行规则。",
-                  "textEn": "OnlineKhabar reported that Foreign Minister Shishir Khanal told residents of Kathmandu constituency 6 on 29 November that the government was considering legal and regulatory changes to improve conditions for industry, business and investment. It reported that the laws and facilitation measures under consideration would be announced in the coming weeks. Another outlet gave a different timeframe, so the publication and legislative schedule remain uncertain; the reports do not identify the laws, provisions or direct effects on telecom and ICT foreign investment. As earlier background, Radio Nepal reported that the Office of the Prime Minister and Council of Ministers' progress update released on 27 November said the draft national telecommunications policy remained under revision and a special policy to facilitate approvals for foreign technology firms was under study. These are previous-period developments, not new rules enacted in this issue. Update: on 5 December, People’s Review cited the communications minister’s secretariat saying that the Cabinet decided that day to recommend presidential issuance of an ordinance amending laws related to investment facilitation, infrastructure and good governance. The report does not identify the laws or provisions to be amended. As of this 6 December review, presidential issuance and commencement have not been confirmed; a recommendation is not an effective rule. On 8 December The Kathmandu Post quoted the law minister and a President’s Office official saying the proposals had been sent to the President’s Office and were under review. The report also described a proposed change that would permit foreign payments for information-technology services within a prescribed limit without case-by-case central-bank approval. This is media reporting on a proposal; the final official text, limit and adoption remain unverified and it is not a current rule.",
-                  "opportunity": "研判：内阁建议使投资政策改革进入更具体的程序阶段，仍不能据此认定审批已简化或特定ICT项目获批。应跟踪总统府及政府公报是否公布该条例、正式文本、具体修改条款与生效日期；同时向主管部门核实外资科技企业审批政策及适用范围。没有项目与预算前，不推断设备采购。 优先获取12月5日内阁决定与拟议条例原文，不能将此前草案默认视为最终文本。 如正式文本公布，应核对IT服务对外付款的适用主体、额度与审批条件，再评估影响。",
-                  "opportunityEn": "Analysis: the Cabinet recommendation advances the investment-policy discussion to a more specific procedural stage, but it does not establish simplified approvals or approval of a particular ICT project. Track presidential and gazette announcements for issuance, the official text, amended provisions and commencement; also verify the scope of any foreign-tech approval policy with the responsible ministry. Do not infer equipment procurement without a project and budget. Obtain the 5 December Cabinet decision and the proposed ordinance text; do not assume an earlier draft is the final text. If an official text is published, verify covered entities, limits and approval conditions for foreign payments for IT services before assessing the impact.",
+                  "title": "总统颁布部分投资与采购条例，具体条文待核",
+                  "titleEn": "President issues some investment and procurement ordinances; detailed provisions require verification",
+                  "badge": "总统府已公告颁布 · 具体条款待核",
+                  "badgeEn": "Issuance announced by President’s Office · detailed provisions unverified",
+                  "text": "总统府12月8日公告，总统根据内阁建议颁布五项条例，其中包括为便利投资及基础设施发展而修订善治、公共采购和投资相关法律的条例；另有劳动与海外就业、社会保障、药品、建筑材料方面的四项条例。12月9日《加德满都邮报》引述总统府发言人称，总统当天另颁布国家企业便利条例和修订财政相关法律的条例。此前11月29日外长称政府正研究改善投资环境的法律与监管调整，12月5日内阁提出颁布建议。关于信息技术服务对外付款，《加德满都邮报》12月8日曾报道拟议放宽规定限额内的逐笔央行批准；截至本次复核，尚未取得完整颁布文本及相关实施细则，无法确认这一拟议条款是否纳入、其额度和生效安排。不能把所有拟议措施一概视为已生效。",
+                  "textEn": "On 8 December the President’s Office announced that the President had issued five ordinances on the Cabinet’s recommendation. These include an ordinance amending laws on good governance, public procurement and investment for investment facilitation and infrastructure development, as well as four ordinances concerning labour and foreign employment, social security, drugs and construction materials. On 9 December The Kathmandu Post quoted the President’s Office spokesperson saying the President had issued two more ordinances on national enterprise facilitation and financial laws. Earlier, the foreign minister said on 29 November that the government was studying legal and regulatory changes for investment, and the Cabinet recommended ordinances on 5 December. On 8 December The Kathmandu Post had described a proposed change to case-by-case central-bank approval for foreign payments for IT services within a prescribed limit. The complete issued texts and relevant implementation rules have not been obtained in this review: whether that particular proposal was adopted, its limit and commencement remain unverified. Issuance of some ordinances does not establish that every proposed measure is in force.",
+                  "opportunity": "研判：部分条例已颁布，但具体适用范围、政府公报版本与实施时间需逐条核对，不能直接推断ICT审批已简化或项目已获批。获取正式条文及尼泊尔央行细则，核实IT服务对外付款的适用主体、限额与程序；跟踪公共采购条款以及后续项目和招标，勿把政策变化等同设备订单。",
+                  "opportunityEn": "Analysis: some ordinances have been issued, but scope, gazette texts and commencement must be verified provision by provision; simplified ICT approvals or project awards cannot be inferred. Obtain the official text and Nepal Rastra Bank implementation rules to check the entities, limit and process for IT-service foreign payments. Follow the procurement provisions and any subsequent project tenders without treating a policy change as an equipment order.",
                   "links": [
                     {
                       "label": "OnlineKhabar：外长谈投资法律改革（11月29日）",
@@ -1073,6 +1147,16 @@
                       "label": "Kathmandu Post：条例提案及总统府审阅（12月8日）",
                       "labelEn": "Kathmandu Post: ordinance proposals and presidential review (8 December)",
                       "url": "https://kathmandupost.com/national/2026/12/08/more-than-half-a-dozen-ordinances-propose-changes-to-31-laws"
+                    },
+                    {
+                      "label": "总统府：颁布五项条例公告（12月8日）",
+                      "labelEn": "President’s Office: announcement of five issued ordinances (8 December)",
+                      "url": "https://president.gov.np/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A5%87%E0%A4%B6%E0%A4%B9%E0%A4%B0%E0%A5%82-%E0%A4%9C%E0%A4%BE%E0%A4%B0%E0%A5%80-5/"
+                    },
+                    {
+                      "label": "Kathmandu Post：总统另颁布两项条例（12月9日）",
+                      "labelEn": "Kathmandu Post: President issues two further ordinances (9 December)",
+                      "url": "https://kathmandupost.com/national/2026/12/09/president-issues-two-more-ordinances-as-infrastructure-summit-opens"
                     }
                   ]
                 }
@@ -1091,11 +1175,11 @@
         }
       },
       "stats": {
-        "news": 13,
-        "opportunities": 13,
+        "news": 14,
+        "opportunities": 14,
         "telegram": 0,
         "countryCounts": {
-          "np": 13
+          "np": 14
         }
       },
       "current": true
@@ -7039,12 +7123,12 @@
     ],
     "status": {
       "version": 1,
-      "lastCheckedAt": "2026-12-08T17:37:50+05:45",
+      "lastCheckedAt": "2026-12-09T18:34:08+05:45",
       "topics": {
         "ntc-realtime-billing-tender": {
           "reportItemId": "np-ntc-crtb-tender-20260923",
           "fingerprint": "913208cbed153a09e73c2c1adce7e714b04a756ec5c43f16cea92070480bbaf4",
-          "lastCheckedAt": "2026-12-08T17:37:50+05:45",
+          "lastCheckedAt": "2026-12-09T18:34:08+05:45",
           "lastChangeAt": "2026-10-20T11:48:26+05:45",
           "evidenceUrls": []
         }
