@@ -9,6 +9,7 @@
   "status": "12月9日复核：总统颁布部分投资及采购条例；基建峰会推介AI数据中心及IT城，融资和授标未确认。",
   "statusEn": "9 December review: the President issued some investment and procurement ordinances; AI data centre and IT-city summit proposals have no confirmed financing or awards.",
   "summary": [
+    "CG集团董事长呼吁电信许可与资产公开竞争；目前不是政府发牌或采购决定。",
     "基建峰会推介拟议AI数据中心和卫星IT城，项目仍处前期研究与规划阶段，融资及授标未确认。",
     "媒体称亚信与浩鲸申请 Nepal Telecom 计费系统招标；官方名单、资格与中标结果待核实。",
     "政府宣布博特科西洪灾失踪人员死亡，拉苏瓦地区公布救助进展；未披露新增通信中断。",
@@ -25,6 +26,7 @@
     "媒体报道尼美同意MCC项目延期至2029年8月30日；董事会后续程序的报道不一，正式修订文本待核。"
   ],
   "summaryEn": [
+    "CG Group’s chair called for open competition for telecom licences and assets; this is not a government licensing or procurement decision.",
     "The infrastructure summit is pitching an AI data centre and satellite IT city; both are early-stage proposals without confirmed financing or awards.",
     "Media report AsiaInfo and Whale Cloud applied for Nepal Telecom’s billing tender; the official bidder list, qualification and award remain unverified.",
     "Authorities declared people missing in the Bhotekoshi floods dead and Rasuwa reported relief progress; no new communications outage was disclosed.",
@@ -50,6 +52,30 @@
           "category": "本国运营商最新动态",
           "categoryEn": "Operator developments",
           "items": [
+            {
+              "id": "np-cg-telecom-licensing-call-20261209",
+              "date": "2026-12-09",
+              "title": "CG集团董事长呼吁电信许可与资产公开竞争",
+              "titleEn": "CG Group chair calls for open competition for telecom licences and assets",
+              "badge": "企业家公开主张 · 非发牌决定",
+              "badgeEn": "Business leader’s public call · not a licence decision",
+              "text": "TechPana及NepaliTelecom报道，CG集团董事长Binod Chaudhary于12月9日尼泊尔基础设施峰会上呼吁，当电信许可证和资产归国家所有时，应以透明公开的程序向合格运营商提供公平竞争机会，并公开条件和结果。他称集团约15年来寻求进入电信服务市场仍面临障碍。上述内容是企业家对市场准入的公开主张，报道不代表政府已决定新发牌、发起招标或改变Ncell牌照及资产安排。",
+              "textEn": "TechPana and NepaliTelecom reported that CG Group chair Binod Chaudhary told the Nepal Infrastructure Summit on 9 December that telecom licences and assets returning to state ownership should be offered to eligible operators through a transparent, competitive process, with conditions and outcomes made public. He said the group had faced barriers to entering telecom services for around 15 years. These are the business leader’s public positions: the reports do not establish a government decision to issue a new licence, launch a tender or alter Ncell’s licence or asset treatment.",
+              "opportunity": "研判：潜在新进入者对许可透明度的要求反映市场竞争和投资预期，但未形成新牌照、项目或设备采购。跟踪NTA及通信部对许可、频谱和归国家所有资产的正式程序，并核对是否有公开招标、申请资格和时间表；在公告及项目范围出现前，不将表态计入采购管线。",
+              "opportunityEn": "Analysis: the potential entrant’s call for transparent licensing signals interest in market competition and investment, but establishes no new licence, project or equipment procurement. Track formal NTA and ministry procedures for licences, spectrum and state-owned assets, including any open tender, eligibility and timetable; do not add the remarks to a procurement pipeline without an announcement and defined scope.",
+              "links": [
+                {
+                  "label": "TechPana：CG董事长呼吁开放电信竞争（12月9日）",
+                  "labelEn": "TechPana: CG chair calls for open telecom competition (9 December)",
+                  "url": "https://techpana.com/ne/articles/binod-chaudhary-complains-telecom-market-barrier/"
+                },
+                {
+                  "label": "NepaliTelecom：CG董事长谈电信许可（12月9日）",
+                  "labelEn": "NepaliTelecom: CG chair on telecom licensing (9 December)",
+                  "url": "https://www.nepalitelecom.com/2026/12/binod-chaudhary-seeks-open-competition-in-nepals-telecom-sector.html"
+                }
+              ]
+            },
             {
               "id": "np-nta-kartik-telecom-indicators-20261204",
               "date": "2026-12-04",
@@ -560,11 +586,11 @@
     }
   },
   "stats": {
-    "news": 14,
-    "opportunities": 14,
+    "news": 15,
+    "opportunities": 15,
     "telegram": 0,
     "countryCounts": {
-      "np": 14
+      "np": 15
     }
   }
 }
