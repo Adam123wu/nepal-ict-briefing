@@ -2657,7 +2657,7 @@
       "lastCollectedAt": null,
       "scope": "Nepal",
       "verificationUrl": "https://www.mof.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:58:51.581721+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:31.468228+00:00",
       "scanError": "URLError",
       "scanPages": [
         {
@@ -2691,7 +2691,7 @@
       "lastCollectedAt": null,
       "scope": "Nepal",
       "verificationUrl": "https://www.moewri.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:58:51.582318+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:31.468981+00:00",
       "scanError": "URLError",
       "scanPages": [
         {
@@ -2722,10 +2722,10 @@
       "posts14d": null,
       "verifiedBy": "部委官方站点；公告日期及内容另行核验",
       "verifiedByEn": "Official ministry site; announcement dates and content require review",
-      "lastCollectedAt": "2026-12-08T06:58:51.582706+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:31.469582+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.moics.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:58:51.582706+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:31.469582+00:00",
       "candidateCountBeforeLimit": 185,
       "candidateLimitReached": false,
       "scanPages": [
@@ -2757,10 +2757,10 @@
       "posts14d": null,
       "verifiedBy": "部委官方站点；公告日期及内容另行核验",
       "verifiedByEn": "Official ministry site; announcement dates and content require review",
-      "lastCollectedAt": "2026-12-08T06:58:51.583075+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:31.470353+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.moha.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:58:51.583075+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:31.470353+00:00",
       "candidateCountBeforeLimit": 30,
       "candidateLimitReached": false,
       "scanPages": [
@@ -2792,10 +2792,10 @@
       "posts14d": null,
       "verifiedBy": "部委官方站点；公告日期及内容另行核验",
       "verifiedByEn": "Official ministry site; announcement dates and content require review",
-      "lastCollectedAt": "2026-12-08T06:58:51.583794+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:31.470838+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.mofa.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:58:51.583794+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:31.470838+00:00",
       "candidateCountBeforeLimit": 133,
       "candidateLimitReached": false,
       "scanPages": [
@@ -2822,27 +2822,26 @@
       "handle": "",
       "owner": "Whale Cloud",
       "enabled": true,
-      "status": "扫描失败·待重试",
-      "statusEn": "Scan failed; retry needed",
+      "status": "官网可读取·内容待核验",
+      "statusEn": "Website readable; content pending review",
       "posts14d": null,
       "verifiedBy": "官方产品网站；尼泊尔项目另行核验",
       "verifiedByEn": "Official product website; Nepal projects require separate verification",
-      "lastCollectedAt": "2026-12-07T02:15:59.975927+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:31.471397+00:00",
       "scope": "Nepal-only",
       "verificationUrl": "https://www.iwhalecloud.com/",
-      "lastAttemptAt": "2026-12-08T06:58:51.586046+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:31.471397+00:00",
       "candidateCountBeforeLimit": 0,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://www.iwhalecloud.com/",
-          "success": false,
+          "success": true,
           "candidateCount": 0,
           "limitReached": false
         }
       ],
-      "candidateCount": 0,
-      "scanError": "HTTPError"
+      "candidateCount": 0
     },
     {
       "id": "np-asiainfo",
@@ -2866,7 +2865,7 @@
       "lastCollectedAt": null,
       "scope": "Nepal-only",
       "verificationUrl": "https://www.asiainfo.com/en_us/telecomIndustry.html",
-      "lastAttemptAt": "2026-12-08T06:58:52.702750+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:33.245338+00:00",
       "scanError": "HTTPError",
       "scanPages": [
         {
@@ -2897,10 +2896,10 @@
       "posts14d": null,
       "verifiedBy": "官方产品网站；尼泊尔项目另行核验",
       "verifiedByEn": "Official product website; Nepal projects require separate verification",
-      "lastCollectedAt": "2026-12-08T06:58:53.482809+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:33.319776+00:00",
       "scope": "Nepal-only",
       "verificationUrl": "https://www.h3c.com/en/",
-      "lastAttemptAt": "2026-12-08T06:58:53.482809+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:33.319776+00:00",
       "candidateCountBeforeLimit": 0,
       "candidateLimitReached": false,
       "scanPages": [
@@ -2932,10 +2931,10 @@
       "posts14d": null,
       "verifiedBy": "官方入口返回验证页面；项目待核验",
       "verifiedByEn": "Official entry returned a verification page; projects unverified",
-      "lastCollectedAt": "2026-12-08T06:58:53.496823+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:33.342891+00:00",
       "scope": "Nepal-only",
       "verificationUrl": "https://en.fiberhome.com/",
-      "lastAttemptAt": "2026-12-08T06:58:53.496823+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:33.342891+00:00",
       "candidateCountBeforeLimit": 0,
       "candidateLimitReached": false,
       "scanPages": [
@@ -2967,10 +2966,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:58:54.521236+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:34.059388+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.nta.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:58:54.521236+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:34.059388+00:00",
       "scanPages": [
         {
           "url": "https://www.nta.gov.np/",
@@ -3002,10 +3001,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:58:54.808336+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:34.404234+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://mocit.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:58:54.808336+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:34.404234+00:00",
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "English + Nepali",
@@ -3013,12 +3012,12 @@
         {
           "url": "https://mocit.gov.np/",
           "success": true,
-          "candidateCount": 53,
+          "candidateCount": 52,
           "limitReached": false
         }
       ],
-      "candidateCount": 53,
-      "candidateCountBeforeLimit": 53,
+      "candidateCount": 52,
+      "candidateCountBeforeLimit": 52,
       "candidateLimitReached": false
     },
     {
@@ -3040,21 +3039,21 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:58:54.818683+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:34.427604+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.opmcm.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:58:54.818683+00:00",
-      "candidateCountBeforeLimit": 41,
+      "lastAttemptAt": "2026-12-09T05:19:34.427604+00:00",
+      "candidateCountBeforeLimit": 42,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://www.opmcm.gov.np/",
           "success": true,
-          "candidateCount": 41,
+          "candidateCount": 42,
           "limitReached": false
         }
       ],
-      "candidateCount": 41
+      "candidateCount": 42
     },
     {
       "id": "np-ntc",
@@ -3075,10 +3074,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:58:55.237838+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:35.116501+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.ntc.net.np/",
-      "lastAttemptAt": "2026-12-08T06:58:55.237838+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:35.116501+00:00",
       "candidateCountBeforeLimit": 28,
       "candidateLimitReached": false,
       "scanPages": [
@@ -3110,10 +3109,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:58:55.656331+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:35.147166+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.ncell.com.np/en",
-      "lastAttemptAt": "2026-12-08T06:58:55.656331+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:35.147166+00:00",
       "candidateCountBeforeLimit": 4,
       "candidateLimitReached": false,
       "scanPages": [
@@ -3145,10 +3144,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:58:57.114152+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:36.671069+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://worldlink.com.np/",
-      "lastAttemptAt": "2026-12-08T06:58:57.114152+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:36.671069+00:00",
       "candidateCountBeforeLimit": 37,
       "candidateLimitReached": false,
       "scanPages": [
@@ -3180,10 +3179,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:58:58.231900+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:37.525606+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.vianet.com.np/",
-      "lastAttemptAt": "2026-12-08T06:58:58.231900+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:37.525606+00:00",
       "scanPages": [
         {
           "url": "https://www.vianet.com.np/",
@@ -3215,10 +3214,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:58:58.300505+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:37.740338+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.subisu.net.np/",
-      "lastAttemptAt": "2026-12-08T06:58:58.300505+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:37.740338+00:00",
       "candidateCountBeforeLimit": 22,
       "candidateLimitReached": false,
       "scanPages": [
@@ -3250,10 +3249,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:58:58.912108+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:38.791287+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://dishhome.com.np/",
-      "lastAttemptAt": "2026-12-08T06:58:58.912108+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:38.791287+00:00",
       "candidateCountBeforeLimit": 0,
       "candidateLimitReached": false,
       "scanPages": [
@@ -3285,10 +3284,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:58:59.697404+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:39.529309+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://cgnet.com.np/",
-      "lastAttemptAt": "2026-12-08T06:58:59.697404+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:39.529309+00:00",
       "scanPages": [
         {
           "url": "https://cgnet.com.np/",
@@ -3320,10 +3319,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:59:00.303764+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:39.579072+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.techpana.com/",
-      "lastAttemptAt": "2026-12-08T06:59:00.303764+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:39.579072+00:00",
       "monitoringPriority": "high",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "English+ Nepali",
@@ -3358,11 +3357,11 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:59:00.419068+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:39.610303+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ictsamachar.com/",
-      "lastAttemptAt": "2026-12-08T06:59:00.419068+00:00",
-      "candidateCountBeforeLimit": 119,
+      "lastAttemptAt": "2026-12-09T05:19:39.610303+00:00",
+      "candidateCountBeforeLimit": 123,
       "candidateLimitReached": true,
       "scanPages": [
         {
@@ -3393,21 +3392,21 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:59:00.720087+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:40.022824+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.gadgetbytenepal.com/",
-      "lastAttemptAt": "2026-12-08T06:59:00.720087+00:00",
-      "candidateCountBeforeLimit": 12,
+      "lastAttemptAt": "2026-12-09T05:19:40.022824+00:00",
+      "candidateCountBeforeLimit": 13,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://www.gadgetbytenepal.com/",
           "success": true,
-          "candidateCount": 12,
+          "candidateCount": 13,
           "limitReached": false
         }
       ],
-      "candidateCount": 12
+      "candidateCount": 13
     },
     {
       "id": "np-nepalitelecom",
@@ -3428,19 +3427,19 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:59:02.094827+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:40.784762+00:00",
       "scope": "Nepal",
       "monitoringNote": "重点产业媒体：每日扫描首页、NTC、Ncell、ISP及NTA栏目；采集候选须核对日期与官方依据，旧文更新不等于新事件。",
       "monitoringNoteEn": "Priority telecom publisher: daily homepage, NTC, Ncell, ISP and NTA scans. Candidates require date and primary-evidence checks; refreshed old articles are not new events.",
       "verificationUrl": "https://www.nepalitelecom.com/",
-      "lastAttemptAt": "2026-12-08T06:59:01.439429+00:00",
-      "candidateCountBeforeLimit": 16,
+      "lastAttemptAt": "2026-12-09T05:19:40.169193+00:00",
+      "candidateCountBeforeLimit": 17,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://www.nepalitelecom.com/",
           "success": true,
-          "candidateCount": 16,
+          "candidateCount": 17,
           "limitReached": false
         },
         {
@@ -3489,10 +3488,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:59:02.156638+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:40.545622+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ictbyte.com/",
-      "lastAttemptAt": "2026-12-08T06:59:02.156638+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:40.545622+00:00",
       "candidateCountBeforeLimit": 2,
       "candidateLimitReached": false,
       "scanPages": [
@@ -3524,24 +3523,24 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:59:02.199215+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:40.880719+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://kathmandupost.com/",
-      "lastAttemptAt": "2026-12-08T06:59:02.199215+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:40.880719+00:00",
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "English",
-      "candidateCountBeforeLimit": 11,
+      "candidateCountBeforeLimit": 9,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://kathmandupost.com/",
           "success": true,
-          "candidateCount": 11,
+          "candidateCount": 9,
           "limitReached": false
         }
       ],
-      "candidateCount": 11
+      "candidateCount": 9
     },
     {
       "id": "np-onlinekhabar",
@@ -3562,20 +3561,20 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:59:02.429492+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:41.540924+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://english.onlinekhabar.com/",
-      "lastAttemptAt": "2026-12-08T06:59:02.429492+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:41.540924+00:00",
       "scanPages": [
         {
           "url": "https://english.onlinekhabar.com/",
           "success": true,
-          "candidateCount": 8,
+          "candidateCount": 11,
           "limitReached": false
         }
       ],
-      "candidateCount": 8,
-      "candidateCountBeforeLimit": 8,
+      "candidateCount": 11,
+      "candidateCountBeforeLimit": 11,
       "candidateLimitReached": false
     },
     {
@@ -3597,10 +3596,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:59:03.457452+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:41.813368+00:00",
       "scope": "Nepal-only",
       "verificationUrl": "https://www.huawei.com/en/news",
-      "lastAttemptAt": "2026-12-08T06:59:03.457452+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:41.813368+00:00",
       "candidateCountBeforeLimit": 0,
       "candidateLimitReached": false,
       "scanPages": [
@@ -3632,10 +3631,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:59:03.730482+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:41.974255+00:00",
       "scope": "Nepal-only",
       "verificationUrl": "https://www.nokia.com/newsroom/",
-      "lastAttemptAt": "2026-12-08T06:59:03.730482+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:41.974255+00:00",
       "candidateCountBeforeLimit": 0,
       "candidateLimitReached": false,
       "scanPages": [
@@ -3667,10 +3666,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:59:04.009202+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:42.141549+00:00",
       "scope": "Nepal-only",
       "verificationUrl": "https://www.zte.com.cn/global/about/news.html",
-      "lastAttemptAt": "2026-12-08T06:59:04.009202+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:42.141549+00:00",
       "candidateCountBeforeLimit": 0,
       "candidateLimitReached": false,
       "scanPages": [
@@ -3705,7 +3704,7 @@
       "lastCollectedAt": "2026-09-18T21:56:49.654098+00:00",
       "scope": "Nepal-only",
       "verificationUrl": "https://www.ericsson.com/en/newsroom",
-      "lastAttemptAt": "2026-12-08T06:59:04.270980+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:42.590731+00:00",
       "candidateCountBeforeLimit": 0,
       "candidateLimitReached": false,
       "scanPages": [
@@ -3738,10 +3737,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:59:04.352531+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:42.630845+00:00",
       "scope": "Nepal-only",
       "verificationUrl": "https://newsroom.cisco.com/",
-      "lastAttemptAt": "2026-12-08T06:59:04.352531+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:42.630845+00:00",
       "candidateCountBeforeLimit": 0,
       "candidateLimitReached": false,
       "scanPages": [
@@ -3768,26 +3767,27 @@
       "handle": "",
       "owner": "Nepal Rastra Bank",
       "enabled": true,
-      "status": "官网可读取·内容待核验",
-      "statusEn": "Website readable; content pending review",
+      "status": "扫描失败·待重试",
+      "statusEn": "Scan failed; retry needed",
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
       "lastCollectedAt": "2026-12-08T06:59:04.414071+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.nrb.org.np/",
-      "lastAttemptAt": "2026-12-08T06:59:04.414071+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:42.636499+00:00",
       "candidateCountBeforeLimit": 8,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://www.nrb.org.np/",
-          "success": true,
-          "candidateCount": 8,
+          "success": false,
+          "candidateCount": 0,
           "limitReached": false
         }
       ],
-      "candidateCount": 8
+      "candidateCount": 0,
+      "scanError": "RemoteDisconnected"
     },
     {
       "id": "np-law",
@@ -3808,10 +3808,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:59:04.651601+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:42.688750+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://lawcommission.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:04.651601+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:42.688750+00:00",
       "candidateCountBeforeLimit": 8,
       "candidateLimitReached": false,
       "scanPages": [
@@ -3846,7 +3846,7 @@
       "lastCollectedAt": null,
       "scope": "Nepal",
       "verificationUrl": "https://rajpatra.dop.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:05.408073+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:43.113642+00:00",
       "scanError": "URLError",
       "scanPages": [
         {
@@ -3877,11 +3877,11 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:59:05.823105+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:43.142216+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ppmo.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:05.823105+00:00",
-      "candidateCountBeforeLimit": 129,
+      "lastAttemptAt": "2026-12-09T05:19:43.142216+00:00",
+      "candidateCountBeforeLimit": 127,
       "candidateLimitReached": true,
       "scanPages": [
         {
@@ -3912,10 +3912,10 @@
       "posts14d": null,
       "verifiedBy": "PPMO 官方 e-GP 项目页及公开接口；仅作线索发现，须逐项核验公告、澄清、授标及合同记录",
       "verifiedByEn": "Official PPMO e-GP project index and public feed; discovery only. Each notice, clarification, award and contract record requires separate verification.",
-      "lastCollectedAt": "2026-12-08T06:59:06.782652+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:43.799847+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://bolpatra.gov.np/projects",
-      "lastAttemptAt": "2026-12-08T06:59:06.782652+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:43.799847+00:00",
       "scanPages": [
         {
           "url": "https://bolpatra.gov.np/projects?query=data",
@@ -4049,10 +4049,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:59:07.156017+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:44.892939+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ird.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:07.156017+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:44.892939+00:00",
       "candidateCountBeforeLimit": 22,
       "candidateLimitReached": false,
       "scanPages": [
@@ -4084,10 +4084,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-08T06:59:08.000113+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:44.912006+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ibn.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:08.000113+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:44.912006+00:00",
       "candidateCountBeforeLimit": 10,
       "candidateLimitReached": false,
       "scanPages": [
@@ -5039,10 +5039,10 @@
       "posts14d": null,
       "verifiedBy": "公开网站与本期文章交叉核验",
       "verifiedByEn": "Public website and current coverage cross-check",
-      "lastCollectedAt": "2026-12-08T06:59:08.176848+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:45.448564+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://classic.com.np/",
-      "lastAttemptAt": "2026-12-08T06:59:08.176848+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:45.448564+00:00",
       "candidateCountBeforeLimit": 0,
       "candidateLimitReached": false,
       "scanPages": [
@@ -5074,21 +5074,21 @@
       "posts14d": null,
       "verifiedBy": "公开网站与本期文章交叉核验",
       "verifiedByEn": "Public website and current coverage cross-check",
-      "lastCollectedAt": "2026-12-08T06:59:09.237360+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:46.491223+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ictframe.com/",
-      "lastAttemptAt": "2026-12-08T06:59:09.237360+00:00",
-      "candidateCountBeforeLimit": 24,
+      "lastAttemptAt": "2026-12-09T05:19:46.491223+00:00",
+      "candidateCountBeforeLimit": 23,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://ictframe.com/",
           "success": true,
-          "candidateCount": 24,
+          "candidateCount": 23,
           "limitReached": false
         }
       ],
-      "candidateCount": 24
+      "candidateCount": 23
     },
     {
       "id": "np-parliament",
@@ -5112,7 +5112,7 @@
       "lastCollectedAt": "2026-11-29T01:52:57.933252+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://digital.parliament.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:09.386827+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:46.729392+00:00",
       "candidateCountBeforeLimit": 5,
       "candidateLimitReached": false,
       "scanPages": [
@@ -5145,20 +5145,20 @@
       "posts14d": null,
       "verifiedBy": "用户提供清单；内容须另行核验",
       "verifiedByEn": "User-supplied registry; content requires separate verification",
-      "lastCollectedAt": "2026-12-08T06:59:10.848747+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:48.478550+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://nepalkhabar.com/",
       "monitoringPriority": "high",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "Nepali + English",
-      "lastAttemptAt": "2026-12-08T06:59:09.938412+00:00",
-      "candidateCountBeforeLimit": 83,
+      "lastAttemptAt": "2026-12-09T05:19:47.338382+00:00",
+      "candidateCountBeforeLimit": 80,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://nepalkhabar.com/",
           "success": true,
-          "candidateCount": 83,
+          "candidateCount": 80,
           "limitReached": false
         },
         {
@@ -5170,7 +5170,7 @@
         {
           "url": "https://nepalkhabar.com/category/politics",
           "success": true,
-          "candidateCount": 30,
+          "candidateCount": 29,
           "limitReached": false
         },
         {
@@ -5180,7 +5180,7 @@
           "limitReached": false
         }
       ],
-      "candidateCount": 146
+      "candidateCount": 144
     },
     {
       "id": "np-technologykhabar",
@@ -5201,24 +5201,24 @@
       "posts14d": null,
       "verifiedBy": "用户提供清单；内容须另行核验",
       "verifiedByEn": "User-supplied registry; content requires separate verification",
-      "lastCollectedAt": "2026-12-08T06:59:10.466390+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:47.646189+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://technologykhabar.com/",
       "monitoringPriority": "high",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "Nepali",
-      "lastAttemptAt": "2026-12-08T06:59:10.466390+00:00",
-      "candidateCountBeforeLimit": 23,
+      "lastAttemptAt": "2026-12-09T05:19:47.646189+00:00",
+      "candidateCountBeforeLimit": 0,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://www.technologykhabar.com/",
           "success": true,
-          "candidateCount": 23,
+          "candidateCount": 0,
           "limitReached": false
         }
       ],
-      "candidateCount": 23
+      "candidateCount": 0
     },
     {
       "id": "np-baahrakhari",
@@ -5239,23 +5239,23 @@
       "posts14d": null,
       "verifiedBy": "用户提供清单；内容须另行核验",
       "verifiedByEn": "User-supplied registry; content requires separate verification",
-      "lastCollectedAt": "2026-12-08T06:59:10.466538+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:47.749413+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://baahrakhari.com/",
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "Nepali",
-      "lastAttemptAt": "2026-12-08T06:59:10.466538+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:47.749413+00:00",
       "scanPages": [
         {
           "url": "https://baahrakhari.com/",
           "success": true,
-          "candidateCount": 20,
+          "candidateCount": 15,
           "limitReached": false
         }
       ],
-      "candidateCount": 20,
-      "candidateCountBeforeLimit": 20,
+      "candidateCount": 15,
+      "candidateCountBeforeLimit": 15,
       "candidateLimitReached": false
     },
     {
@@ -5277,24 +5277,24 @@
       "posts14d": null,
       "verifiedBy": "用户提供清单；内容须另行核验",
       "verifiedByEn": "User-supplied registry; content requires separate verification",
-      "lastCollectedAt": "2026-12-08T06:59:11.157642+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:47.830417+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ekantipur.com/",
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "Nepali + English",
-      "lastAttemptAt": "2026-12-08T06:59:11.157642+00:00",
-      "candidateCountBeforeLimit": 30,
+      "lastAttemptAt": "2026-12-09T05:19:47.830417+00:00",
+      "candidateCountBeforeLimit": 27,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://ekantipur.com/",
           "success": true,
-          "candidateCount": 30,
+          "candidateCount": 27,
           "limitReached": false
         }
       ],
-      "candidateCount": 30
+      "candidateCount": 27
     },
     {
       "id": "np-clickmandu",
@@ -5315,24 +5315,24 @@
       "posts14d": null,
       "verifiedBy": "用户提供清单；内容须另行核验",
       "verifiedByEn": "User-supplied registry; content requires separate verification",
-      "lastCollectedAt": "2026-12-08T06:59:11.200352+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:48.734972+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://clickmandu.com/",
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "Nepali",
-      "lastAttemptAt": "2026-12-08T06:59:11.200352+00:00",
-      "candidateCountBeforeLimit": 59,
+      "lastAttemptAt": "2026-12-09T05:19:48.734972+00:00",
+      "candidateCountBeforeLimit": 55,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://clickmandu.com/",
           "success": true,
-          "candidateCount": 59,
+          "candidateCount": 55,
           "limitReached": false
         }
       ],
-      "candidateCount": 59
+      "candidateCount": 55
     },
     {
       "id": "np-onlinekhabar-nepali",
@@ -5353,24 +5353,24 @@
       "posts14d": null,
       "verifiedBy": "用户提供清单；内容须另行核验",
       "verifiedByEn": "User-supplied registry; content requires separate verification",
-      "lastCollectedAt": "2026-12-08T06:59:11.304047+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:48.820458+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://onlinekhabar.com/",
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "Nepali + English",
-      "lastAttemptAt": "2026-12-08T06:59:11.304047+00:00",
-      "candidateCountBeforeLimit": 31,
+      "lastAttemptAt": "2026-12-09T05:19:48.820458+00:00",
+      "candidateCountBeforeLimit": 32,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://onlinekhabar.com/",
           "success": true,
-          "candidateCount": 31,
+          "candidateCount": 32,
           "limitReached": false
         }
       ],
-      "candidateCount": 31
+      "candidateCount": 32
     },
     {
       "id": "np-bizmandu",
@@ -5391,24 +5391,24 @@
       "posts14d": null,
       "verifiedBy": "用户提供清单；内容须另行核验",
       "verifiedByEn": "User-supplied registry; content requires separate verification",
-      "lastCollectedAt": "2026-12-08T06:59:11.718144+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:48.997933+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://bizmandu.com/",
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "Nepali",
-      "lastAttemptAt": "2026-12-08T06:59:11.718144+00:00",
-      "candidateCountBeforeLimit": 23,
+      "lastAttemptAt": "2026-12-09T05:19:48.997933+00:00",
+      "candidateCountBeforeLimit": 25,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://bizmandu.com/",
           "success": true,
-          "candidateCount": 23,
+          "candidateCount": 25,
           "limitReached": false
         }
       ],
-      "candidateCount": 23
+      "candidateCount": 25
     },
     {
       "id": "np-setopati",
@@ -5435,7 +5435,7 @@
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "Nepali",
-      "lastAttemptAt": "2026-12-08T06:59:12.049262+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:49.327213+00:00",
       "scanError": "URLError",
       "scanPages": [
         {
@@ -5466,13 +5466,13 @@
       "posts14d": null,
       "verifiedBy": "用户提供清单；内容须另行核验",
       "verifiedByEn": "User-supplied registry; content requires separate verification",
-      "lastCollectedAt": "2026-12-08T06:59:12.328732+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:49.577762+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://rajdhanidaily.com/",
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "Nepali",
-      "lastAttemptAt": "2026-12-08T06:59:12.328732+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:49.577762+00:00",
       "candidateCountBeforeLimit": 8,
       "candidateLimitReached": false,
       "scanPages": [
@@ -5504,14 +5504,14 @@
       "posts14d": null,
       "verifiedBy": "用户提供清单；内容须另行核验",
       "verifiedByEn": "User-supplied registry; content requires separate verification",
-      "lastCollectedAt": "2026-12-08T06:59:12.335563+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:49.764127+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://karobardaily.com/",
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "Nepali",
-      "lastAttemptAt": "2026-12-08T06:59:12.335563+00:00",
-      "candidateCountBeforeLimit": 75,
+      "lastAttemptAt": "2026-12-09T05:19:49.764127+00:00",
+      "candidateCountBeforeLimit": 73,
       "candidateLimitReached": true,
       "scanPages": [
         {
@@ -5542,14 +5542,14 @@
       "posts14d": null,
       "verifiedBy": "用户提供清单；内容须另行核验",
       "verifiedByEn": "User-supplied registry; content requires separate verification",
-      "lastCollectedAt": "2026-12-08T06:59:12.567275+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:50.069034+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://urjakhabar.com/",
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "Nepali",
-      "lastAttemptAt": "2026-12-08T06:59:12.567275+00:00",
-      "candidateCountBeforeLimit": 134,
+      "lastAttemptAt": "2026-12-09T05:19:50.069034+00:00",
+      "candidateCountBeforeLimit": 136,
       "candidateLimitReached": true,
       "scanPages": [
         {
@@ -5580,13 +5580,13 @@
       "posts14d": null,
       "verifiedBy": "用户提供清单；内容须另行核验",
       "verifiedByEn": "User-supplied registry; content requires separate verification",
-      "lastCollectedAt": "2026-12-08T06:59:12.958430+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:50.221819+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://nepalpurbadhar.com/",
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "Nepali",
-      "lastAttemptAt": "2026-12-08T06:59:12.958430+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:50.221819+00:00",
       "candidateCountBeforeLimit": 43,
       "candidateLimitReached": false,
       "scanPages": [
@@ -5618,24 +5618,24 @@
       "posts14d": null,
       "verifiedBy": "用户提供清单；内容须另行核验",
       "verifiedByEn": "User-supplied registry; content requires separate verification",
-      "lastCollectedAt": "2026-12-08T06:59:13.482269+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:51.021436+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://bizpati.com/",
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "Nepali",
-      "lastAttemptAt": "2026-12-08T06:59:13.482269+00:00",
-      "candidateCountBeforeLimit": 33,
+      "lastAttemptAt": "2026-12-09T05:19:51.021436+00:00",
+      "candidateCountBeforeLimit": 36,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://bizpati.com/",
           "success": true,
-          "candidateCount": 33,
+          "candidateCount": 36,
           "limitReached": false
         }
       ],
-      "candidateCount": 33
+      "candidateCount": 36
     },
     {
       "id": "np-karmacharipress",
@@ -5662,7 +5662,7 @@
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "Nepali",
-      "lastAttemptAt": "2026-12-08T06:59:14.246906+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:51.119498+00:00",
       "candidateCountBeforeLimit": 187,
       "candidateLimitReached": true,
       "scanPages": [
@@ -5695,10 +5695,10 @@
       "posts14d": null,
       "verifiedBy": "厂商网站；仅纳入与尼泊尔相关的消息",
       "verifiedByEn": "Vendor website; Nepal-related developments only",
-      "lastCollectedAt": "2026-12-08T06:59:14.328243+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:51.190875+00:00",
       "scope": "Nepal-only",
       "verificationUrl": "https://www.eutelsat.com/media-press/media-centre",
-      "lastAttemptAt": "2026-12-08T06:59:14.328243+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:51.190875+00:00",
       "candidateCountBeforeLimit": 0,
       "candidateLimitReached": false,
       "scanPages": [
@@ -5733,7 +5733,7 @@
       "lastCollectedAt": null,
       "scope": "Nepal-only",
       "verificationUrl": "https://newsroom.juniper.net/",
-      "lastAttemptAt": "2026-12-08T06:59:14.374851+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:51.534438+00:00",
       "scanError": "TimeoutError",
       "scanPages": [
         {
@@ -5764,10 +5764,10 @@
       "posts14d": null,
       "verifiedBy": "厂商网站；仅纳入与尼泊尔相关的消息",
       "verifiedByEn": "Vendor website; Nepal-related developments only",
-      "lastCollectedAt": "2026-12-08T06:59:14.454319+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:52.015159+00:00",
       "scope": "Nepal-only",
       "verificationUrl": "https://www.extremenetworks.com/about-extreme-networks/company/newsroom",
-      "lastAttemptAt": "2026-12-08T06:59:14.454319+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:52.015159+00:00",
       "candidateCountBeforeLimit": 0,
       "candidateLimitReached": false,
       "scanPages": [
@@ -5799,10 +5799,10 @@
       "posts14d": null,
       "verifiedBy": "官方部委职责名录及机构网站；公告另行核验",
       "verifiedByEn": "Official portfolio roster and institution website; notices require review",
-      "lastCollectedAt": "2026-12-08T06:59:14.942591+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:52.292516+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://mod.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:14.942591+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:52.292516+00:00",
       "scanPages": [
         {
           "url": "https://mod.gov.np/",
@@ -5834,21 +5834,21 @@
       "posts14d": null,
       "verifiedBy": "官方部委职责名录及机构网站；公告另行核验",
       "verifiedByEn": "Official portfolio roster and institution website; notices require review",
-      "lastCollectedAt": "2026-12-08T06:59:15.108185+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:52.340298+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.moljpa.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:15.108185+00:00",
-      "candidateCountBeforeLimit": 4,
+      "lastAttemptAt": "2026-12-09T05:19:52.340298+00:00",
+      "candidateCountBeforeLimit": 6,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://www.moljpa.gov.np/",
           "success": true,
-          "candidateCount": 4,
+          "candidateCount": 6,
           "limitReached": false
         }
       ],
-      "candidateCount": 4
+      "candidateCount": 6
     },
     {
       "id": "np-mohp",
@@ -5869,10 +5869,10 @@
       "posts14d": null,
       "verifiedBy": "官方部委职责名录及机构网站；公告另行核验",
       "verifiedByEn": "Official portfolio roster and institution website; notices require review",
-      "lastCollectedAt": "2026-12-08T06:59:15.784070+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:52.366804+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.mohp.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:15.784070+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:52.366804+00:00",
       "scanPages": [
         {
           "url": "https://www.mohp.gov.np/",
@@ -5904,20 +5904,20 @@
       "posts14d": null,
       "verifiedBy": "官方部委职责名录及机构网站；公告另行核验",
       "verifiedByEn": "Official portfolio roster and institution website; notices require review",
-      "lastCollectedAt": "2026-12-08T06:59:16.956024+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:54.148412+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://moest.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:16.956024+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:54.148412+00:00",
       "scanPages": [
         {
           "url": "https://moest.gov.np/",
           "success": true,
-          "candidateCount": 45,
+          "candidateCount": 46,
           "limitReached": false
         }
       ],
-      "candidateCount": 45,
-      "candidateCountBeforeLimit": 45,
+      "candidateCount": 46,
+      "candidateCountBeforeLimit": 46,
       "candidateLimitReached": false
     },
     {
@@ -5939,10 +5939,10 @@
       "posts14d": null,
       "verifiedBy": "官方部委职责名录及机构网站；公告另行核验",
       "verifiedByEn": "Official portfolio roster and institution website; notices require review",
-      "lastCollectedAt": "2026-12-08T06:59:17.070410+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:54.588602+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.mosti.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:17.070410+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:54.588602+00:00",
       "candidateCountBeforeLimit": 34,
       "candidateLimitReached": false,
       "scanPages": [
@@ -5974,10 +5974,10 @@
       "posts14d": null,
       "verifiedBy": "官方部委职责名录及机构网站；公告另行核验",
       "verifiedByEn": "Official portfolio roster and institution website; notices require review",
-      "lastCollectedAt": "2026-12-08T06:59:18.084481+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:54.765619+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://moald.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:18.084481+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:54.765619+00:00",
       "candidateCountBeforeLimit": 110,
       "candidateLimitReached": false,
       "scanPages": [
@@ -6009,10 +6009,10 @@
       "posts14d": null,
       "verifiedBy": "官方部委职责名录及机构网站；公告另行核验",
       "verifiedByEn": "Official portfolio roster and institution website; notices require review",
-      "lastCollectedAt": "2026-12-08T06:59:19.114418+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:56.320194+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://moid.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:19.114418+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:56.320194+00:00",
       "candidateCountBeforeLimit": 22,
       "candidateLimitReached": false,
       "scanPages": [
@@ -6044,10 +6044,10 @@
       "posts14d": null,
       "verifiedBy": "官方部委职责名录及机构网站；公告另行核验",
       "verifiedByEn": "Official portfolio roster and institution website; notices require review",
-      "lastCollectedAt": "2026-12-08T06:59:20.255405+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:56.668776+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.molcpa.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:20.255405+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:56.668776+00:00",
       "candidateCountBeforeLimit": 64,
       "candidateLimitReached": false,
       "scanPages": [
@@ -6079,21 +6079,21 @@
       "posts14d": null,
       "verifiedBy": "官方部委职责名录及机构网站；公告另行核验",
       "verifiedByEn": "Official portfolio roster and institution website; notices require review",
-      "lastCollectedAt": "2026-12-08T06:59:20.754641+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:57.326134+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://tourism.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:20.754641+00:00",
-      "candidateCountBeforeLimit": 93,
+      "lastAttemptAt": "2026-12-09T05:19:57.326134+00:00",
+      "candidateCountBeforeLimit": 96,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://tourism.gov.np/",
           "success": true,
-          "candidateCount": 93,
+          "candidateCount": 96,
           "limitReached": false
         }
       ],
-      "candidateCount": 93
+      "candidateCount": 96
     },
     {
       "id": "np-moless",
@@ -6114,10 +6114,10 @@
       "posts14d": null,
       "verifiedBy": "官方部委职责名录及机构网站；公告另行核验",
       "verifiedByEn": "Official portfolio roster and institution website; notices require review",
-      "lastCollectedAt": "2026-12-08T06:59:21.604294+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:58.696561+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.moless.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:21.604294+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:58.696561+00:00",
       "candidateCountBeforeLimit": 77,
       "candidateLimitReached": false,
       "scanPages": [
@@ -6149,10 +6149,10 @@
       "posts14d": null,
       "verifiedBy": "官方部委职责名录及机构网站；公告另行核验",
       "verifiedByEn": "Official portfolio roster and institution website; notices require review",
-      "lastCollectedAt": "2026-12-08T06:59:23.011257+00:00",
+      "lastCollectedAt": "2026-12-09T05:19:59.807172+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.mowcsc.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:23.011257+00:00",
+      "lastAttemptAt": "2026-12-09T05:19:59.807172+00:00",
       "candidateCountBeforeLimit": 149,
       "candidateLimitReached": false,
       "scanPages": [
@@ -6184,20 +6184,20 @@
       "posts14d": null,
       "verifiedBy": "机构或出版方官网；新闻内容另行核验",
       "verifiedByEn": "Institution or publisher website; article content requires review",
-      "lastCollectedAt": "2026-12-08T06:59:23.746187+00:00",
+      "lastCollectedAt": "2026-12-09T05:20:00.032938+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.newbusinessage.com/",
-      "lastAttemptAt": "2026-12-08T06:59:23.746187+00:00",
+      "lastAttemptAt": "2026-12-09T05:20:00.032938+00:00",
       "scanPages": [
         {
           "url": "https://www.newbusinessage.com/",
           "success": true,
-          "candidateCount": 62,
+          "candidateCount": 64,
           "limitReached": false
         }
       ],
-      "candidateCount": 62,
-      "candidateCountBeforeLimit": 62,
+      "candidateCount": 64,
+      "candidateCountBeforeLimit": 64,
       "candidateLimitReached": false
     },
     {
@@ -6222,7 +6222,7 @@
       "lastCollectedAt": null,
       "scope": "Nepal",
       "verificationUrl": "https://www.presidentofnepal.gov.np/",
-      "lastAttemptAt": "2026-12-08T06:59:23.757275+00:00",
+      "lastAttemptAt": "2026-12-09T05:20:00.599597+00:00",
       "scanError": "URLError",
       "scanPages": [
         {
@@ -6253,20 +6253,20 @@
       "posts14d": null,
       "verifiedBy": "机构或出版方官网；新闻内容另行核验",
       "verifiedByEn": "Institution or publisher website; article content requires review",
-      "lastCollectedAt": "2026-12-08T06:59:24.223329+00:00",
+      "lastCollectedAt": "2026-12-09T05:20:01.381874+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://radionepalonline.com/en/",
-      "lastAttemptAt": "2026-12-08T06:59:24.223329+00:00",
+      "lastAttemptAt": "2026-12-09T05:20:01.381874+00:00",
       "scanPages": [
         {
           "url": "https://radionepalonline.com/en/",
           "success": true,
-          "candidateCount": 10,
+          "candidateCount": 8,
           "limitReached": false
         }
       ],
-      "candidateCount": 10,
-      "candidateCountBeforeLimit": 10,
+      "candidateCount": 8,
+      "candidateCountBeforeLimit": 8,
       "candidateLimitReached": false
     }
   ],
@@ -6412,10 +6412,10 @@
         "posts14d": null,
         "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
         "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-        "lastCollectedAt": "2026-12-08T06:58:54.521236+00:00",
+        "lastCollectedAt": "2026-12-09T05:19:34.059388+00:00",
         "scope": "Nepal",
         "verificationUrl": "https://www.nta.gov.np/",
-        "lastAttemptAt": "2026-12-08T06:58:54.521236+00:00",
+        "lastAttemptAt": "2026-12-09T05:19:34.059388+00:00",
         "scanPages": [
           {
             "url": "https://www.nta.gov.np/",
@@ -6447,10 +6447,10 @@
         "posts14d": null,
         "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
         "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-        "lastCollectedAt": "2026-12-08T06:58:54.808336+00:00",
+        "lastCollectedAt": "2026-12-09T05:19:34.404234+00:00",
         "scope": "Nepal",
         "verificationUrl": "https://mocit.gov.np/",
-        "lastAttemptAt": "2026-12-08T06:58:54.808336+00:00",
+        "lastAttemptAt": "2026-12-09T05:19:34.404234+00:00",
         "monitoringPriority": "normal",
         "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
         "sourceLanguage": "English + Nepali",
@@ -6458,12 +6458,12 @@
           {
             "url": "https://mocit.gov.np/",
             "success": true,
-            "candidateCount": 53,
+            "candidateCount": 52,
             "limitReached": false
           }
         ],
-        "candidateCount": 53,
-        "candidateCountBeforeLimit": 53,
+        "candidateCount": 52,
+        "candidateCountBeforeLimit": 52,
         "candidateLimitReached": false
       },
       {
@@ -6480,26 +6480,27 @@
         "handle": "",
         "owner": "Nepal Rastra Bank",
         "enabled": true,
-        "status": "官网可读取·内容待核验",
-        "statusEn": "Website readable; content pending review",
+        "status": "扫描失败·待重试",
+        "statusEn": "Scan failed; retry needed",
         "posts14d": null,
         "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
         "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
         "lastCollectedAt": "2026-12-08T06:59:04.414071+00:00",
         "scope": "Nepal",
         "verificationUrl": "https://www.nrb.org.np/",
-        "lastAttemptAt": "2026-12-08T06:59:04.414071+00:00",
+        "lastAttemptAt": "2026-12-09T05:19:42.636499+00:00",
         "candidateCountBeforeLimit": 8,
         "candidateLimitReached": false,
         "scanPages": [
           {
             "url": "https://www.nrb.org.np/",
-            "success": true,
-            "candidateCount": 8,
+            "success": false,
+            "candidateCount": 0,
             "limitReached": false
           }
         ],
-        "candidateCount": 8
+        "candidateCount": 0,
+        "scanError": "RemoteDisconnected"
       },
       {
         "id": "np-law",
@@ -6520,10 +6521,10 @@
         "posts14d": null,
         "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
         "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-        "lastCollectedAt": "2026-12-08T06:59:04.651601+00:00",
+        "lastCollectedAt": "2026-12-09T05:19:42.688750+00:00",
         "scope": "Nepal",
         "verificationUrl": "https://lawcommission.gov.np/",
-        "lastAttemptAt": "2026-12-08T06:59:04.651601+00:00",
+        "lastAttemptAt": "2026-12-09T05:19:42.688750+00:00",
         "candidateCountBeforeLimit": 8,
         "candidateLimitReached": false,
         "scanPages": [
@@ -6558,7 +6559,7 @@
         "lastCollectedAt": null,
         "scope": "Nepal",
         "verificationUrl": "https://rajpatra.dop.gov.np/",
-        "lastAttemptAt": "2026-12-08T06:59:05.408073+00:00",
+        "lastAttemptAt": "2026-12-09T05:19:43.113642+00:00",
         "scanError": "URLError",
         "scanPages": [
           {
@@ -6589,11 +6590,11 @@
         "posts14d": null,
         "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
         "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-        "lastCollectedAt": "2026-12-08T06:59:05.823105+00:00",
+        "lastCollectedAt": "2026-12-09T05:19:43.142216+00:00",
         "scope": "Nepal",
         "verificationUrl": "https://ppmo.gov.np/",
-        "lastAttemptAt": "2026-12-08T06:59:05.823105+00:00",
-        "candidateCountBeforeLimit": 129,
+        "lastAttemptAt": "2026-12-09T05:19:43.142216+00:00",
+        "candidateCountBeforeLimit": 127,
         "candidateLimitReached": true,
         "scanPages": [
           {
@@ -6624,10 +6625,10 @@
         "posts14d": null,
         "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
         "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-        "lastCollectedAt": "2026-12-08T06:59:07.156017+00:00",
+        "lastCollectedAt": "2026-12-09T05:19:44.892939+00:00",
         "scope": "Nepal",
         "verificationUrl": "https://ird.gov.np/",
-        "lastAttemptAt": "2026-12-08T06:59:07.156017+00:00",
+        "lastAttemptAt": "2026-12-09T05:19:44.892939+00:00",
         "candidateCountBeforeLimit": 22,
         "candidateLimitReached": false,
         "scanPages": [
@@ -6659,10 +6660,10 @@
         "posts14d": null,
         "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
         "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-        "lastCollectedAt": "2026-12-08T06:59:08.000113+00:00",
+        "lastCollectedAt": "2026-12-09T05:19:44.912006+00:00",
         "scope": "Nepal",
         "verificationUrl": "https://ibn.gov.np/",
-        "lastAttemptAt": "2026-12-08T06:59:08.000113+00:00",
+        "lastAttemptAt": "2026-12-09T05:19:44.912006+00:00",
         "candidateCountBeforeLimit": 10,
         "candidateLimitReached": false,
         "scanPages": [
@@ -6790,27 +6791,147 @@
     "lastCodexReviewAt": "2026-12-08T18:45:29Z",
     "lastCodexCommit": "2f77225ae15751f55eac6cffda53536417f90314",
     "lastCandidateGeneratedAt": "2026-12-08T06:59:32.657407+00:00",
-    "lastFallbackDate": "2026-12-08",
-    "lastFallbackAt": "2026-12-08T06:59:56.028147+00:00",
-    "fallbackStatus": "not-needed",
-    "fallbackStatusEn": "Not needed after Codex review",
-    "note": "两条兜底原文已逐条核验；洪灾救助行政进展已结合独立来源纳入，外交例行表态未单独收录。",
-    "noteEn": "Reviewed both fallback sources individually; included the flood relief administrative development with corroborating sources and excluded a routine diplomatic statement.",
+    "lastFallbackDate": "2026-12-09",
+    "lastFallbackAt": "2026-12-09T05:20:31.211779+00:00",
+    "fallbackStatus": "pending_codex_review",
+    "fallbackStatusEn": "Pending Codex review",
+    "note": "DeepSeek 自动正文分析更新 5 条；Codex 正式审校日期保持不变。",
+    "noteEn": "DeepSeek refreshed 5 automatic article analyses; the Codex review date is unchanged.",
     "lastTargetedReviewDate": "2026-09-30",
     "lastTargetedReviewAt": "2026-09-30T18:10:58Z",
     "targetedReviewScope": "Four requested operator topics: fibre and 4G merged into one NTA release; one attributed Ncell tax disclosure; one prior-period tourism partnership excluded from current counts. Original NTA tables checked; underlying Ncell tax statement remains unavailable. Not an exhaustive daily review."
   },
   "fallback": {
-    "status": "clear",
-    "statusEn": "Clear after Codex review",
-    "generatedAt": "2026-12-08T18:45:29Z",
-    "reviewDate": "2026-12-08",
-    "sourceCandidateGeneratedAt": "2026-12-08T06:59:32.657407+00:00",
+    "status": "pending_codex_review",
+    "statusEn": "Pending Codex review",
+    "generatedAt": "2026-12-09T05:20:31.211779+00:00",
+    "reviewDate": "2026-12-09",
+    "sourceCandidateGeneratedAt": "2026-12-09T05:20:13.947942+00:00",
     "model": "deepseek-flash",
-    "note": "兜底候选已逐条核验并处理。",
-    "noteEn": "Fallback source articles were reviewed individually and dispositioned.",
-    "usage": null,
-    "items": []
+    "note": "DeepSeek 已读取可访问的公开网页正文，生成中英文摘要和条件性影响分析。内容未经 Codex 人工式审校，日期由来源链接推定，不能视为独立事实核验；不计入已核验新闻或商机。",
+    "noteEn": "DeepSeek read accessible public webpage text and generated bilingual summaries and conditional analysis. This is not Codex editorial review or independent fact verification. Dates are inferred from source URLs; entries are excluded from reviewed-news and opportunity counts.",
+    "usage": {
+      "prompt_tokens": 6393,
+      "completion_tokens": 2992,
+      "total_tokens": 9385,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 6009
+    },
+    "items": [
+      {
+        "id": "1e7aa3e92b7a26aca959",
+        "date": "2026-12-09",
+        "url": "https://radionepalonline.com/en/2026/12/09/439792.html",
+        "sourceId": "np-radio-nepal",
+        "sourceName": "Radio Nepal public broadcaster",
+        "sourceTier": "T1",
+        "title": "尼泊尔大使承诺将促进出口作为主要议程",
+        "titleEn": "Nepali envoys pledge to make export promotion the main agenda",
+        "section": "政府与监管动态",
+        "sectionEn": "Government & regulation",
+        "status": "DeepSeek 正文分析 · 待 Codex 核验",
+        "statusEn": "DeepSeek article analysis · pending Codex review",
+        "summary": "据Radio Nepal报道，10名新任尼泊尔驻外大使在与尼泊尔出口企业家联合会的交流中表示，将在任期内把促进出口作为主要议程。报道称，这些大使在活动中承诺积极推动尼泊尔产品进入国际市场。该联合会提出10点出口促进建议，包括更有效地执行贸易与出口促进中心发布的出口促进手册、在使馆指定出口促进联络人以及建立与私营部门定期协调的机制。报道还援引该联合会称，尼泊尔仅实现了约22%的出口潜力。上述内容均属表态和建议，并非已完成的政策行动。",
+        "summaryEn": "Radio Nepal reported that 10 newly appointed Nepali ambassadors told the Federation of Export Entrepreneurs Nepal that they would make export promotion their main agenda during their terms. The report said the envoys committed at the interaction to actively help expand Nepali products in international markets. The federation presented 10 suggestions, including more effective implementation of an export promotion manual issued by the Trade and Export Promotion Centre, appointing focal persons in embassies and establishing a mechanism for regular coordination with the private sector. The report also cited the federation as saying Nepal realizes only about 22 percent of its export potential. These are stated commitments and proposals, not completed policy actions.",
+        "analysis": "若上述表态转化为实际行动，尼泊尔出口企业可能获得使馆的联络支持和海外市场对接渠道，但报道未说明任何具体产品、预算或时间表。下一步应核实各使馆是否实际指定出口促进联络人，以及贸易与出口促进中心是否发布执行进展。现有证据仅为单场活动上的口头承诺和联合会建议，缺少政府书面决定或可量化指标，22%出口潜力的来源也未在报道中说明。",
+        "analysisEn": "If these commitments translate into action, Nepali exporters could gain embassy points of contact and market-access support, but the report gives no specific products, budget or timeline. A concrete next step is to verify whether embassies actually appoint export focal persons and whether the Trade and Export Promotion Centre reports implementation progress. The evidence is limited to verbal commitments at a single event and federation suggestions, with no written government decision or measurable target; the source also does not explain the basis of the 22 percent export-potential figure.",
+        "sourceSha256": "22e78826cdd278a66d4993898c6d07883b8e3d4fe9f305bd856dbc17dee94b77",
+        "sourceTextChars": 2448,
+        "dateBasis": "URL-derived; event date requires review",
+        "evidenceId": "1e7aa3e92b7a26aca959:0"
+      },
+      {
+        "id": "2044e0abcaf3ae3b2db9",
+        "date": "2026-12-08",
+        "url": "https://radionepalonline.com/en/2026/12/08/439742.html",
+        "sourceId": "np-radio-nepal",
+        "sourceName": "Radio Nepal public broadcaster",
+        "sourceTier": "T1",
+        "title": "外长卡纳尔在2026年多哈论坛呼吁保障移工安全与权利",
+        "titleEn": "Foreign Minister Khanal calls for ensuring safety and rights of migrant workers at Doha Forum 2026",
+        "section": "政府与监管动态",
+        "sectionEn": "Government & regulation",
+        "status": "DeepSeek 正文分析 · 待 Codex 核验",
+        "statusEn": "DeepSeek article analysis · pending Codex review",
+        "summary": "据Radio Nepal报道，外交部长希希尔·卡纳尔在2026年多哈论坛一场关于通过区域伙伴关系促进劳工移民与体面劳动的会议上表示，尼泊尔需加强与劳工目的地国和国际组织的合作，以保障尼泊尔移工的权利、安全和福利。报道援引其讲话称，约500万尼泊尔人在海外就业，其中约180万人在海湾国家，约36万人在卡塔尔；尼泊尔近年每年签发近80万份劳工许可。他提到招聘承诺与实际工作条件、工资和住宿之间存在差距，并称尼泊尔正推动雇主承担招聘费用的原则。上述为论坛发言内容。",
+        "summaryEn": "Radio Nepal reported that Foreign Minister Shisir Khanal told a Doha Forum 2026 session on labour migration and decent work through regional partnerships that Nepal needs stronger cooperation with labour destination countries and international organizations to protect Nepali migrant workers' rights, safety and welfare. According to the report, he said about five million Nepalis work abroad, including about 1.8 million in Gulf countries and roughly 360,000 in Qatar, and that Nepal has issued nearly 800,000 labour permits a year in recent years. He cited gaps between recruitment promises and actual conditions, wages and accommodation, and said Nepal is advancing the employer-pays principle. These were remarks at the forum.",
+        "analysis": "若论坛表态转化为双边协议或执行措施，尼泊尔移工在招聘费用、工资和住宿方面可能获得更多保障，但报道未说明任何已签署的新协议或具体执行时间。下一步应核实尼泊尔与卡塔尔及其他目的地国现有劳工协议的文本和执行机制，以及雇主承担费用原则是否写入新协议。证据缺口包括：报道中的人数与许可数据均为部长单方陈述，未经独立核实；所谓13项双边协议的具体内容也未在报道中列出。",
+        "analysisEn": "If the forum remarks lead to bilateral agreements or enforcement measures, Nepali migrant workers could gain stronger protection on recruitment costs, wages and accommodation, but the report describes no newly signed agreement or implementation timeline. A concrete verification step is to check the text and enforcement mechanisms of Nepal's existing labour agreements with Qatar and other destinations, and whether the employer-pays principle appears in new agreements. Evidence gaps include the unilateral nature of the minister's worker and permit figures and the absence of details on the 13 bilateral agreements mentioned.",
+        "sourceSha256": "981e64611682f5b0da1614ae9246373096ca4c74c95563fb0475ee51303868a2",
+        "sourceTextChars": 2581,
+        "dateBasis": "URL-derived; event date requires review",
+        "evidenceId": "2044e0abcaf3ae3b2db9:0"
+      },
+      {
+        "id": "5a031e69f883bdeead6e",
+        "date": "2026-12-08",
+        "url": "https://radionepalonline.com/en/2026/12/08/439754.html",
+        "sourceId": "np-radio-nepal",
+        "sourceName": "Radio Nepal public broadcaster",
+        "sourceTier": "T1",
+        "title": "尼泊尔推动劳工保护与贸易关系，外长卡纳尔结束多哈之行",
+        "titleEn": "Nepal pushes labour protections, trade ties as Foreign Minister Khanal wraps up Doha visit",
+        "section": "政府与监管动态",
+        "sectionEn": "Government & regulation",
+        "status": "DeepSeek 正文分析 · 待 Codex 核验",
+        "statusEn": "DeepSeek article analysis · pending Codex review",
+        "summary": "据Radio Nepal报道，外交部长希希尔·卡纳尔结束对卡塔尔的正式访问，其间率尼泊尔代表团出席12月5日至7日举行的第24届多哈论坛。报道称，卡纳尔在多哈论坛关于劳工流动与体面劳动的会议上呼吁目的地国加强合作；12月6日分别会见卡塔尔劳工大臣和国际合作国务大臣，讨论尼泊尔工人福利、卡塔尔对尼泊尔2026年8月洪灾的援助以及通过卡塔尔发展基金深化发展伙伴关系。12月7日，他会见卡塔尔对外贸易国务大臣，探讨卡塔尔对尼泊尔水电、旅游和基础设施领域的投资。上述会晤内容为报道所述，未提及已达成投资协议。",
+        "summaryEn": "Radio Nepal reported that Foreign Minister Shisir Khanal concluded an official visit to Qatar during which he led Nepal's delegation to the 24th Doha Forum held December 5-7. At the forum session on labour mobility and decent work, he called for stronger cooperation among destination countries, the report said. It said he met Qatar's labour minister and minister of state for international cooperation on December 6 to discuss Nepali workers' welfare, Qatari relief assistance after Nepal's August 2026 flash floods and deepening development partnership through the Qatar Fund for Development. On December 7 he met Qatar's minister of state for foreign trade to explore Qatari investment in hydropower, tourism and infrastructure. The report describes discussions, not concluded investment deals.",
+        "analysis": "若后续跟进，尼泊尔可能在劳工权益保障、灾后援助和基础设施投资方面获得卡塔尔合作，但报道没有说明任何已签署的协议、投资金额或项目清单。下一步应核实卡塔尔发展基金相关合作的具体文件，以及水电、旅游和基础设施投资讨论是否形成正式意向书。证据缺口包括：全部内容来自尼泊尔官方媒体对部长行程的叙述，卡塔尔方面未在报道中确认；投资与援助均属会谈议题，不能视为已落实。",
+        "analysisEn": "With follow-up, Nepal could gain Qatari cooperation on labour protections, post-flood relief and infrastructure investment, but the report names no signed agreement, investment amount or project list. A concrete next step is to verify documents behind the Qatar Fund for Development cooperation and whether the hydropower, tourism and infrastructure talks produced a formal expression of interest. Evidence gaps include reliance on a Nepal government broadcaster's account of the minister's itinerary without Qatari confirmation; investment and assistance remain meeting topics rather than completed outcomes.",
+        "sourceSha256": "ef6f43be22a1ff5e0bd77f940a80f010ac6a55e54c0b78c055ed3405676bac5b",
+        "sourceTextChars": 2066,
+        "dateBasis": "URL-derived; event date requires review",
+        "evidenceId": "5a031e69f883bdeead6e:5"
+      },
+      {
+        "id": "5ca05c1cf073dd70c222",
+        "date": "2026-12-06",
+        "url": "https://radionepalonline.com/en/2026/12/06/439669.html",
+        "sourceId": "np-radio-nepal",
+        "sourceName": "Radio Nepal public broadcaster",
+        "sourceTier": "T1",
+        "title": "外长卡纳尔在多哈与卡塔尔劳工大臣举行双边会谈",
+        "titleEn": "Foreign Minister Khanal holds bilateral talks with Qatari Labour Minister Dr. Al Marri in Doha",
+        "section": "政府与监管动态",
+        "sectionEn": "Government & regulation",
+        "status": "DeepSeek 正文分析 · 待 Codex 核验",
+        "statusEn": "DeepSeek article analysis · pending Codex review",
+        "summary": "据Radio Nepal报道，外交部长希希尔·卡纳尔在第24届多哈论坛期间与卡塔尔劳工大臣阿里·本·赛义德·本·萨米赫·阿尔马里举行双边会谈。报道称，双方讨论加强尼泊尔与卡塔尔在劳工领域的双边合作，以及保障在卡塔尔就业的尼泊尔工人的权利、利益和福利。卡纳尔感谢卡塔尔政府对尼泊尔移工的支持，双方重申致力于促进安全、有序和有尊严的劳工移民。报道未提及签署任何协议或具体措施。",
+        "summaryEn": "Radio Nepal reported that Foreign Minister Shisir Khanal held a bilateral meeting with Qatari Minister of Labour Ali bin Saeed bin Samikh Al Marri on the sidelines of the 24th Doha Forum. The report said they discussed strengthening bilateral cooperation in the labour sector and protecting the rights, interests and welfare of Nepali workers employed in Qatar. Khanal thanked Qatar's government for its support for Nepali migrant workers, and both sides reaffirmed their commitment to safe, orderly and dignified labour migration. The report mentions no signed agreement or specific measures.",
+        "analysis": "若会谈后续形成具体机制，在卡塔尔就业的尼泊尔工人可能在权利保障和申诉渠道方面受益，但报道仅描述会谈与重申承诺，没有可核实的成果。下一步应查证尼泊尔与卡塔尔劳工协议的执行记录，以及双方是否设立工人投诉或救助的联合机制。证据缺口包括：报道未给出会谈的具体决定、时间表或参与官员的后续安排，也未提供在卡塔尔尼泊尔工人数量等独立数据。",
+        "analysisEn": "If the talks lead to concrete mechanisms, Nepali workers in Qatar could benefit from stronger rights protection and complaint channels, but the report describes only a meeting and reaffirmed commitments without verifiable outcomes. A concrete next step is to check implementation records of the Nepal-Qatar labour agreement and whether the two sides established a joint worker complaint or assistance mechanism. Evidence gaps include the absence of specific decisions, timelines or follow-up arrangements from the meeting, and no independent data on the number of Nepali workers in Qatar.",
+        "sourceSha256": "0e6f3772006794775e95878905ded16fde7eff6f8552fa2dc1100bbe9a85cd79",
+        "sourceTextChars": 861,
+        "dateBasis": "URL-derived; event date requires review",
+        "evidenceId": "5ca05c1cf073dd70c222:0"
+      },
+      {
+        "id": "dbba593f77e2bdcd72f1",
+        "date": "2026-12-06",
+        "url": "https://radionepalonline.com/en/2026/12/06/439662.html",
+        "sourceId": "np-radio-nepal",
+        "sourceName": "Radio Nepal public broadcaster",
+        "sourceTier": "T1",
+        "title": "拉苏瓦县行政办公室公布博特科西洪水损失官方数据",
+        "titleEn": "Rasuwa District Administration Releases Official Details of Bhotekoshi Flood Damage",
+        "section": "国家政策与外交人事要闻",
+        "sectionEn": "National policy & diplomatic appointments",
+        "status": "DeepSeek 正文分析 · 待 Codex 核验",
+        "statusEn": "DeepSeek article analysis · pending Codex review",
+        "summary": "据Radio Nepal报道，拉苏瓦县行政办公室公布了博特科西洪水造成的人员和财产损失官方数据。报道援引助理首席县官兼信息官迪佩什·里贾尔称，1,538名居民失踪，其中17具遗体已确认身份；根据12月1日内阁决定，所有失踪者已被正式宣布死亡。报道称洪水损毁31座政府和公共建筑、15家银行和金融机构、10座吊桥、9座贝利桥、桁架桥和拱桥、8个水电项目、6座混凝土桥、4所学校和1个加油站。为恢复交通，贝特拉瓦蒂一座连接努瓦科特和拉苏瓦的桥梁正在施工，并设有临时人行桥和索道渡口。报道还提及疫苗接种、救灾资金拨付和补发公民证书。",
+        "summaryEn": "Radio Nepal reported that the Rasuwa District Administration Office released official figures on human and physical losses from the Bhotekoshi flood. Citing Assistant Chief District Officer and Information Officer Dipesh Rijal, it said 1,538 residents went missing and 17 bodies were identified; under a December 1 Cabinet decision all missing persons were officially declared deceased. The report said the flood damaged 31 government and public buildings, 15 banks and financial institutions, 10 suspension bridges, 9 Bailey, truss and arch bridges, 8 hydropower projects, 6 concrete bridges, 4 schools and 1 petrol pump. To restore connectivity, a bridge at Betrawati linking Nuwakot and Rasuwa is under construction, with temporary footbridges and cable crossings. The report also mentioned vaccinations, disaster fund disbursements and duplicate citizenship certificates.",
+        "analysis": "若数据准确，灾情规模显示拉苏瓦多地交通和电力设施受损，可能影响当地居民获得通信、金融和公共服务，但报道未明确提及通信网络中断或ICT设施受损，不能据此推断电信影响。下一步应核实尼泊尔电信管理局或运营商是否发布网络中断与恢复信息，以及桥梁和索道渡口的完工时间。证据缺口包括：损失清单和失踪人数均为县级官员单方公布，报道未说明统计方法和核实程序；救灾资金数字为报道所述，需以财政部或县 disaster 基金账目核对。",
+        "analysisEn": "If the figures are accurate, the scale of damage to bridges and hydropower projects in Rasuwa could affect residents' access to communications, finance and public services, but the report does not explicitly mention telecom network outages or ICT facility damage, so no telecom impact should be inferred. A concrete next step is to check whether the Nepal Telecommunications Authority or operators published outage and restoration information, and when the bridge and cable crossings will be completed. Evidence gaps include the unilateral county-official origin of the loss list and missing-person count, with no methodology or verification process described; the relief fund figures should be checked against finance ministry or district fund records.",
+        "sourceSha256": "b7ddb778aef06724ee326bf333210b5e7d8fa6a7115af3e44ff0bd7b31889409",
+        "sourceTextChars": 1594,
+        "dateBasis": "URL-derived; event date requires review",
+        "evidenceId": "dbba593f77e2bdcd72f1:4"
+      }
+    ]
   },
   "policyTracker": {
     "version": 1,
