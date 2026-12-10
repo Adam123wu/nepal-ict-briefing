@@ -44,15 +44,17 @@
   },
   "report": {
     "issue": "W49-50",
-    "generated": "2026-12-09",
+    "generated": "2026-12-10",
     "windowStart": "2026-11-28",
     "windowEnd": "2026-12-11",
     "period": "2026年11月28日—12月11日 · 尼泊尔独立版",
     "periodEn": "28 November–11 December 2026 · Nepal edition",
     "sourceFile": "nepal-w49-50.html",
-    "status": "12月9日复核：总统颁布部分投资及采购条例；基建峰会推介AI数据中心及IT城，融资和授标未确认。",
-    "statusEn": "9 December review: the President issued some investment and procurement ordinances; AI data centre and IT-city summit proposals have no confirmed financing or awards.",
+    "status": "12月10日复核：Nepal Telecom公布珠峰路线通信站点招标；媒体报道绿色数据中心备忘录，融资尚待核实。",
+    "statusEn": "10 December review: Nepal Telecom invited bids for Everest-route telecom sites; a green data-centre memorandum is reported, with financing unverified.",
     "summary": [
+      "Nepal Telecom发布珠峰大本营路线铁塔、太阳能和无线传输招标，2027年1月8日截止；尚无中标结果。",
+      "媒体称尼泊尔投资委员会与Nisla AI签署绿色数据中心备忘录；拟议金额及融资安排仍需核实。",
       "CG集团董事长呼吁电信许可与资产公开竞争；目前不是政府发牌或采购决定。",
       "基建峰会推介拟议AI数据中心和卫星IT城，项目仍处前期研究与规划阶段，融资及授标未确认。",
       "媒体称亚信与浩鲸申请 Nepal Telecom 计费系统招标；官方名单、资格与中标结果待核实。",
@@ -70,6 +72,8 @@
       "媒体报道尼美同意MCC项目延期至2029年8月30日；董事会后续程序的报道不一，正式修订文本待核。"
     ],
     "summaryEn": [
+      "Nepal Telecom invited bids for Everest-route towers, solar power and radio transmission, closing 8 January 2027; no award is established.",
+      "Media report an IBN–Nisla AI green data-centre memorandum; the proposed amount and financing require verification.",
       "CG Group’s chair called for open competition for telecom licences and assets; this is not a government licensing or procurement decision.",
       "The infrastructure summit is pitching an AI data centre and satellite IT city; both are early-stage proposals without confirmed financing or awards.",
       "Media report AsiaInfo and Whale Cloud applied for Nepal Telecom’s billing tender; the official bidder list, qualification and award remain unverified.",
@@ -325,16 +329,84 @@
             "categoryEn": "Key-account opportunities",
             "items": [
               {
+                "id": "np-ntc-everest-tower-solar-tender-20261209",
+                "date": "2026-12-09",
+                "title": "Nepal Telecom招标建设珠峰大本营沿线铁塔、太阳能及无线传输系统",
+                "titleEn": "Nepal Telecom invites bids for towers, solar power and radio transmission along Everest Base Camp route",
+                "badge": "官方招标公告 · 尚未开标或授标",
+                "badgeEn": "Official invitation to bid · not yet opened or awarded",
+                "text": "Nepal Telecom于12月9日在《Gorkhapatra》刊登公开招标公告，编号NDCL/CTO/ICB/07/083-84，采购珠峰大本营沿线新站点的铁塔和太阳能供电系统，并部署无线接入网（RAN）与传输系统，范围包括供应、运输、安装和调试。公告采用单阶段双信封程序，列明2027年1月8日尼泊尔当地时间中午12点截止、下午1点开标；遇官方假日顺延至下一工作日。投标保证金为140万尼泊尔卢比或9,400美元，并非合同金额。公告未披露采购预算、参与投标企业、设备品牌或中标方；具体资格条件和后续变更须以PPMO电子采购系统完整文件为准。此项目位于珠峰路线，不应与已报道的达尔楚拉Api Himal计划混为一谈。",
+                "textEn": "On 9 December Nepal Telecom published an invitation for bids in Gorkhapatra, IFB NDCL/CTO/ICB/07/083-84, covering supply, delivery, transportation, installation and commissioning of towers and solar power systems with radio access network (RAN) and transmission systems at new sites along the Everest Base Camp route. The notice specifies a single-stage, two-envelope procedure, a submission deadline of 12:00 noon Nepal time on 8 January 2027 and bid opening at 1:00 pm the same day, moving to the next working day if it is an official holiday. The bid security is NPR 1.4 million or USD 9,400; it is not the contract value. The notice does not disclose a project budget, applicants, equipment brands or awardee. Verify qualification requirements and any amendments in the full PPMO e-GP documents. This Everest-route project is distinct from the previously reported Api Himal plan in Darchula.",
+                "opportunity": "客户与阶段：Nepal Telecom正在公开征集珠峰路线站点基础设施投标，属于正式招标阶段，并非中标或已签约。下一步从PPMO电子采购平台获取完整技术规范、站点数量与海拔、供电与传输接口、资格条件及补遗，核对截止时间和开标记录；预算、竞争厂商、最终成交价和供应商目前未披露。",
+                "opportunityEn": "Customer and stage: Nepal Telecom is inviting bids for Everest-route site infrastructure; this is an active procurement notice, not an award or signed contract. Obtain the full technical specifications, site count and elevations, power and transmission interfaces, eligibility criteria and addenda from the PPMO e-GP system; verify the deadline and bid-opening record. Budget, competing suppliers, contract price and awardee are undisclosed.",
+                "links": [
+                  {
+                    "label": "Gorkhapatra：Nepal Telecom招标公告原报第21页（12月9日）",
+                    "labelEn": "Gorkhapatra: Nepal Telecom bid notice, page 21 (9 December)",
+                    "url": "https://epaper.gorkhapatraonline.com/uploads/file/2026/12/gorkhapatra/2026-12-09-12-10-27-2083-08-23.pdf#page=21"
+                  },
+                  {
+                    "label": "Nepal Telecom：刊报招标公告原图（第三方转载）",
+                    "labelEn": "Nepal Telecom: published bid notice (third-party image)",
+                    "url": "https://tenderinnepal.com/crops/ba34580aadc19dc7cf147938b04b33d689a806b4cd8120b0d1eee53da9eae288.png"
+                  },
+                  {
+                    "label": "NepaliTelecom：珠峰路线招标报道（12月10日）",
+                    "labelEn": "NepaliTelecom: Everest route tender report (10 December)",
+                    "url": "https://www.nepalitelecom.com/2026/12/nepal-telecom-ntc-tender-calls-for-bids-to-expand-network-along-everest-base-camp-route.html"
+                  },
+                  {
+                    "label": "PPMO：电子采购平台",
+                    "labelEn": "PPMO: e-procurement portal",
+                    "url": "https://www.bolpatra.gov.np/egp"
+                  }
+                ]
+              },
+              {
+                "id": "np-nisla-ai-green-datacentre-mou-20261210",
+                "date": "2026-12-10",
+                "title": "媒体：投资委员会与 Nisla AI 签署绿色数据中心谅解备忘录",
+                "titleEn": "Media: Investment Board Nepal and Nisla AI sign green data-centre MoU",
+                "badge": "媒体报道的谅解备忘录 · 非融资完成或授标",
+                "badgeEn": "Reported memorandum of understanding · not secured financing or an award",
+                "text": "12月10日尼泊尔基础设施峰会闭幕期间，据 Annapurna Express 和 Khabarhub 报道，尼泊尔投资委员会（IBN）与美国企业 Nisla AI 签署建设绿色数据中心的谅解备忘录；报道所述拟议投资为25亿美元。Niguro 报道项目拟与尼泊尔 Global Equity Fund 合作，先设1兆瓦试点、目标在五年内扩大至50兆瓦。Clickmandu 将该事项与此前推介的 Rolwaling／Manang 数据中心联系，但其他报道未确认选址，同一篇报道对拟议金额还出现20亿美元说法；尚未取得谅解备忘录原文及IBN正式公告，其与 Rolwaling／Manang 数据中心或 Maheshphat 卫星IT城是否为同一项目、地点、金额与各方义务均须进一步核实。谅解备忘录不证明融资到位、建设启动、正式采购或设备供应商授标。",
+                "textEn": "During the Nepal Infrastructure Summit closing on 10 December, Annapurna Express and Khabarhub reported that Investment Board Nepal (IBN) and US company Nisla AI signed a memorandum of understanding for a proposed green data centre, with a reported proposed investment of USD 2.5 billion. Niguro reported that the project would involve Nepal’s Global Equity Fund, begin with a 1 MW pilot and target 50 MW within five years. Clickmandu linked the proposal to the previously showcased Rolwaling/Manang data centre, but other reports did not confirm the site and its own article also mentions USD 2 billion. The memorandum and an official IBN announcement were not obtained in this review; whether it is the same project as the Rolwaling/Manang data centre or the Maheshphat satellite IT city, as well as the location, amount and obligations, requires confirmation. A memorandum does not establish secured financing, construction start, formal procurement or an equipment award.",
+                "opportunity": "研判：该报道提供了数据中心潜在投资与建设线索，现阶段不构成已确认的设备订单。跟踪IBN、Nisla AI和Global Equity Fund的正式备忘录及项目披露，核对是否与Rolwaling／Manang计划为同一项目、项目地点、融资安排及试点里程碑；如发布招标，再核验电力、制冷、网络、服务器采购范围、编号与授标状态。",
+                "opportunityEn": "Analysis: the reported memorandum is a potential data-centre investment and construction lead, not a confirmed equipment order. Track the formal memorandum and project disclosures from IBN, Nisla AI and Global Equity Fund; verify whether this is the same project as the Rolwaling/Manang proposal, the site, financing arrangements and pilot milestones. If tenders are issued, verify power, cooling, networking and server scope, tender IDs and award status.",
+                "links": [
+                  {
+                    "label": "Annapurna Express：IBN与Nisla AI签署备忘录（12月10日）",
+                    "labelEn": "Annapurna Express: reported IBN–Nisla AI memorandum (10 December)",
+                    "url": "https://www.theannapurnaexpress.com/story/69501/"
+                  },
+                  {
+                    "label": "Khabarhub：峰会协议和拟议投资（12月10日）",
+                    "labelEn": "Khabarhub: summit agreements and proposed investment (10 December)",
+                    "url": "https://english.khabarhub.com/2026/10/578765/"
+                  },
+                  {
+                    "label": "Niguro：合作方及试点目标（12月10日）",
+                    "labelEn": "Niguro: reported partner and pilot target (10 December)",
+                    "url": "https://www.niguro.com/news/nepal-infrastructure-summit-five-deals"
+                  },
+                  {
+                    "label": "Clickmandu：项目关联与金额报道（12月10日）",
+                    "labelEn": "Clickmandu: reported project link and investment amount (10 December)",
+                    "url": "https://clickmandu.com/2026/12/511586.html"
+                  }
+                ]
+              },
+              {
                 "id": "np-infrastructure-summit-digital-projects-20261209",
                 "date": "2026-12-09",
                 "title": "尼泊尔基建峰会推介 AI 数据中心和卫星 IT 城投资项目",
                 "titleEn": "Nepal infrastructure summit pitches AI data centre and satellite IT city",
                 "badge": "投资项目推介 · 非融资完成或中标",
                 "badgeEn": "Investment project showcase · not financing or award",
-                "text": "12月9日至10日尼泊尔基础设施峰会在加德满都举行。Radio Nepal于12月8日报道，拟向投资者推介的项目包括Rolwaling／Manang AI数据中心，估值约500亿尼泊尔卢比，以及Maheshphat卫星IT城，估值约550亿尼泊尔卢比。12月9日《喜马拉雅时报》报道峰会开幕，并称加德满都谷地发展局负责展示IT城项目。峰会主办方项目库将AI数据中心列为双地点可行性研究阶段，IT城列为城市总体规划阶段，并标示拟议公私合作模式；两个金额是项目估算，不是已落实投资或合同价。报道及项目库均不能证明融资已完成、建设已启动或设备供应商已经中标。",
-                "textEn": "The Nepal Infrastructure Summit is taking place in Kathmandu on 9–10 December. Radio Nepal reported on 8 December that projects to be presented to investors include an AI data centre in Rolwaling/Manang, estimated at NPR 50 billion, and Maheshphat Satellite IT City, estimated at NPR 55 billion. The Himalayan Times reported the summit opening on 9 December and said the Kathmandu Valley Development Authority was presenting the IT city. The organisers’ project bank lists the AI data centre at a dual-site feasibility stage and the IT city at an urban master-plan stage, with proposed public–private partnership models. Both amounts are project estimates, not secured funding or contract prices. The reports and project bank do not establish completed financing, construction start or an equipment award.",
-                "opportunity": "研判：两项为面向投资者的早期项目线索，尚非已确认ICT采购。关注峰会项目库、加德满都谷地发展局及主管部门的可研、选址、融资结构、供电和网络连接安排；如有正式招标，再核验项目范围、预算、采购编号、投标及授标信息。AI数据中心的项目业主、具体地点和厂商仍须进一步核实。",
-                "opportunityEn": "Analysis: these are early investment-pipeline leads, not confirmed ICT procurement. Track the summit project bank, the Kathmandu Valley Development Authority and relevant authorities for feasibility, site selection, financing structure, power and network connectivity. If a formal tender is issued, verify scope, budget, tender ID, bidders and award. The AI data centre’s project owner, specific site and suppliers require further confirmation.",
+                "text": "12月9日至10日尼泊尔基础设施峰会在加德满都举行。Radio Nepal于12月8日报道，拟向投资者推介的项目包括Rolwaling／Manang AI数据中心，估值约500亿尼泊尔卢比，以及Maheshphat卫星IT城，估值约550亿尼泊尔卢比。12月9日《喜马拉雅时报》报道峰会开幕，并称加德满都谷地发展局负责展示IT城项目。峰会主办方项目库将AI数据中心列为双地点可行性研究阶段，IT城列为城市总体规划阶段，并标示拟议公私合作模式；两个金额是项目估算，不是已落实投资或合同价。报道及项目库均不能证明融资已完成、建设已启动或设备供应商已经中标。 12月10日，Radio Nepal 引述尼泊尔工业联合会（CNI）称，Rolwaling／Manang AI 数据中心收到7组投资意向：BG Group 联合体（报道列 Vaibhav Power、BG Group、Baidik）、Everest Edge AI、ICTC Group、Karela Technologies、Kishorjung International Trade、Neuron Energy Network Group，以及涉及 Kalika Construction 的合资方。报道另称 China First Highway Engineering Company、ICTC Group 与 IHRC 对 Maheshphant 卫星 IT 城表达兴趣。上述名单是媒体转述的意向主体，具体法人、参与角色及资格尚待项目主办方核实；表达意向不等于正式投标、融资承诺、中标或设备供应订单。",
+                "textEn": "The Nepal Infrastructure Summit is taking place in Kathmandu on 9–10 December. Radio Nepal reported on 8 December that projects to be presented to investors include an AI data centre in Rolwaling/Manang, estimated at NPR 50 billion, and Maheshphat Satellite IT City, estimated at NPR 55 billion. The Himalayan Times reported the summit opening on 9 December and said the Kathmandu Valley Development Authority was presenting the IT city. The organisers’ project bank lists the AI data centre at a dual-site feasibility stage and the IT city at an urban master-plan stage, with proposed public–private partnership models. Both amounts are project estimates, not secured funding or contract prices. The reports and project bank do not establish completed financing, construction start or an equipment award. On 10 December Radio Nepal cited the Confederation of Nepalese Industries (CNI) as saying that seven parties expressed interest in the Rolwaling/Manang AI data centre: a BG Group consortium (reported as Vaibhav Power, BG Group and Baidik), Everest Edge AI, ICTC Group, Karela Technologies, Kishorjung International Trade, Neuron Energy Network Group, and a joint venture involving Kalika Construction. The report also said China First Highway Engineering Company, ICTC Group and IHRC expressed interest in Maheshphant Satellite IT City. These are media-reported expressions of interest; the precise legal entities, roles and eligibility require verification with the project organisers. An expression of interest is not a formal bid, financing commitment, award or equipment-supply order.",
+                "opportunity": "研判：两项为面向投资者的早期项目线索，尚非已确认ICT采购。关注峰会项目库、加德满都谷地发展局及主管部门的可研、选址、融资结构、供电和网络连接安排；如有正式招标，再核验项目范围、预算、采购编号、投标及授标信息。AI数据中心的项目业主、具体地点和厂商仍须进一步核实。 跟踪峰会主办方或项目业主正式意向名单，核实各主体法人、投资或咨询角色、评审和后续招标状态；不将中国工程企业的意向推定为ICT设备中标。",
+                "opportunityEn": "Analysis: these are early investment-pipeline leads, not confirmed ICT procurement. Track the summit project bank, the Kathmandu Valley Development Authority and relevant authorities for feasibility, site selection, financing structure, power and network connectivity. If a formal tender is issued, verify scope, budget, tender ID, bidders and award. The AI data centre’s project owner, specific site and suppliers require further confirmation. Track the official expression-of-interest list from the organisers or project owner, verify each legal entity and its investor or adviser role, and follow evaluation and any later tender; do not infer that interest from a Chinese construction company is an ICT equipment award.",
                 "links": [
                   {
                     "label": "峰会官方项目库：项目估算与阶段",
@@ -350,6 +422,11 @@
                     "label": "The Himalayan Times：峰会开幕与投资推介（12月9日）",
                     "labelEn": "The Himalayan Times: summit opening and investment proposals (9 December)",
                     "url": "https://thehimalayantimes.com/business/govt-pitches-47-projects-to-investors-as-infrastructure-summit-opens"
+                  },
+                  {
+                    "label": "Radio Nepal：CNI 披露峰会投资意向（12月10日）",
+                    "labelEn": "Radio Nepal: CNI-reported summit expressions of interest (10 December)",
+                    "url": "https://radionepalonline.com/en/2026/12/10/439870.html"
                   }
                 ]
               }
@@ -630,26 +707,28 @@
       }
     },
     "stats": {
-      "news": 15,
-      "opportunities": 15,
+      "news": 17,
+      "opportunities": 17,
       "telegram": 0,
       "countryCounts": {
-        "np": 15
+        "np": 17
       }
     }
   },
   "issues": [
     {
       "issue": "W49-50",
-      "generated": "2026-12-09",
+      "generated": "2026-12-10",
       "windowStart": "2026-11-28",
       "windowEnd": "2026-12-11",
       "period": "2026年11月28日—12月11日 · 尼泊尔独立版",
       "periodEn": "28 November–11 December 2026 · Nepal edition",
       "sourceFile": "nepal-w49-50.html",
-      "status": "12月9日复核：总统颁布部分投资及采购条例；基建峰会推介AI数据中心及IT城，融资和授标未确认。",
-      "statusEn": "9 December review: the President issued some investment and procurement ordinances; AI data centre and IT-city summit proposals have no confirmed financing or awards.",
+      "status": "12月10日复核：Nepal Telecom公布珠峰路线通信站点招标；媒体报道绿色数据中心备忘录，融资尚待核实。",
+      "statusEn": "10 December review: Nepal Telecom invited bids for Everest-route telecom sites; a green data-centre memorandum is reported, with financing unverified.",
       "summary": [
+        "Nepal Telecom发布珠峰大本营路线铁塔、太阳能和无线传输招标，2027年1月8日截止；尚无中标结果。",
+        "媒体称尼泊尔投资委员会与Nisla AI签署绿色数据中心备忘录；拟议金额及融资安排仍需核实。",
         "CG集团董事长呼吁电信许可与资产公开竞争；目前不是政府发牌或采购决定。",
         "基建峰会推介拟议AI数据中心和卫星IT城，项目仍处前期研究与规划阶段，融资及授标未确认。",
         "媒体称亚信与浩鲸申请 Nepal Telecom 计费系统招标；官方名单、资格与中标结果待核实。",
@@ -667,6 +746,8 @@
         "媒体报道尼美同意MCC项目延期至2029年8月30日；董事会后续程序的报道不一，正式修订文本待核。"
       ],
       "summaryEn": [
+        "Nepal Telecom invited bids for Everest-route towers, solar power and radio transmission, closing 8 January 2027; no award is established.",
+        "Media report an IBN–Nisla AI green data-centre memorandum; the proposed amount and financing require verification.",
         "CG Group’s chair called for open competition for telecom licences and assets; this is not a government licensing or procurement decision.",
         "The infrastructure summit is pitching an AI data centre and satellite IT city; both are early-stage proposals without confirmed financing or awards.",
         "Media report AsiaInfo and Whale Cloud applied for Nepal Telecom’s billing tender; the official bidder list, qualification and award remain unverified.",
@@ -922,16 +1003,84 @@
               "categoryEn": "Key-account opportunities",
               "items": [
                 {
+                  "id": "np-ntc-everest-tower-solar-tender-20261209",
+                  "date": "2026-12-09",
+                  "title": "Nepal Telecom招标建设珠峰大本营沿线铁塔、太阳能及无线传输系统",
+                  "titleEn": "Nepal Telecom invites bids for towers, solar power and radio transmission along Everest Base Camp route",
+                  "badge": "官方招标公告 · 尚未开标或授标",
+                  "badgeEn": "Official invitation to bid · not yet opened or awarded",
+                  "text": "Nepal Telecom于12月9日在《Gorkhapatra》刊登公开招标公告，编号NDCL/CTO/ICB/07/083-84，采购珠峰大本营沿线新站点的铁塔和太阳能供电系统，并部署无线接入网（RAN）与传输系统，范围包括供应、运输、安装和调试。公告采用单阶段双信封程序，列明2027年1月8日尼泊尔当地时间中午12点截止、下午1点开标；遇官方假日顺延至下一工作日。投标保证金为140万尼泊尔卢比或9,400美元，并非合同金额。公告未披露采购预算、参与投标企业、设备品牌或中标方；具体资格条件和后续变更须以PPMO电子采购系统完整文件为准。此项目位于珠峰路线，不应与已报道的达尔楚拉Api Himal计划混为一谈。",
+                  "textEn": "On 9 December Nepal Telecom published an invitation for bids in Gorkhapatra, IFB NDCL/CTO/ICB/07/083-84, covering supply, delivery, transportation, installation and commissioning of towers and solar power systems with radio access network (RAN) and transmission systems at new sites along the Everest Base Camp route. The notice specifies a single-stage, two-envelope procedure, a submission deadline of 12:00 noon Nepal time on 8 January 2027 and bid opening at 1:00 pm the same day, moving to the next working day if it is an official holiday. The bid security is NPR 1.4 million or USD 9,400; it is not the contract value. The notice does not disclose a project budget, applicants, equipment brands or awardee. Verify qualification requirements and any amendments in the full PPMO e-GP documents. This Everest-route project is distinct from the previously reported Api Himal plan in Darchula.",
+                  "opportunity": "客户与阶段：Nepal Telecom正在公开征集珠峰路线站点基础设施投标，属于正式招标阶段，并非中标或已签约。下一步从PPMO电子采购平台获取完整技术规范、站点数量与海拔、供电与传输接口、资格条件及补遗，核对截止时间和开标记录；预算、竞争厂商、最终成交价和供应商目前未披露。",
+                  "opportunityEn": "Customer and stage: Nepal Telecom is inviting bids for Everest-route site infrastructure; this is an active procurement notice, not an award or signed contract. Obtain the full technical specifications, site count and elevations, power and transmission interfaces, eligibility criteria and addenda from the PPMO e-GP system; verify the deadline and bid-opening record. Budget, competing suppliers, contract price and awardee are undisclosed.",
+                  "links": [
+                    {
+                      "label": "Gorkhapatra：Nepal Telecom招标公告原报第21页（12月9日）",
+                      "labelEn": "Gorkhapatra: Nepal Telecom bid notice, page 21 (9 December)",
+                      "url": "https://epaper.gorkhapatraonline.com/uploads/file/2026/12/gorkhapatra/2026-12-09-12-10-27-2083-08-23.pdf#page=21"
+                    },
+                    {
+                      "label": "Nepal Telecom：刊报招标公告原图（第三方转载）",
+                      "labelEn": "Nepal Telecom: published bid notice (third-party image)",
+                      "url": "https://tenderinnepal.com/crops/ba34580aadc19dc7cf147938b04b33d689a806b4cd8120b0d1eee53da9eae288.png"
+                    },
+                    {
+                      "label": "NepaliTelecom：珠峰路线招标报道（12月10日）",
+                      "labelEn": "NepaliTelecom: Everest route tender report (10 December)",
+                      "url": "https://www.nepalitelecom.com/2026/12/nepal-telecom-ntc-tender-calls-for-bids-to-expand-network-along-everest-base-camp-route.html"
+                    },
+                    {
+                      "label": "PPMO：电子采购平台",
+                      "labelEn": "PPMO: e-procurement portal",
+                      "url": "https://www.bolpatra.gov.np/egp"
+                    }
+                  ]
+                },
+                {
+                  "id": "np-nisla-ai-green-datacentre-mou-20261210",
+                  "date": "2026-12-10",
+                  "title": "媒体：投资委员会与 Nisla AI 签署绿色数据中心谅解备忘录",
+                  "titleEn": "Media: Investment Board Nepal and Nisla AI sign green data-centre MoU",
+                  "badge": "媒体报道的谅解备忘录 · 非融资完成或授标",
+                  "badgeEn": "Reported memorandum of understanding · not secured financing or an award",
+                  "text": "12月10日尼泊尔基础设施峰会闭幕期间，据 Annapurna Express 和 Khabarhub 报道，尼泊尔投资委员会（IBN）与美国企业 Nisla AI 签署建设绿色数据中心的谅解备忘录；报道所述拟议投资为25亿美元。Niguro 报道项目拟与尼泊尔 Global Equity Fund 合作，先设1兆瓦试点、目标在五年内扩大至50兆瓦。Clickmandu 将该事项与此前推介的 Rolwaling／Manang 数据中心联系，但其他报道未确认选址，同一篇报道对拟议金额还出现20亿美元说法；尚未取得谅解备忘录原文及IBN正式公告，其与 Rolwaling／Manang 数据中心或 Maheshphat 卫星IT城是否为同一项目、地点、金额与各方义务均须进一步核实。谅解备忘录不证明融资到位、建设启动、正式采购或设备供应商授标。",
+                  "textEn": "During the Nepal Infrastructure Summit closing on 10 December, Annapurna Express and Khabarhub reported that Investment Board Nepal (IBN) and US company Nisla AI signed a memorandum of understanding for a proposed green data centre, with a reported proposed investment of USD 2.5 billion. Niguro reported that the project would involve Nepal’s Global Equity Fund, begin with a 1 MW pilot and target 50 MW within five years. Clickmandu linked the proposal to the previously showcased Rolwaling/Manang data centre, but other reports did not confirm the site and its own article also mentions USD 2 billion. The memorandum and an official IBN announcement were not obtained in this review; whether it is the same project as the Rolwaling/Manang data centre or the Maheshphat satellite IT city, as well as the location, amount and obligations, requires confirmation. A memorandum does not establish secured financing, construction start, formal procurement or an equipment award.",
+                  "opportunity": "研判：该报道提供了数据中心潜在投资与建设线索，现阶段不构成已确认的设备订单。跟踪IBN、Nisla AI和Global Equity Fund的正式备忘录及项目披露，核对是否与Rolwaling／Manang计划为同一项目、项目地点、融资安排及试点里程碑；如发布招标，再核验电力、制冷、网络、服务器采购范围、编号与授标状态。",
+                  "opportunityEn": "Analysis: the reported memorandum is a potential data-centre investment and construction lead, not a confirmed equipment order. Track the formal memorandum and project disclosures from IBN, Nisla AI and Global Equity Fund; verify whether this is the same project as the Rolwaling/Manang proposal, the site, financing arrangements and pilot milestones. If tenders are issued, verify power, cooling, networking and server scope, tender IDs and award status.",
+                  "links": [
+                    {
+                      "label": "Annapurna Express：IBN与Nisla AI签署备忘录（12月10日）",
+                      "labelEn": "Annapurna Express: reported IBN–Nisla AI memorandum (10 December)",
+                      "url": "https://www.theannapurnaexpress.com/story/69501/"
+                    },
+                    {
+                      "label": "Khabarhub：峰会协议和拟议投资（12月10日）",
+                      "labelEn": "Khabarhub: summit agreements and proposed investment (10 December)",
+                      "url": "https://english.khabarhub.com/2026/10/578765/"
+                    },
+                    {
+                      "label": "Niguro：合作方及试点目标（12月10日）",
+                      "labelEn": "Niguro: reported partner and pilot target (10 December)",
+                      "url": "https://www.niguro.com/news/nepal-infrastructure-summit-five-deals"
+                    },
+                    {
+                      "label": "Clickmandu：项目关联与金额报道（12月10日）",
+                      "labelEn": "Clickmandu: reported project link and investment amount (10 December)",
+                      "url": "https://clickmandu.com/2026/12/511586.html"
+                    }
+                  ]
+                },
+                {
                   "id": "np-infrastructure-summit-digital-projects-20261209",
                   "date": "2026-12-09",
                   "title": "尼泊尔基建峰会推介 AI 数据中心和卫星 IT 城投资项目",
                   "titleEn": "Nepal infrastructure summit pitches AI data centre and satellite IT city",
                   "badge": "投资项目推介 · 非融资完成或中标",
                   "badgeEn": "Investment project showcase · not financing or award",
-                  "text": "12月9日至10日尼泊尔基础设施峰会在加德满都举行。Radio Nepal于12月8日报道，拟向投资者推介的项目包括Rolwaling／Manang AI数据中心，估值约500亿尼泊尔卢比，以及Maheshphat卫星IT城，估值约550亿尼泊尔卢比。12月9日《喜马拉雅时报》报道峰会开幕，并称加德满都谷地发展局负责展示IT城项目。峰会主办方项目库将AI数据中心列为双地点可行性研究阶段，IT城列为城市总体规划阶段，并标示拟议公私合作模式；两个金额是项目估算，不是已落实投资或合同价。报道及项目库均不能证明融资已完成、建设已启动或设备供应商已经中标。",
-                  "textEn": "The Nepal Infrastructure Summit is taking place in Kathmandu on 9–10 December. Radio Nepal reported on 8 December that projects to be presented to investors include an AI data centre in Rolwaling/Manang, estimated at NPR 50 billion, and Maheshphat Satellite IT City, estimated at NPR 55 billion. The Himalayan Times reported the summit opening on 9 December and said the Kathmandu Valley Development Authority was presenting the IT city. The organisers’ project bank lists the AI data centre at a dual-site feasibility stage and the IT city at an urban master-plan stage, with proposed public–private partnership models. Both amounts are project estimates, not secured funding or contract prices. The reports and project bank do not establish completed financing, construction start or an equipment award.",
-                  "opportunity": "研判：两项为面向投资者的早期项目线索，尚非已确认ICT采购。关注峰会项目库、加德满都谷地发展局及主管部门的可研、选址、融资结构、供电和网络连接安排；如有正式招标，再核验项目范围、预算、采购编号、投标及授标信息。AI数据中心的项目业主、具体地点和厂商仍须进一步核实。",
-                  "opportunityEn": "Analysis: these are early investment-pipeline leads, not confirmed ICT procurement. Track the summit project bank, the Kathmandu Valley Development Authority and relevant authorities for feasibility, site selection, financing structure, power and network connectivity. If a formal tender is issued, verify scope, budget, tender ID, bidders and award. The AI data centre’s project owner, specific site and suppliers require further confirmation.",
+                  "text": "12月9日至10日尼泊尔基础设施峰会在加德满都举行。Radio Nepal于12月8日报道，拟向投资者推介的项目包括Rolwaling／Manang AI数据中心，估值约500亿尼泊尔卢比，以及Maheshphat卫星IT城，估值约550亿尼泊尔卢比。12月9日《喜马拉雅时报》报道峰会开幕，并称加德满都谷地发展局负责展示IT城项目。峰会主办方项目库将AI数据中心列为双地点可行性研究阶段，IT城列为城市总体规划阶段，并标示拟议公私合作模式；两个金额是项目估算，不是已落实投资或合同价。报道及项目库均不能证明融资已完成、建设已启动或设备供应商已经中标。 12月10日，Radio Nepal 引述尼泊尔工业联合会（CNI）称，Rolwaling／Manang AI 数据中心收到7组投资意向：BG Group 联合体（报道列 Vaibhav Power、BG Group、Baidik）、Everest Edge AI、ICTC Group、Karela Technologies、Kishorjung International Trade、Neuron Energy Network Group，以及涉及 Kalika Construction 的合资方。报道另称 China First Highway Engineering Company、ICTC Group 与 IHRC 对 Maheshphant 卫星 IT 城表达兴趣。上述名单是媒体转述的意向主体，具体法人、参与角色及资格尚待项目主办方核实；表达意向不等于正式投标、融资承诺、中标或设备供应订单。",
+                  "textEn": "The Nepal Infrastructure Summit is taking place in Kathmandu on 9–10 December. Radio Nepal reported on 8 December that projects to be presented to investors include an AI data centre in Rolwaling/Manang, estimated at NPR 50 billion, and Maheshphat Satellite IT City, estimated at NPR 55 billion. The Himalayan Times reported the summit opening on 9 December and said the Kathmandu Valley Development Authority was presenting the IT city. The organisers’ project bank lists the AI data centre at a dual-site feasibility stage and the IT city at an urban master-plan stage, with proposed public–private partnership models. Both amounts are project estimates, not secured funding or contract prices. The reports and project bank do not establish completed financing, construction start or an equipment award. On 10 December Radio Nepal cited the Confederation of Nepalese Industries (CNI) as saying that seven parties expressed interest in the Rolwaling/Manang AI data centre: a BG Group consortium (reported as Vaibhav Power, BG Group and Baidik), Everest Edge AI, ICTC Group, Karela Technologies, Kishorjung International Trade, Neuron Energy Network Group, and a joint venture involving Kalika Construction. The report also said China First Highway Engineering Company, ICTC Group and IHRC expressed interest in Maheshphant Satellite IT City. These are media-reported expressions of interest; the precise legal entities, roles and eligibility require verification with the project organisers. An expression of interest is not a formal bid, financing commitment, award or equipment-supply order.",
+                  "opportunity": "研判：两项为面向投资者的早期项目线索，尚非已确认ICT采购。关注峰会项目库、加德满都谷地发展局及主管部门的可研、选址、融资结构、供电和网络连接安排；如有正式招标，再核验项目范围、预算、采购编号、投标及授标信息。AI数据中心的项目业主、具体地点和厂商仍须进一步核实。 跟踪峰会主办方或项目业主正式意向名单，核实各主体法人、投资或咨询角色、评审和后续招标状态；不将中国工程企业的意向推定为ICT设备中标。",
+                  "opportunityEn": "Analysis: these are early investment-pipeline leads, not confirmed ICT procurement. Track the summit project bank, the Kathmandu Valley Development Authority and relevant authorities for feasibility, site selection, financing structure, power and network connectivity. If a formal tender is issued, verify scope, budget, tender ID, bidders and award. The AI data centre’s project owner, specific site and suppliers require further confirmation. Track the official expression-of-interest list from the organisers or project owner, verify each legal entity and its investor or adviser role, and follow evaluation and any later tender; do not infer that interest from a Chinese construction company is an ICT equipment award.",
                   "links": [
                     {
                       "label": "峰会官方项目库：项目估算与阶段",
@@ -947,6 +1096,11 @@
                       "label": "The Himalayan Times：峰会开幕与投资推介（12月9日）",
                       "labelEn": "The Himalayan Times: summit opening and investment proposals (9 December)",
                       "url": "https://thehimalayantimes.com/business/govt-pitches-47-projects-to-investors-as-infrastructure-summit-opens"
+                    },
+                    {
+                      "label": "Radio Nepal：CNI 披露峰会投资意向（12月10日）",
+                      "labelEn": "Radio Nepal: CNI-reported summit expressions of interest (10 December)",
+                      "url": "https://radionepalonline.com/en/2026/12/10/439870.html"
                     }
                   ]
                 }
@@ -1227,11 +1381,11 @@
         }
       },
       "stats": {
-        "news": 15,
-        "opportunities": 15,
+        "news": 17,
+        "opportunities": 17,
         "telegram": 0,
         "countryCounts": {
-          "np": 15
+          "np": 17
         }
       },
       "current": true
@@ -7130,12 +7284,12 @@
     ],
     "status": {
       "version": 1,
-      "lastCheckedAt": "2026-12-09T18:34:08+05:45",
+      "lastCheckedAt": "2026-12-10T21:09:14+05:45",
       "topics": {
         "ntc-realtime-billing-tender": {
           "reportItemId": "np-ntc-crtb-tender-20260923",
           "fingerprint": "913208cbed153a09e73c2c1adce7e714b04a756ec5c43f16cea92070480bbaf4",
-          "lastCheckedAt": "2026-12-09T18:34:08+05:45",
+          "lastCheckedAt": "2026-12-10T21:09:14+05:45",
           "lastChangeAt": "2026-10-20T11:48:26+05:45",
           "evidenceUrls": []
         }
