@@ -1,12 +1,21 @@
 {
-  "status": "clear",
-  "statusEn": "Clear after Codex review",
-  "generatedAt": "2026-12-10T18:43:02Z",
-  "reviewDate": "2026-12-10",
-  "sourceCandidateGeneratedAt": "2026-12-10T09:13:09.729909+00:00",
+  "status": "no_relevant_candidates",
+  "statusEn": "No relevant candidates",
+  "generatedAt": "2026-12-11T10:47:32.090834+00:00",
+  "reviewDate": "2026-12-11",
+  "sourceCandidateGeneratedAt": "2026-12-11T10:47:17.032654+00:00",
   "model": "deepseek-flash",
-  "note": "兜底候选已逐条核验并处理。",
-  "noteEn": "Fallback source articles were reviewed individually and dispositioned.",
-  "usage": null,
+  "note": "DeepSeek 已读取可访问的公开网页正文，生成中英文摘要和条件性影响分析。内容未经 Codex 人工式审校，日期由来源链接推定，不能视为独立事实核验；不计入已核验新闻或商机。",
+  "noteEn": "DeepSeek read accessible public webpage text and generated bilingual summaries and conditional analysis. This is not Codex editorial review or independent fact verification. Dates are inferred from source URLs; entries are excluded from reviewed-news and opportunity counts.",
+  "usage": {
+    "prompt_tokens": 6299,
+    "completion_tokens": 104,
+    "total_tokens": 6403,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 5915
+  },
   "items": []
 }
