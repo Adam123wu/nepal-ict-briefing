@@ -1,21 +1,66 @@
 {
-  "status": "no_relevant_candidates",
-  "statusEn": "No relevant candidates",
-  "generatedAt": "2026-12-11T10:47:32.090834+00:00",
-  "reviewDate": "2026-12-11",
-  "sourceCandidateGeneratedAt": "2026-12-11T10:47:17.032654+00:00",
+  "status": "pending_codex_review",
+  "statusEn": "Pending Codex review",
+  "generatedAt": "2026-12-12T10:54:08.312789+00:00",
+  "reviewDate": "2026-12-12",
+  "sourceCandidateGeneratedAt": "2026-12-12T10:53:49.855236+00:00",
   "model": "deepseek-flash",
   "note": "DeepSeek 已读取可访问的公开网页正文，生成中英文摘要和条件性影响分析。内容未经 Codex 人工式审校，日期由来源链接推定，不能视为独立事实核验；不计入已核验新闻或商机。",
   "noteEn": "DeepSeek read accessible public webpage text and generated bilingual summaries and conditional analysis. This is not Codex editorial review or independent fact verification. Dates are inferred from source URLs; entries are excluded from reviewed-news and opportunity counts.",
   "usage": {
-    "prompt_tokens": 6299,
-    "completion_tokens": 104,
-    "total_tokens": 6403,
+    "prompt_tokens": 9281,
+    "completion_tokens": 1247,
+    "total_tokens": 10528,
     "prompt_tokens_details": {
       "cached_tokens": 384
     },
     "prompt_cache_hit_tokens": 384,
-    "prompt_cache_miss_tokens": 5915
+    "prompt_cache_miss_tokens": 8897
   },
-  "items": []
+  "items": [
+    {
+      "id": "1a3643620c0c5f4dffb9",
+      "date": "2026-12-11",
+      "url": "https://kathmandupost.com/money/2026/12/11/imf-approves-105-million-emergency-financing-for-nepal-after-floods",
+      "sourceId": "np-kathmandupost",
+      "sourceName": "The Kathmandu Post",
+      "sourceTier": "T2",
+      "title": "国际货币基金组织批准向尼泊尔提供1.05亿美元洪水后紧急融资",
+      "titleEn": "IMF approves $105 million emergency financing for Nepal after floods",
+      "section": "投资与产业资本",
+      "sectionEn": "Investment & industry capital",
+      "status": "DeepSeek 正文分析 · 待 Codex 核验",
+      "statusEn": "DeepSeek article analysis · pending Codex review",
+      "summary": "据《加德满都邮报》报道，国际货币基金组织执行董事会已批准向尼泊尔提供1.05亿美元紧急融资，用于应对8月26日暴发洪水后出现的国际收支和财政压力。报道称，这笔资金以特别提款权7845万的形式在快速信贷机制下提供，并经由政府预算用于救灾和重建。报道指出，洪水造成人员伤亡，并损坏水电设施、交通基础设施、农业资产和主要贸易走廊。尼泊尔政府已推出临时住房援助、税收和关税减免、贷款重组以及加快保险理赔等措施。国际货币基金组织表示，此举预计还将帮助尼泊尔争取更多优惠贷款和赠款。相关表述为批准和预期，报道未说明资金拨付时间表或具体执行结果。",
+      "summaryEn": "The Kathmandu Post reports that the IMF Executive Board approved US$105 million in emergency financing for Nepal to address balance-of-payments and fiscal needs arising from the August 26 flash floods. The report says the funds, SDR 78.45 million under the Rapid Credit Facility, would be channelled through the government budget for relief and reconstruction. It says the floods caused loss of life and damaged hydropower facilities, transport infrastructure, agricultural assets and major trade corridors. The government has introduced temporary housing assistance, tax and customs relief, loan restructuring and faster insurance claim settlement. The IMF said the financing is also expected to help mobilise additional concessional loans and grants. These are approval and expectation statements, not evidence of disbursement or outcomes.",
+      "analysis": "如果报道属实，这笔紧急融资可能缓解洪水后的财政压力，但条件性影响取决于资金是否按计划进入预算并用于重建。对客户而言，直接影响可能体现在政府支出优先次序和信贷环境上，而非直接面向个人用户的服务。下一步应核实国际货币基金组织执董会决定原文、尼泊尔财政部预算分配安排以及资金实际拨付记录。现有证据缺口包括：报道未提供拨付时间、具体项目清单或监督机制细节；政府支持措施的执行范围也未量化。",
+      "analysisEn": "If the report is accurate, the emergency financing could ease post-flood fiscal pressure, but conditional impact depends on whether funds actually reach the budget and are used for reconstruction. For customers, the direct effect may appear through government spending priorities and credit conditions rather than directly in user-facing services. The next step is to verify the IMF Executive Board decision, the Finance Ministry's budget allocation arrangements and actual disbursement records. Evidence gaps include the absence of a disbursement timetable, project list or oversight details in the report; the scope of the government support measures is also unquantified.",
+      "sourceSha256": "ffe540c15ef936a127b938688b28f74c4b55a7a54871861a189a35450f6cf94c",
+      "sourceTextChars": 4620,
+      "dateBasis": "URL-derived; event date requires review",
+      "evidenceId": "1a3643620c0c5f4dffb9:3"
+    },
+    {
+      "id": "3dcb49502c3171159bf1",
+      "date": "2026-12-11",
+      "url": "https://kathmandupost.com/politics/2026/12/11/prime-minister-shah-consults-election-commission-on-holding-local-provincial-polls-together",
+      "sourceId": "np-kathmandupost",
+      "sourceName": "The Kathmandu Post",
+      "sourceTier": "T2",
+      "title": "总理沙阿就同时举行地方和省级选举咨询选举委员会",
+      "titleEn": "Prime Minister Shah consults election commission on holding local, provincial polls together",
+      "section": "政府与监管动态",
+      "sectionEn": "Government & regulation",
+      "status": "DeepSeek 正文分析 · 待 Codex 核验",
+      "statusEn": "DeepSeek article analysis · pending Codex review",
+      "summary": "据《加德满都邮报》报道，总理巴伦德拉·沙阿与选举委员会官员举行会议，委员会向他介绍了选举筹备情况以及地方选举需在4月或5月举行的必要性。首席选举专员曼·巴哈杜尔·卡尔基表示，会议重点讨论了委员会迄今的筹备工作以及如何推进两场即将举行的选举。报道称，沙阿询问地方和省级选举应分开还是同时举行。委员会表示至少需要90天筹备，并将在与政党协商后确定日期。相关讨论属于初步磋商，报道未宣布选举日期或最终决定。",
+      "summaryEn": "The Kathmandu Post reports that Prime Minister Balendra Shah met Election Commission officials, who briefed him on election preparations and the need to hold local polls in April or May. Chief Election Commissioner Man Bahadur Karki said the discussions focused on preparations so far and how to proceed with the two upcoming elections. The report says Shah asked whether local and provincial elections should be held separately or together. The commission said it needs at least 90 days to prepare and would set a date after consulting political parties. The talks were preliminary consultations; no election date or final decision was announced in the report.",
+      "analysis": "如果报道属实，这一磋商可能影响选举时间表安排，但尚不构成举行合并选举的决定。对客户和公众而言，潜在影响在于选民登记、投票安排和行政资源分配的确定性。下一步应核实选举委员会正式会议纪要或新闻稿、与政党协商的时间安排，以及选举日期是否正式公布。证据缺口包括：报道未说明合并选举的法律障碍处理方式、预算安排或具体筹备里程碑，也未提供委员会与各党协商的结果。",
+      "analysisEn": "If the report is accurate, the consultation could shape election scheduling, but it does not amount to a decision to hold combined elections. For customers and the public, the potential impact lies in certainty over voter registration, polling arrangements and administrative resource allocation. The next step is to verify official Election Commission minutes or statements, the timetable for consultations with political parties and whether an election date is formally announced. Evidence gaps include how legal hurdles to combined elections would be handled, budget arrangements and specific preparation milestones; the report also gives no outcome of consultations with parties.",
+      "sourceSha256": "d0d3283740b85c50e5227356929982ccf1862d1b5b4bfabe0219b3279ac8633e",
+      "sourceTextChars": 2893,
+      "dateBasis": "URL-derived; event date requires review",
+      "evidenceId": "3dcb49502c3171159bf1:6"
+    }
+  ]
 }

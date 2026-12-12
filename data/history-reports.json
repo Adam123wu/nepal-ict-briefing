@@ -1,5 +1,679 @@
 [
   {
+    "issue": "W49-50",
+    "generated": "2026-12-10",
+    "windowStart": "2026-11-28",
+    "windowEnd": "2026-12-11",
+    "period": "2026年11月28日—12月11日 · 尼泊尔独立版",
+    "periodEn": "28 November–11 December 2026 · Nepal edition",
+    "sourceFile": "nepal-w49-50.html",
+    "status": "历史完整期，共 17 条核验事件。",
+    "statusEn": "Completed historical issue with 17 reviewed events.",
+    "summary": [
+      "Nepal Telecom发布珠峰大本营路线铁塔、太阳能和无线传输招标，2027年1月8日截止；尚无中标结果。",
+      "媒体称尼泊尔投资委员会与Nisla AI签署绿色数据中心备忘录；拟议金额及融资安排仍需核实。",
+      "CG集团董事长呼吁电信许可与资产公开竞争；目前不是政府发牌或采购决定。",
+      "基建峰会推介拟议AI数据中心和卫星IT城，项目仍处前期研究与规划阶段，融资及授标未确认。",
+      "媒体称亚信与浩鲸申请 Nepal Telecom 计费系统招标；官方名单、资格与中标结果待核实。",
+      "政府宣布博特科西洪灾失踪人员死亡，拉苏瓦地区公布救助进展；未披露新增通信中断。",
+      "通信部长谈及向Api Himal大本营及达尔楚拉偏远地区扩展通信，具体站点、招标和开通时间待核实。",
+      "NTA公布Kartik 2083月度电信数据：Nepal Telecom光纤订阅数居第二；统计期与报告发布日期不同。",
+      "尼泊尔赴印跨境扫码支付仍在准备，正式上线日期及适用范围待确认。",
+      "通信部长在残疾人日活动中呼吁关注AI与通信服务无障碍；媒体未报道具体新规、预算或采购。",
+      "Ncell牌照及资产前景仍待明确；媒体称电信监管机构已就草案提建议，正式条文及立法结果尚未确定。",
+      "尼泊尔反腐委员会就历史光纤合同起诉Nepal Telecom前高管等7人；案件仍为检方指控，未见本案定罪结论。",
+      "媒体称Ncell于11月30日关闭加德满都谷地三个地区的3G服务；全国退网目标为12月17日，仍待运营商后续确认。",
+      "总统12月8日颁布包括投资、公共采购在内的五项条例，12月9日另颁布两项；具体条文及IT支付细则待核。",
+      "Nepal Telecom于11月30日发生网络故障；公司12月4日反驳计费系统导致网络中断及损失的报道，最终根因仍待核实。",
+      "WorldLink推出有条件的两小时故障处理承诺：媒体报道适用于200 Mbps及以上套餐，未按时解决可补偿两天服务；正式条款及实际履约效果待核实。",
+      "媒体报道尼美同意MCC项目延期至2029年8月30日；董事会后续程序的报道不一，正式修订文本待核。"
+    ],
+    "summaryEn": [
+      "Nepal Telecom invited bids for Everest-route towers, solar power and radio transmission, closing 8 January 2027; no award is established.",
+      "Media report an IBN–Nisla AI green data-centre memorandum; the proposed amount and financing require verification.",
+      "CG Group’s chair called for open competition for telecom licences and assets; this is not a government licensing or procurement decision.",
+      "The infrastructure summit is pitching an AI data centre and satellite IT city; both are early-stage proposals without confirmed financing or awards.",
+      "Media report AsiaInfo and Whale Cloud applied for Nepal Telecom’s billing tender; the official bidder list, qualification and award remain unverified.",
+      "Authorities declared people missing in the Bhotekoshi floods dead and Rasuwa reported relief progress; no new communications outage was disclosed.",
+      "The communications minister discussed extending service to Api Himal Base Camp and remote Darchula; specific sites, tender details and launch timing remain unverified.",
+      "NTA published Kartik 2083 indicators showing Nepal Telecom second in fibre subscriptions; the reporting period differs from the publication date.",
+      "Reciprocal Nepal-to-India QR payments remain under preparation; the commercial launch and final scope await confirmation.",
+      "At a disability rights event, the communications minister called for accessible AI and communications services; the reporting disclosed no new regulation, budget or procurement.",
+      "Ncell’s licence and asset outlook remains uncertain. Media report regulator suggestions on a draft telecom law; final terms and the legislative outcome are not established.",
+      "Nepal's anti-corruption commission has filed charges against seven individuals including a former Nepal Telecom executive over a historical optical-fibre contract; the allegations do not establish a conviction in this case.",
+      "Media report that Ncell switched off 3G in three Kathmandu Valley districts on 30 November. Nationwide completion is targeted for 17 December and remains to be confirmed by the operator.",
+      "The President issued five ordinances on 8 December, including one on investment and public procurement, and two more on 9 December; detailed provisions and IT-payment rules require verification.",
+      "Nepal Telecom experienced a network disruption on 30 November. On 4 December the company disputed reporting linking its billing system to outages and alleged losses; the final root cause remains unconfirmed.",
+      "WorldLink announced a conditional two-hour fault-resolution commitment: media report it applies to packages of 200 Mbps or above, with two days of service as compensation if the deadline is missed. Formal terms and actual performance remain to be verified.",
+      "Media report that Nepal and MCC agreed to extend the compact through 30 August 2029; reporting differs on subsequent board procedure and the formal amendment requires verification."
+    ],
+    "countries": {
+      "np": {
+        "name": "尼泊尔",
+        "nameEn": "Nepal",
+        "flag": "🇳🇵",
+        "sections": [
+          {
+            "category": "本国运营商最新动态",
+            "categoryEn": "Operator developments",
+            "items": [
+              {
+                "id": "np-cg-telecom-licensing-call-20261209",
+                "date": "2026-12-09",
+                "title": "CG集团董事长呼吁电信许可与资产公开竞争",
+                "titleEn": "CG Group chair calls for open competition for telecom licences and assets",
+                "badge": "企业家公开主张 · 非发牌决定",
+                "badgeEn": "Business leader’s public call · not a licence decision",
+                "text": "TechPana及NepaliTelecom报道，CG集团董事长Binod Chaudhary于12月9日尼泊尔基础设施峰会上呼吁，当电信许可证和资产归国家所有时，应以透明公开的程序向合格运营商提供公平竞争机会，并公开条件和结果。他称集团约15年来寻求进入电信服务市场仍面临障碍。上述内容是企业家对市场准入的公开主张，报道不代表政府已决定新发牌、发起招标或改变Ncell牌照及资产安排。",
+                "textEn": "TechPana and NepaliTelecom reported that CG Group chair Binod Chaudhary told the Nepal Infrastructure Summit on 9 December that telecom licences and assets returning to state ownership should be offered to eligible operators through a transparent, competitive process, with conditions and outcomes made public. He said the group had faced barriers to entering telecom services for around 15 years. These are the business leader’s public positions: the reports do not establish a government decision to issue a new licence, launch a tender or alter Ncell’s licence or asset treatment.",
+                "opportunity": "研判：潜在新进入者对许可透明度的要求反映市场竞争和投资预期，但未形成新牌照、项目或设备采购。跟踪NTA及通信部对许可、频谱和归国家所有资产的正式程序，并核对是否有公开招标、申请资格和时间表；在公告及项目范围出现前，不将表态计入采购管线。 同时核对CG是否提交正式申请及其处理状态。",
+                "opportunityEn": "Analysis: the potential entrant’s call for transparent licensing signals interest in market competition and investment, but establishes no new licence, project or equipment procurement. Track formal NTA and ministry procedures for licences, spectrum and state-owned assets, including any open tender, eligibility and timetable; do not add the remarks to a procurement pipeline without an announcement and defined scope. Also verify whether CG submits a formal application and its status.",
+                "links": [
+                  {
+                    "label": "TechPana：CG董事长呼吁开放电信竞争（12月9日）",
+                    "labelEn": "TechPana: CG chair calls for open telecom competition (9 December)",
+                    "url": "https://techpana.com/ne/articles/binod-chaudhary-complains-telecom-market-barrier/"
+                  },
+                  {
+                    "label": "NepaliTelecom：CG董事长谈电信许可（12月9日）",
+                    "labelEn": "NepaliTelecom: CG chair on telecom licensing (9 December)",
+                    "url": "https://www.nepalitelecom.com/2026/12/binod-chaudhary-seeks-open-competition-in-nepals-telecom-sector.html"
+                  }
+                ]
+              },
+              {
+                "id": "np-nta-kartik-telecom-indicators-20261204",
+                "date": "2026-12-04",
+                "title": "NTA公布Kartik电信数据：Nepal Telecom光纤订阅数居第二",
+                "titleEn": "NTA publishes Kartik telecom indicators: Nepal Telecom ranks second in fibre subscriptions",
+                "badge": "监管机构数据发布 · 统计期并非发布日",
+                "badgeEn": "Regulator data release · reporting period differs from publication date",
+                "text": "尼泊尔电信管理局（NTA）官网将Kartik 2083期电信指标报告的发布日期列为12月4日。报告第7页列出4G订阅数：Nepal Telecom 14,735,565、Ncell 12,146,589，合计26,882,154；第11页列出光纤宽带订阅数：WorldLink 1,119,485、Nepal Telecom 390,485、Dish Media 375,577、Vianet 372,325。报告第7页注明数据截至2026年10月底；上述为Kartik 2083报告中的存量数据，而非12月4日当日数据；订阅数不等于去重后的个人用户数。报告同时将含光纤、ADSL及无线的固定宽带总订阅列为Nepal Telecom 416,503，排名第二，该口径不同于其390,485条光纤订阅。",
+                "textEn": "The Nepal Telecommunications Authority (NTA) lists 4 December as the publication date of its Kartik 2083 telecommunications indicators report. Page 7 records 14,735,565 Nepal Telecom 4G subscriptions and 12,146,589 Ncell 4G subscriptions, totalling 26,882,154. On page 11, fibre subscriptions are WorldLink 1,119,485, Nepal Telecom 390,485, Dish Media 375,577 and Vianet 372,325. Page 7 states that its data are as of the end of October 2026. These are stock figures from the Kartik 2083 report, not activity on 4 December; subscriptions are not deduplicated individual users. The same report ranks Nepal Telecom second with 416,503 fixed-broadband subscriptions across fibre, ADSL and wireless, a different measure from its 390,485 fibre subscriptions.",
+                "opportunity": "研判：监管数据有助于比较运营商移动与固网客户规模，但不能单凭订阅数推断收入、服务质量、套餐促成的因果关系或设备采购。跟踪后续NTA指标、运营商披露的扩容与覆盖计划；若出现正式项目或招标，再核对采购范围、预算和厂商。 比较后续月报前应确认订阅、固定宽带和光纤口径一致。",
+                "opportunityEn": "Analysis: the regulator’s data help compare operators’ mobile and fixed-network subscription bases, but subscriptions alone do not establish revenue, service quality, the causal effect of a particular package, or equipment procurement. Track subsequent NTA indicators and operator disclosures on capacity and coverage; verify scope, budget and vendors only when a formal project or tender appears. Confirm consistent subscription, fixed-broadband and fibre definitions before comparing subsequent monthly reports.",
+                "links": [
+                  {
+                    "label": "NTA：Kartik 2083电信指标报告（第7、11页）",
+                    "labelEn": "NTA: Kartik 2083 telecommunications indicators (pages 7 and 11)",
+                    "url": "https://www.nta.gov.np/uploads/contents/MIS_2083%20Kartik.pdf"
+                  },
+                  {
+                    "label": "NTA：报告目录（列明12月4日发布）",
+                    "labelEn": "NTA: report index (lists 4 December publication)",
+                    "url": "https://www.nta.gov.np/mispdf"
+                  }
+                ]
+              },
+              {
+                "id": "np-ncell-licence-investment-position-20261203",
+                "date": "2026-12-03",
+                "title": "Ncell牌照与资产前景：监管建议仍在草案阶段",
+                "titleEn": "Ncell licence and assets outlook: reported regulator proposals remain a draft",
+                "badge": "企业立场与媒体报道的监管建议 · 尚未立法",
+                "badgeEn": "Company position and reported regulator proposals · not enacted",
+                "text": "Fiscal Nepal于12月3日转载Ncell首席企业与监管事务官Dilli Ram Shrestha的署名文章；来源为Arthaniti杂志，原始发表日期未注明。Shrestha表示，公司2029年后运营许可和资产如何处理缺乏明确安排，2023年主要股权交易的法律认可也尚不清晰；他认为这些不确定性影响长期规划和投资，并呼吁澄清适用法律及检讨牌照续期和行业收费。上述内容是Ncell高管立场，不是监管机构的新决定；文章本身不证明牌照已撤销、股权交易已获批准或资产将以某种方式处置。 Nepal News于12月8日报道，电信监管机构已就电信法草案向通信部提交有关牌照期限、续期和外资持股的建议；报道引述部委发言人称草案仍在讨论，尚需经过立法程序。报道所述细节来自媒体审阅的草案和建议，本次未取得官方原始文件，不能认定最终条款或预测Ncell牌照结果。现行《电信法》第33条规定，在相关电信服务外资投入超过50%的条件下，许可期届满后的相关土地、建筑、设备等资产归政府所有；原许可人可依条款按确定价格购买资产并重新取得许可，条文并非直接规定整家公司股权自动移交。",
+                "textEn": "On 3 December Fiscal Nepal republished an article by Ncell Chief Corporate and Regulatory Affairs Officer Dilli Ram Shrestha, sourced from Arthaniti magazine; the original publication date is not stated. He says arrangements for the company's operating permission and assets after 2029 remain unclear, as does legal recognition of its major 2023 share transaction. In his view, the uncertainty affects long-term planning and investment; he calls for clarity on applicable laws and review of licence renewal and sector fees. These are the Ncell executive's positions, not a new regulatory decision. The article does not establish that the licence has been revoked, the share transaction approved, or assets destined for a particular outcome. On 8 December Nepal News reported that the telecom regulator had sent the communications ministry suggestions on draft legislation concerning licence duration, renewal and foreign ownership; it quoted a ministry spokesperson saying the bill remained under discussion and would require the legislative process. The reported details come from drafts and recommendations reviewed by the newspaper; the underlying official documents have not been obtained in this review, so final terms and Ncell’s licence outcome cannot be established. Section 33 of the existing Telecommunications Act states that, where the specified foreign-investment threshold exceeds 50 percent, related land, buildings, plant, equipment and structures transfer to government ownership after the licence expires; the previous licensee may purchase the assets at a determined price and obtain a new licence under the provision. It does not directly say the company’s shares automatically transfer.",
+                "opportunity": "研判：运营商提出的长期确定性问题可能影响投资与网络规划，但不能据此推定资本开支调整或设备采购结果。应跟踪NTA与通信部正式文件、牌照和股权审批状态、法案审议及Ncell实际投资公告；核实明确项目与预算后再判断设备和服务机会。 进一步核对Arthaniti原文日期；出现正式项目文件前不纳入采购管线。 跟踪部委正式草案、NTA提交意见及议会程序，核实资产处置与许可续期适用条件；在正式立法前不据报道中的草案假定准入变化。",
+                "opportunityEn": "Analysis: the operator's concerns about long-term certainty may matter to investment and network planning, but do not establish a capital-spending change or procurement outcome. Track formal NTA and ministry documents, licence and share-transaction status, legislative proceedings and Ncell's actual investment announcements; assess equipment and service opportunities only after project scope and budget are disclosed. Check the original Arthaniti publication date and do not add this to the procurement pipeline without formal project documents. Obtain the ministry’s official draft and regulator submission and follow parliamentary proceedings; verify the conditions for asset treatment and licence renewal. Do not assume access rules have changed before legislation is enacted.",
+                "links": [
+                  {
+                    "label": "Fiscal Nepal：转载Ncell高管署名文章（12月3日）",
+                    "labelEn": "Fiscal Nepal: republished Ncell executive article (3 December)",
+                    "url": "https://www.fiscalnepal.com/2026/12/03/29126/investing-in-nepals-telecommunications-sector-is-becoming-increasingly-difficult/"
+                  },
+                  {
+                    "label": "Nepal News：电信法草案及监管建议报道（12月8日）",
+                    "labelEn": "Nepal News: report on draft telecom law and regulator proposals (8 December)",
+                    "url": "https://english.nepalnews.com/s/business/governments-proposed-telecom-law-could-change-ncells-post-2029-ownership-obligations/"
+                  },
+                  {
+                    "label": "NTA：现行《电信法》第33条（英文版）",
+                    "labelEn": "NTA: existing Telecommunications Act, section 33 (English)",
+                    "url": "https://www.nta.gov.np/uploads/contents/Telecom%20Act%20Upto%20date%20Eng.pdf"
+                  }
+                ]
+              },
+              {
+                "id": "np-ncell-kathmandu-3g-shutdown-20261130",
+                "date": "2026-11-30",
+                "title": "媒体：Ncell关闭加德满都谷地3G，全国退网仍在推进",
+                "titleEn": "Media: Ncell switches off Kathmandu Valley 3G as nationwide phase-out continues",
+                "badge": "行业媒体报道 · 地区网络迁移",
+                "badgeEn": "Sector-media reporting · regional network migration",
+                "text": "NepaliTelecom于11月30日报道，Ncell当天已关闭加德满都、拉利特布尔和巴克塔普尔三个谷地地区的3G网络，作为全国分阶段退网的一部分；报道还称全国已关闭1,517个3G站点，并称公司计划于12月17日前完成全国退网。这些为媒体报道及转述，地区关停范围和站点数量尚未由本简报独立实测，12月17日是计划目标而非已完成结果。Ncell公开指引称用户可将3G SIM免费更换为4G SIM，并在兼容设备上使用VoLTE；具体覆盖与业务体验需以运营商地区通知和用户设备条件为准。",
+                "textEn": "NepaliTelecom reported on 30 November that Ncell had switched off its 3G network that day in the Kathmandu Valley districts of Kathmandu, Lalitpur and Bhaktapur as part of its phased national retirement. It also reported 1,517 3G sites switched off nationwide and a company target of completing the phase-out by 17 December. These are media reports and attributions: the geographic scope and site count have not been independently tested for this briefing, and 17 December is a target, not a completed nationwide outcome. Ncell's public guidance offers free replacement of 3G SIMs with 4G SIMs and VoLTE on compatible devices. Actual coverage and service depend on the operator's local notices and customer devices.",
+                "opportunity": "研判：谷地退网报道为运营商网络迁移提供了新一期进度线索。应核对Ncell地区关停公告、1,517站点口径和12月17日目标的实际进展，并检查SIM与VoLTE兼容性、4G服务质量及依赖3G的企业终端迁移安排；退网本身不构成已确认的设备采购、供应商参与或授标。",
+                "opportunityEn": "Analysis: the reported valley shutdown provides a current-period progress signal for the operator's network migration. Check Ncell's local notices, the basis of the 1,517-site figure and actual progress against the 17 December target, as well as SIM and VoLTE compatibility, 4G service quality and migration of enterprise devices relying on 3G. The phase-out itself does not establish equipment procurement, supplier participation or an award.",
+                "links": [
+                  {
+                    "label": "NepaliTelecom：加德满都谷地3G退网报道（11月30日）",
+                    "labelEn": "NepaliTelecom: Kathmandu Valley 3G shutdown report (30 November)",
+                    "url": "https://www.nepalitelecom.com/2026/11/ncell-shuts-down-3g-in-kathmandu-valley.html"
+                  },
+                  {
+                    "label": "Ncell：3G退网与VoLTE用户指引",
+                    "labelEn": "Ncell: 3G shutdown and VoLTE customer guidance",
+                    "url": "https://www.ncell.com.np/en/ncell-shutting-down-3g"
+                  }
+                ]
+              },
+              {
+                "id": "np-nepal-telecom-network-disruption-20261130",
+                "date": "2026-11-30",
+                "title": "Nepal Telecom网络短时故障后恢复，原因待进一步调查",
+                "titleEn": "Nepal Telecom restores service after brief network disruption; cause under review",
+                "badge": "运营商公告及媒体报道 · 服务连续性",
+                "badgeEn": "Operator notice and media reporting · service continuity",
+                "text": "NepaliTelecom于11月30日报道，Nepal Telecom公告确认当日上午网络系统出现突发技术故障，采取措施后服务恢复；报道称语音、短信及数据用户受到影响。OnlineKhabar此前引述运营商助理发言人称，服务于当地时间10:47至11:03中断约16分钟，初步排查指向传输与计费系统间连接；其英文稿将事件称为周日，与运营商公告日期的星期表述有差异。OnlineKhabar 12月2日后续报道引述Nepal Telecom发言人称计费系统数据库出现问题，并引述一名监管机构现场团队成员称服务器与存储间连接中断；这些是报道中的归属式说法，非公开完整事故调查结论。具体影响范围、最终根因及持续时间仍须以运营商后续完整调查为准。 12月4日，OnlineKhabar刊出Nepal Telecom的回函：公司反驳此前关于计费系统造成网络中断及五年损失超过100亿卢比的报道；媒体则表示掌握通信部委员会报告。公司还称曾有两轮计费系统采购未选出承包商，并于2026年9月23日启动新一轮国际招标。双方说法尚有争议，尚未取得可独立核实的完整委员会报告或本次故障的最终调查结论。",
+                "textEn": "NepaliTelecom reported on 30 November that Nepal Telecom's public notice acknowledged an unexpected network-system problem that morning and said service resumed after corrective measures. The publication reported impacts on voice, SMS and data users. OnlineKhabar earlier quoted the assistant spokesperson as saying service was interrupted from 10:47 to 11:03 local time, about 16 minutes, with initial checks pointing to the transmission–billing connection; its English article called the event Sunday, differing in weekday from the date of the operator notice. In a 2 December follow-up, OnlineKhabar quoted a Nepal Telecom spokesperson saying there was a billing database problem and a member of the regulator's site team saying the connection between server and storage had been lost. These are attributed reported accounts, not a published complete investigation. Full impact, final root cause and duration still require confirmation in the operator's follow-up investigation. On 4 December OnlineKhabar published Nepal Telecom’s rebuttal: the company disputed the earlier report linking the billing system to network disruptions and alleged losses exceeding NPR 10 billion over five years, while the outlet said it possessed a communications-ministry committee report. The company also said two earlier billing-system procurements had not selected a contractor and a fresh international tender began on 23 September 2026. These accounts remain contested; the complete committee report and final investigation into this outage have not been independently obtained.",
+                "opportunity": "研判：短时中断值得关注服务连续性和故障恢复，但媒体及运营商对计费系统的说法存在争议，不能据此确定故障设备、责任厂家或损失金额。公司所述9月23日新一轮计费系统招标应与本次故障区分；核查原始招标文件、进度及是否中标，不将已有招标推断为新增采购。继续跟踪完整事故报告、受影响业务及监管回应。 重点核对原始招标文件的投标截止日期、资格要求及授标状态。",
+                "opportunityEn": "Analysis: the interruption warrants attention to service continuity and recovery, but the outlet and operator dispute the billing-system claims; the failed equipment, responsible vendor and alleged losses are not established. Separate the 23 September billing tender described by the company from this outage; verify the original tender, progress and any award, rather than infer new procurement. Continue tracking the full incident report, affected services and regulatory response. Check the original tender for bid deadlines, eligibility requirements and award status.",
+                "links": [
+                  {
+                    "label": "NepaliTelecom：故障与运营商公告（11月30日）",
+                    "labelEn": "NepaliTelecom: disruption and operator notice (30 November)",
+                    "url": "https://www.nepalitelecom.com/2026/11/nepal-telecom-issues-statement-on-another-network-outage-disrupting-voice-data.html"
+                  },
+                  {
+                    "label": "OnlineKhabar：运营商发言人与初步排查（11月30日）",
+                    "labelEn": "OnlineKhabar: operator spokesperson and preliminary checks (30 November)",
+                    "url": "https://english.onlinekhabar.com/nepal-telecom-services-disrupted-for-16-minutes.html"
+                  },
+                  {
+                    "label": "OnlineKhabar：运营商与监管现场人员后续说法（12月2日）",
+                    "labelEn": "OnlineKhabar: follow-up accounts from operator and regulator team (2 December)",
+                    "url": "https://www.onlinekhabar.com/2026/12/2069554/telecoms-billing-system-is-crippling-the-network-causing-a-loss-of-10-billion-in-five-years"
+                  },
+                  {
+                    "label": "OnlineKhabar：Nepal Telecom回应计费系统报道（12月4日）",
+                    "labelEn": "OnlineKhabar: Nepal Telecom rebuttal of billing-system report (4 December)",
+                    "url": "https://english.onlinekhabar.com/nepal-telecom-rejects-report-billing-system.html"
+                  }
+                ]
+              }
+            ],
+            "displayCategory": "运营商、数字能源与网络建设",
+            "displayCategoryEn": "Operators, digital energy & network infrastructure"
+          },
+          {
+            "category": "本国部委最新动态",
+            "categoryEn": "Ministry and regulator developments",
+            "items": [
+              {
+                "id": "np-apihimal-connectivity-plan-20261207",
+                "date": "2026-12-07",
+                "title": "通信部长回应 Apihimal 大本营及达尔楚拉偏远地区通信需求",
+                "titleEn": "Communications minister addresses connectivity gaps in Api Himal and remote Darchula",
+                "badge": "部长表态 · 规划及采购进度待核实",
+                "badgeEn": "Ministerial remarks · plans and procurement status require verification",
+                "text": "Radio Nepal、TechPana及Nepal News报道，12月7日通信部长Bikram Timilsina与议员及地方代表会面时表示，政府计划改善达尔楚拉偏远地区通信，并将推进向Api Himal大本营提供通信服务所需的技术与基础设施工作。代表团提出，Tinkar尚无电信服务，Chhangru的Nepal Telecom覆盖有限，Malikarjun部分地区存在信号问题。部长称正在评估塔站及供电、电池和容量问题，设备采购和新增塔站程序正在推进，并再次提及全国约1,600个新站点的计划。该全国计划此前于11月18日已有公开表态，不是12月7日新提出的1,600站项目；报道未披露大本营实际开通日期、具体招标编号、预算或供应商，不能据此认定项目已完工或授标。",
+                "textEn": "Radio Nepal, TechPana and Nepal News reported that, at a 7 December meeting with lawmakers and local representatives, Communications Minister Bikram Timilsina said the government planned to improve connectivity in remote Darchula and would advance the technical and infrastructure work needed to bring service to Api Himal Base Camp. The delegation cited a lack of telecom service in Tinkar, limited Nepal Telecom coverage in Chhangru and signal gaps in parts of Malikarjun. The minister said tower status, electricity, batteries and capacity were being assessed, that equipment procurement and processes for additional towers were progressing, and again referred to a nationwide plan for approximately 1,600 new sites. This nationwide plan had already been discussed publicly on 18 November and is not a new 1,600-site project announced on 7 December. The reports do not provide an actual Base Camp service date, specific tender ID, budget or supplier; they do not establish project completion or an award.",
+                "opportunity": "研判：山区覆盖与塔站供电、备用电池和容量是值得核验的客户需求，目前仅有部长表态，不能确认设备清单或新增订单。下一步跟踪通信部、Nepal Telecom及采购平台的正式项目公告、招标编号、范围和预算，核对站点选址、供电条件、投标及授标状态；品牌与厂商尚未披露。 同时向当地Nepal Telecom与地方政府核实实际覆盖。",
+                "opportunityEn": "Analysis: mountain coverage, site power, backup batteries and capacity are customer needs to verify. The minister’s remarks do not establish an equipment list or a new order. Track formal notices from the communications ministry, Nepal Telecom and the procurement platform for project and tender IDs, scope and budget; check site selection, power conditions, bidding and award status. Brands and suppliers are undisclosed. Also verify actual coverage with local Nepal Telecom and the local government.",
+                "links": [
+                  {
+                    "label": "Radio Nepal：部长与代表团会面（12月7日）",
+                    "labelEn": "Radio Nepal: minister meets delegation (7 December)",
+                    "url": "https://radionepalonline.com/2026/12/07/753966.html"
+                  },
+                  {
+                    "label": "TechPana：部长谈达尔楚拉覆盖计划（12月7日）",
+                    "labelEn": "TechPana: minister on Darchula connectivity plans (7 December)",
+                    "url": "https://techpana.com/ne/articles/nepal-government-expand-basecamp-telecom/"
+                  },
+                  {
+                    "label": "Nepal News：部长会见代表团（12月7日）",
+                    "labelEn": "Nepal News: minister meets delegation (7 December)",
+                    "url": "https://english.nepalnews.com/s/nation/telecom-services-to-reach-api-himal-base-camp-soon-says-minister-timilsina/"
+                  },
+                  {
+                    "label": "Technology Khabar：全国站点计划早前表态（11月18日）",
+                    "labelEn": "Technology Khabar: prior nationwide site-plan remarks (18 November)",
+                    "url": "https://www.technologykhabar.com/2026/11/18/260824/"
+                  }
+                ]
+              },
+              {
+                "id": "np-minister-digital-accessibility-20261203",
+                "date": "2026-12-03",
+                "title": "通信部长呼吁在技术与通信服务中考虑无障碍",
+                "titleEn": "Communications minister calls for accessible technology and services",
+                "badge": "部长公开表态 · 非新规",
+                "badgeEn": "Minister's public remarks · not a new rule",
+                "text": "Artha Khabar报道，通信部长Bikram Timilsina于12月3日在加德满都国际残疾人日活动中强调，人工智能等新技术可能带来排斥，应关注无障碍技术和包容性政策；他还表示，信息技术与电信服务应考虑无障碍，并主张在开发之初纳入无障碍。Radio Nepal同日报道了部长在该活动中对残疾人权利的总体表态，但未提供上述ICT细节。报道未公布具体新规、预算、技术标准、项目或采购安排。",
+                "textEn": "Artha Khabar reported that Communications Minister Bikram Timilsina said at the International Day of Persons with Disabilities event in Kathmandu on 3 December that new technologies including AI can create exclusion, and called for accessible technology and inclusive policy. He also called for accessibility in information technology and telecommunications services from the outset of development. Radio Nepal separately reported his general remarks on disability rights at the same event but did not provide those ICT details. The reports disclose no specific new regulation, budget, technical standard, project or procurement.",
+                "opportunity": "研判：部长表态提示数字无障碍值得跟踪。后续应核查通信部或监管机构是否发布正式要求、适用范围及实施安排，并关注可验证的服务需求；当前不能将讲话视为强制标准，也不能推定采购或设备订单。 核对官方讲话全文及后续征求意见文件；现阶段不建立销售机会。",
+                "opportunityEn": "Analysis: the minister's remarks make digital accessibility an area to monitor. Check whether the ministry or regulator publishes formal requirements, scope and implementation arrangements, and watch for verifiable service needs. The remarks do not establish a mandatory standard, procurement or equipment order. Check the full official speech and any subsequent consultation; do not create a sales opportunity at this stage.",
+                "links": [
+                  {
+                    "label": "Artha Khabar：部长谈技术与通信无障碍（12月3日）",
+                    "labelEn": "Artha Khabar: minister on technology and communications accessibility (3 December)",
+                    "url": "https://arthakhabar.com/en/2026/12/03/138649/"
+                  }
+                ]
+              },
+              {
+                "id": "np-ciaa-ntc-fibre-charges-20261130",
+                "date": "2026-11-30",
+                "title": "反腐委员会就历史光纤合同起诉Nepal Telecom前高管等7人",
+                "titleEn": "Anti-corruption commission charges seven individuals over historical Nepal Telecom fibre contracts",
+                "badge": "CIAA官方通报 · 起诉阶段",
+                "badgeEn": "CIAA official statement · charges filed",
+                "text": "尼泊尔反腐委员会（CIAA）11月30日通报称，已就Nepal Telecom历史光纤铺设合同向特别法院起诉7名个人，包括前董事总经理Sunil Poudel。委员会指控相关人员在旧项目两包合同处理中造成1,842.3万尼泊尔卢比公共财产损失，并涉及1,000万卢比贿赂，提出相应追偿及处罚请求。官方通报所述合同涉及2022年与Hengtong签署的历史项目；该公司并非通报所列7名个人被告。以上金额和行为均属CIAA指控及请求，起诉不等于法院定罪，本案结果有待司法程序。",
+                "textEn": "Nepal's Commission for the Investigation of Abuse of Authority (CIAA) said on 30 November that it filed charges in the Special Court against seven individuals, including former Nepal Telecom managing director Sunil Poudel, over historical optical-fibre contracts. The commission alleges public-property losses of NPR 18.423 million and a bribe of NPR 10 million in the handling of two project packages, and seeks recovery and penalties. Its statement identifies a historical contract signed with Hengtong in 2022; the company is not among the seven individual defendants named in the statement. The amounts and conduct are allegations and prosecutorial claims, not a conviction; the outcome remains subject to judicial proceedings.",
+                "opportunity": "研判：案件涉及历史采购治理和合同执行，值得关注法院后续程序及Nepal Telecom采购内控、投标保证与合同审批安排。公开起诉不构成本期新招标或授标，也不能推断法院对任何被告或公司的责任认定。",
+                "opportunityEn": "Analysis: the case concerns historical procurement governance and contract execution. Monitor court proceedings and Nepal Telecom's procurement controls, bid-security and contract approval practices. The filing does not establish a new tender or award, or a court finding of liability against any defendant or company.",
+                "links": [
+                  {
+                    "label": "CIAA：起诉通报与原始文件（11月30日）",
+                    "labelEn": "CIAA: charging statement and original documents (30 November)",
+                    "url": "https://www.ciaa.gov.np/resources/press-releases/4304"
+                  },
+                  {
+                    "label": "TechPana：起诉背景报道",
+                    "labelEn": "TechPana: background on the charges",
+                    "url": "https://techpana.com/ne/articles/acc-files-corruption-case-against-seven-including-ex-nepal-telecom-md-sunil-paudel-over-rs-284-million/"
+                  }
+                ]
+              }
+            ],
+            "displayCategory": "政府与监管动态",
+            "displayCategoryEn": "Government & regulation"
+          },
+          {
+            "category": "本国头部客户的新机会点",
+            "categoryEn": "Key-account opportunities",
+            "items": [
+              {
+                "id": "np-ntc-everest-tower-solar-tender-20261209",
+                "date": "2026-12-09",
+                "title": "Nepal Telecom招标建设珠峰大本营沿线铁塔、太阳能及无线传输系统",
+                "titleEn": "Nepal Telecom invites bids for towers, solar power and radio transmission along Everest Base Camp route",
+                "badge": "官方招标公告 · 尚未开标或授标",
+                "badgeEn": "Official invitation to bid · not yet opened or awarded",
+                "text": "Nepal Telecom于12月9日在《Gorkhapatra》刊登公开招标公告，编号NDCL/CTO/ICB/07/083-84，采购珠峰大本营沿线新站点的铁塔和太阳能供电系统，并部署无线接入网（RAN）与传输系统，范围包括供应、运输、安装和调试。公告采用单阶段双信封程序，列明2027年1月8日尼泊尔当地时间中午12点截止、下午1点开标；遇官方假日顺延至下一工作日。投标保证金为140万尼泊尔卢比或9,400美元，并非合同金额。公告未披露采购预算、参与投标企业、设备品牌或中标方；具体资格条件和后续变更须以PPMO电子采购系统完整文件为准。此项目位于珠峰路线，不应与已报道的达尔楚拉Api Himal计划混为一谈。",
+                "textEn": "On 9 December Nepal Telecom published an invitation for bids in Gorkhapatra, IFB NDCL/CTO/ICB/07/083-84, covering supply, delivery, transportation, installation and commissioning of towers and solar power systems with radio access network (RAN) and transmission systems at new sites along the Everest Base Camp route. The notice specifies a single-stage, two-envelope procedure, a submission deadline of 12:00 noon Nepal time on 8 January 2027 and bid opening at 1:00 pm the same day, moving to the next working day if it is an official holiday. The bid security is NPR 1.4 million or USD 9,400; it is not the contract value. The notice does not disclose a project budget, applicants, equipment brands or awardee. Verify qualification requirements and any amendments in the full PPMO e-GP documents. This Everest-route project is distinct from the previously reported Api Himal plan in Darchula.",
+                "opportunity": "客户与阶段：Nepal Telecom正在公开征集珠峰路线站点基础设施投标，属于正式招标阶段，并非中标或已签约。下一步从PPMO电子采购平台获取完整技术规范、站点数量与海拔、供电与传输接口、资格条件及补遗，核对截止时间和开标记录；预算、竞争厂商、最终成交价和供应商目前未披露。 与达尔楚拉Api Himal计划分开跟踪，避免混淆两个地区。",
+                "opportunityEn": "Customer and stage: Nepal Telecom is inviting bids for Everest-route site infrastructure; this is an active procurement notice, not an award or signed contract. Obtain the full technical specifications, site count and elevations, power and transmission interfaces, eligibility criteria and addenda from the PPMO e-GP system; verify the deadline and bid-opening record. Budget, competing suppliers, contract price and awardee are undisclosed. Track it separately from the Api Himal plan in Darchula to avoid conflating the two locations.",
+                "links": [
+                  {
+                    "label": "Gorkhapatra：Nepal Telecom招标公告原报第21页（12月9日）",
+                    "labelEn": "Gorkhapatra: Nepal Telecom bid notice, page 21 (9 December)",
+                    "url": "https://epaper.gorkhapatraonline.com/uploads/file/2026/12/gorkhapatra/2026-12-09-12-10-27-2083-08-23.pdf#page=21"
+                  },
+                  {
+                    "label": "Nepal Telecom：刊报招标公告原图（第三方转载）",
+                    "labelEn": "Nepal Telecom: published bid notice (third-party image)",
+                    "url": "https://tenderinnepal.com/crops/ba34580aadc19dc7cf147938b04b33d689a806b4cd8120b0d1eee53da9eae288.png"
+                  },
+                  {
+                    "label": "NepaliTelecom：珠峰路线招标报道（12月10日）",
+                    "labelEn": "NepaliTelecom: Everest route tender report (10 December)",
+                    "url": "https://www.nepalitelecom.com/2026/12/nepal-telecom-ntc-tender-calls-for-bids-to-expand-network-along-everest-base-camp-route.html"
+                  },
+                  {
+                    "label": "PPMO：电子采购平台",
+                    "labelEn": "PPMO: e-procurement portal",
+                    "url": "https://www.bolpatra.gov.np/egp"
+                  }
+                ]
+              },
+              {
+                "id": "np-nisla-ai-green-datacentre-mou-20261210",
+                "date": "2026-12-10",
+                "title": "媒体：投资委员会与 Nisla AI 签署绿色数据中心谅解备忘录",
+                "titleEn": "Media: Investment Board Nepal and Nisla AI sign green data-centre MoU",
+                "badge": "媒体报道的谅解备忘录 · 非融资完成或授标",
+                "badgeEn": "Reported memorandum of understanding · not secured financing or an award",
+                "text": "12月10日尼泊尔基础设施峰会闭幕期间，据 Annapurna Express 和 Khabarhub 报道，尼泊尔投资委员会（IBN）与美国企业 Nisla AI 签署建设绿色数据中心的谅解备忘录；报道所述拟议投资为25亿美元。Niguro 报道项目拟与尼泊尔 Global Equity Fund 合作，先设1兆瓦试点、目标在五年内扩大至50兆瓦。Clickmandu 将该事项与此前推介的 Rolwaling／Manang 数据中心联系，但其他报道未确认选址，同一篇报道对拟议金额还出现20亿美元说法；尚未取得谅解备忘录原文及IBN正式公告，其与 Rolwaling／Manang 数据中心或 Maheshphat 卫星IT城是否为同一项目、地点、金额与各方义务均须进一步核实。谅解备忘录不证明融资到位、建设启动、正式采购或设备供应商授标。",
+                "textEn": "During the Nepal Infrastructure Summit closing on 10 December, Annapurna Express and Khabarhub reported that Investment Board Nepal (IBN) and US company Nisla AI signed a memorandum of understanding for a proposed green data centre, with a reported proposed investment of USD 2.5 billion. Niguro reported that the project would involve Nepal’s Global Equity Fund, begin with a 1 MW pilot and target 50 MW within five years. Clickmandu linked the proposal to the previously showcased Rolwaling/Manang data centre, but other reports did not confirm the site and its own article also mentions USD 2 billion. The memorandum and an official IBN announcement were not obtained in this review; whether it is the same project as the Rolwaling/Manang data centre or the Maheshphat satellite IT city, as well as the location, amount and obligations, requires confirmation. A memorandum does not establish secured financing, construction start, formal procurement or an equipment award.",
+                "opportunity": "研判：该报道提供了数据中心潜在投资与建设线索，现阶段不构成已确认的设备订单。跟踪IBN、Nisla AI和Global Equity Fund的正式备忘录及项目披露，核对是否与Rolwaling／Manang计划为同一项目、项目地点、融资安排及试点里程碑；如发布招标，再核验电力、制冷、网络、服务器采购范围、编号与授标状态。",
+                "opportunityEn": "Analysis: the reported memorandum is a potential data-centre investment and construction lead, not a confirmed equipment order. Track the formal memorandum and project disclosures from IBN, Nisla AI and Global Equity Fund; verify whether this is the same project as the Rolwaling/Manang proposal, the site, financing arrangements and pilot milestones. If tenders are issued, verify power, cooling, networking and server scope, tender IDs and award status.",
+                "links": [
+                  {
+                    "label": "Annapurna Express：IBN与Nisla AI签署备忘录（12月10日）",
+                    "labelEn": "Annapurna Express: reported IBN–Nisla AI memorandum (10 December)",
+                    "url": "https://www.theannapurnaexpress.com/story/69501/"
+                  },
+                  {
+                    "label": "Khabarhub：峰会协议和拟议投资（12月10日）",
+                    "labelEn": "Khabarhub: summit agreements and proposed investment (10 December)",
+                    "url": "https://english.khabarhub.com/2026/10/578765/"
+                  },
+                  {
+                    "label": "Niguro：合作方及试点目标（12月10日）",
+                    "labelEn": "Niguro: reported partner and pilot target (10 December)",
+                    "url": "https://www.niguro.com/news/nepal-infrastructure-summit-five-deals"
+                  },
+                  {
+                    "label": "Clickmandu：项目关联与金额报道（12月10日）",
+                    "labelEn": "Clickmandu: reported project link and investment amount (10 December)",
+                    "url": "https://clickmandu.com/2026/12/511586.html"
+                  }
+                ]
+              },
+              {
+                "id": "np-infrastructure-summit-digital-projects-20261209",
+                "date": "2026-12-09",
+                "title": "尼泊尔基建峰会推介 AI 数据中心和卫星 IT 城投资项目",
+                "titleEn": "Nepal infrastructure summit pitches AI data centre and satellite IT city",
+                "badge": "投资项目推介 · 非融资完成或中标",
+                "badgeEn": "Investment project showcase · not financing or award",
+                "text": "12月9日至10日尼泊尔基础设施峰会在加德满都举行。Radio Nepal于12月8日报道，拟向投资者推介的项目包括Rolwaling／Manang AI数据中心，估值约500亿尼泊尔卢比，以及Maheshphat卫星IT城，估值约550亿尼泊尔卢比。12月9日《喜马拉雅时报》报道峰会开幕，并称加德满都谷地发展局负责展示IT城项目。峰会主办方项目库将AI数据中心列为双地点可行性研究阶段，IT城列为城市总体规划阶段，并标示拟议公私合作模式；两个金额是项目估算，不是已落实投资或合同价。报道及项目库均不能证明融资已完成、建设已启动或设备供应商已经中标。 12月10日，Radio Nepal 引述尼泊尔工业联合会（CNI）称，Rolwaling／Manang AI 数据中心收到7组投资意向：BG Group 联合体（报道列 Vaibhav Power、BG Group、Baidik）、Everest Edge AI、ICTC Group、Karela Technologies、Kishorjung International Trade、Neuron Energy Network Group，以及涉及 Kalika Construction 的合资方。报道另称 China First Highway Engineering Company、ICTC Group 与 IHRC 对 Maheshphant 卫星 IT 城表达兴趣。上述名单是媒体转述的意向主体，具体法人、参与角色及资格尚待项目主办方核实；表达意向不等于正式投标、融资承诺、中标或设备供应订单。",
+                "textEn": "The Nepal Infrastructure Summit is taking place in Kathmandu on 9–10 December. Radio Nepal reported on 8 December that projects to be presented to investors include an AI data centre in Rolwaling/Manang, estimated at NPR 50 billion, and Maheshphat Satellite IT City, estimated at NPR 55 billion. The Himalayan Times reported the summit opening on 9 December and said the Kathmandu Valley Development Authority was presenting the IT city. The organisers’ project bank lists the AI data centre at a dual-site feasibility stage and the IT city at an urban master-plan stage, with proposed public–private partnership models. Both amounts are project estimates, not secured funding or contract prices. The reports and project bank do not establish completed financing, construction start or an equipment award. On 10 December Radio Nepal cited the Confederation of Nepalese Industries (CNI) as saying that seven parties expressed interest in the Rolwaling/Manang AI data centre: a BG Group consortium (reported as Vaibhav Power, BG Group and Baidik), Everest Edge AI, ICTC Group, Karela Technologies, Kishorjung International Trade, Neuron Energy Network Group, and a joint venture involving Kalika Construction. The report also said China First Highway Engineering Company, ICTC Group and IHRC expressed interest in Maheshphant Satellite IT City. These are media-reported expressions of interest; the precise legal entities, roles and eligibility require verification with the project organisers. An expression of interest is not a formal bid, financing commitment, award or equipment-supply order.",
+                "opportunity": "研判：两项为面向投资者的早期项目线索，尚非已确认ICT采购。关注峰会项目库、加德满都谷地发展局及主管部门的可研、选址、融资结构、供电和网络连接安排；如有正式招标，再核验项目范围、预算、采购编号、投标及授标信息。AI数据中心的项目业主、具体地点和厂商仍须进一步核实。 跟踪峰会主办方或项目业主正式意向名单，核实各主体法人、投资或咨询角色、评审和后续招标状态；不将中国工程企业的意向推定为ICT设备中标。",
+                "opportunityEn": "Analysis: these are early investment-pipeline leads, not confirmed ICT procurement. Track the summit project bank, the Kathmandu Valley Development Authority and relevant authorities for feasibility, site selection, financing structure, power and network connectivity. If a formal tender is issued, verify scope, budget, tender ID, bidders and award. The AI data centre’s project owner, specific site and suppliers require further confirmation. Track the official expression-of-interest list from the organisers or project owner, verify each legal entity and its investor or adviser role, and follow evaluation and any later tender; do not infer that interest from a Chinese construction company is an ICT equipment award.",
+                "links": [
+                  {
+                    "label": "峰会官方项目库：项目估算与阶段",
+                    "labelEn": "Summit project bank: project estimates and stages",
+                    "url": "https://www.nepalinfrastructuresummit.com.np/project-bank/index.html?standalone=1"
+                  },
+                  {
+                    "label": "Radio Nepal：峰会投资项目推介（12月8日）",
+                    "labelEn": "Radio Nepal: summit investment proposals (8 December)",
+                    "url": "https://radionepalonline.com/en/2026/12/08/439763.html"
+                  },
+                  {
+                    "label": "The Himalayan Times：峰会开幕与投资推介（12月9日）",
+                    "labelEn": "The Himalayan Times: summit opening and investment proposals (9 December)",
+                    "url": "https://thehimalayantimes.com/business/govt-pitches-47-projects-to-investors-as-infrastructure-summit-opens"
+                  },
+                  {
+                    "label": "Radio Nepal：CNI 披露峰会投资意向（12月10日）",
+                    "labelEn": "Radio Nepal: CNI-reported summit expressions of interest (10 December)",
+                    "url": "https://radionepalonline.com/en/2026/12/10/439870.html"
+                  }
+                ]
+              }
+            ],
+            "displayCategory": "重点客户与商机",
+            "displayCategoryEn": "Key accounts & opportunities"
+          },
+          {
+            "category": "本国政治与大选进展及内幕",
+            "categoryEn": "Politics and elections",
+            "items": [
+              {
+                "id": "np-bhotekoshi-flood-missing-declared-20261206",
+                "date": "2026-12-06",
+                "title": "博特科西洪灾失踪人员死亡宣告：地区公布损失与救助进展",
+                "titleEn": "Bhotekoshi flood: missing persons declared dead as district reports losses and relief",
+                "badge": "国家民生与灾后救助 · 非新的通信中断",
+                "badgeEn": "National affairs and disaster relief · not a new communications outage",
+                "text": "尼泊尔政府根据12月1日决定，对8月26日博特科西洪灾后失踪人员作出死亡宣告，以便办理死亡登记及相关救助手续。灾害管理机构公布的全国宣告数字为3,915人，其中尼泊尔人3,292人、外国人623人；这是被宣告死亡的失踪者人数，并非经遗体身份确认人数或可直接与此前死亡、失踪统计相加的洪灾总死亡人数。OnlineKhabar于12月6日引述拉苏瓦地区行政办公室称，该地区登记失踪人员1,538人，并报告17具遗体身份已确认；1,538属于地区口径，不能与全国宣告数相加。报道称政府已向地方灾害管理基金拨付2.444亿尼泊尔卢比，用于受灾地区和遇难者家属救助；该报道未披露通信设施受损或新增电信中断。",
+                "textEn": "Following the Nepal government’s decision of 1 December, people missing since the Bhotekoshi flood of 26 August were officially declared dead, enabling death registration and related relief procedures. The national disaster authority’s published declaration covers 3,915 missing persons: 3,292 Nepali and 623 foreign nationals. This is the number of missing people officially declared dead, not a count of identified remains or a flood death total that can simply be added to earlier fatality and missing-person figures. On 6 December OnlineKhabar cited the Rasuwa District Administration Office as reporting 1,538 people reported missing in that district, with 17 bodies identified. The district figure must not be added to the national declaration. The report said NPR 244.4 million had been disbursed to local disaster-management funds for affected areas and bereaved families; it did not report damage to communications infrastructure or a new telecom outage.",
+                "opportunity": "分析：这是灾后民生、死亡登记和救助的重大进展。跟踪地区办公室公布的登记、救助及重建安排，并向NTA和运营商核实通信服务状态；现有来源没有确认本次新增通信中断、通信项目或ICT采购，不将救灾金额视为设备预算。",
+                "opportunityEn": "Analysis: this is a significant development in post-disaster administration, death registration and relief. Monitor district notices on registration, relief and rebuilding, and verify communications-service status with NTA and operators. The available sources do not establish a new communications outage, a telecom project or ICT procurement; the relief sum is not an equipment budget.",
+                "links": [
+                  {
+                    "label": "拉苏瓦地区行政办公室：宣告死亡人员资料",
+                    "labelEn": "Rasuwa District Administration: details of missing people declared dead",
+                    "url": "https://daorasuwa.moha.gov.np/en/page/details-of-those-declared-dead-after-going-missing-in-the-rasuwa-bhotekoshi"
+                  },
+                  {
+                    "label": "OnlineKhabar：拉苏瓦地区损失与救助情况（12月6日）",
+                    "labelEn": "OnlineKhabar: Rasuwa district losses and relief (6 December)",
+                    "url": "https://english.onlinekhabar.com/rasuwa-floods-govt-releases-fund.html"
+                  },
+                  {
+                    "label": "美联社：灾害管理机构全国宣告数据（12月6日）",
+                    "labelEn": "Associated Press: disaster authority's national declaration figures (6 December)",
+                    "url": "https://apnews.com/article/037e70a431bac42c0cae7be13f83740b"
+                  }
+                ]
+              },
+              {
+                "id": "np-nepal-india-reciprocal-qr-plans-20261203",
+                "date": "2026-12-03",
+                "title": "尼泊尔赴印跨境扫码支付准备推进，商用时间待定",
+                "titleEn": "Nepal prepares reciprocal QR payments in India; commercial launch remains unconfirmed",
+                "badge": "外长及支付机构表态 · 尚未商用",
+                "badgeEn": "Minister and payment-provider statements · not yet launched",
+                "text": "《加德满都邮报》12月3日报道，尼泊尔外长Shisir Khanal称尼印跨境零售扫码支付的技术准备已取得进展，费用分歧已解决，并预计未来数周可能运营；具体商业上线日期、参与机构和交易限额尚未公布。Fonepay负责人称，按拟议安排，尼泊尔商业银行及部分获授权开发银行的手机银行应用可用于赴印付款，eSewa、Khalti等电子钱包暂不适用；这是机构对拟议安排的说明，最终范围以正式公告为准。NepaliTelecom同期称服务正准备内部及银行封闭测试；两篇报道对测试阶段描述不完全一致，不能据此认定已开放或全部测试完成。印度赴尼旅客既有扫码支付不等于尼泊尔赴印方向已开通。",
+                "textEn": "The Kathmandu Post reported on 3 December that Nepal’s foreign minister Shisir Khanal said technical preparations for reciprocal Nepal–India retail QR payments had advanced and fee differences had been resolved, with operation expected in the coming weeks. A commercial launch date, participating providers and transaction limits had not been announced. Fonepay’s CEO said the proposed service would use mobile banking apps of commercial banks and certain authorised development banks, while wallets such as eSewa and Khalti would not be eligible under the proposed arrangement; final scope awaits formal confirmation. NepaliTelecom separately reported that internal and closed-bank testing was being prepared. The accounts do not describe the testing stage identically, so they do not establish a public launch or that every test is complete. Existing payments by Indian visitors in Nepal do not establish the reverse service is live.",
+                "opportunity": "研判：跨境数字支付准备可能增加对连接、系统互通和交易可靠性的关注，但目前没有可验证的ICT采购或供应商授标。跟踪尼泊尔央行、参与银行和支付机构公布的测试结果、准入范围、限额及正式上线日期，并核实赴印联网方式；未出现项目和预算前不建立采购机会。",
+                "opportunityEn": "Analysis: cross-border payment preparations may increase attention to connectivity, interoperability and transaction reliability, but no ICT procurement or supplier award is established. Track official test results, eligibility, limits and launch dates from Nepal Rastra Bank, participating banks and payment providers, as well as connectivity arrangements for travel in India; do not create a procurement opportunity without a verified project and budget.",
+                "links": [
+                  {
+                    "label": "加德满都邮报：尼泊尔赴印扫码支付准备（12月3日）",
+                    "labelEn": "The Kathmandu Post: preparations for Nepal-to-India QR payments (3 December)",
+                    "url": "https://kathmandupost.com/money/2026/12/03/nepalis-could-make-digital-payments-in-india-within-weeks"
+                  },
+                  {
+                    "label": "NepaliTelecom：银行应用与拟议测试（12月3日）",
+                    "labelEn": "NepaliTelecom: bank apps and planned testing (3 December)",
+                    "url": "https://www.nepalitelecom.com/2026/12/nepalis-pay-in-india-using-bank-apps-not-digital-wallets.html"
+                  }
+                ]
+              },
+              {
+                "id": "np-mcc-compact-extension-reported-20261128",
+                "date": "2026-11-28",
+                "title": "媒体：尼美同意MCC项目延期一年，批准程序仍待核实",
+                "titleEn": "Media: Nepal and MCC agree one-year extension; approval procedure requires verification",
+                "badge": "12月8日后续 · 报道对董事会程序有分歧",
+                "badgeEn": "8 December update · reports differ on board procedure",
+                "text": "11月28日至29日媒体曾报道尼泊尔授权财政部申请延长MCC输电与道路项目。12月8日Radio Nepal报道，尼泊尔与美国千年挑战公司（MCC）同意将项目期限延长一年至2029年8月30日，项目范围和预算不变。OnlineKhabar引述美国驻尼使馆称，修订协议双方签署后生效；《加德满都邮报》同日早间则报道协议已签但仍待MCC董事会审议。媒体对后续批准程序的描述不一致，尚未取得正式修订文本或董事会决定；签署和审批的确切状态需继续向MCC和执行机构核实，不推断新增资金或通信采购。",
+                "textEn": "Media reported on 28–29 November that Nepal had authorised its Finance Ministry to seek an extension of MCC electricity transmission and road projects. On 8 December Radio Nepal reported that Nepal and the US Millennium Challenge Corporation (MCC) agreed a one-year extension through 30 August 2029, within the existing scope and budget. OnlineKhabar quoted a US Embassy spokesperson saying the amendment takes effect after both parties sign; The Kathmandu Post reported earlier that day that the agreement was signed but still awaited MCC board consideration. Accounts of subsequent approval procedure differ; the formal amendment and board decision have not been obtained. Confirm the exact signing and approval status with MCC and the implementing agency rather than infer new funding or telecom procurement.",
+                "opportunity": "研判：延期关系到输电和道路项目执行窗口，不构成新的ICT订单。跟踪MCC及MCA-Nepal正式修订文本、董事会决定与采购公告；核实延长期限、合同状态及预算，不能推断设备厂商或新增资金。",
+                "opportunityEn": "Analysis: the extension concerns the delivery window for electricity and road projects; it does not establish a new ICT order. Check the MCC and MCA-Nepal amendment, board decision and procurement notices; verify the deadline, contract status and budget without inferring equipment vendors or additional funding.",
+                "links": [
+                  {
+                    "label": "Kathmandu Post：延期申请报道（11月28日）",
+                    "labelEn": "Kathmandu Post: reported extension request (28 November)",
+                    "url": "https://kathmandupost.com/politics/2026/11/28/nepal-grants-one-year-extension-to-mcc-projects"
+                  },
+                  {
+                    "label": "OnlineKhabar：财政部授权与董事会待审（11月29日）",
+                    "labelEn": "OnlineKhabar: Finance Ministry authorisation and board review (29 November)",
+                    "url": "https://english.onlinekhabar.com/finance-ministry-to-extend-mcc.html"
+                  },
+                  {
+                    "label": "New Business Age：项目延期申请报道（11月29日）",
+                    "labelEn": "New Business Age: reported compact extension request (29 November)",
+                    "url": "https://newbusinessage.com/news/50843/nepal-seeks-one-year-extension-of-mcc-compact/"
+                  },
+                  {
+                    "label": "MCC：尼泊尔项目官方背景",
+                    "labelEn": "MCC: official Nepal compact background",
+                    "url": "https://www.mcc.gov/where-we-work/program/nepal-compact/"
+                  },
+                  {
+                    "label": "Radio Nepal：尼美同意延期一年（12月8日）",
+                    "labelEn": "Radio Nepal: Nepal and MCC agree one-year extension (8 December)",
+                    "url": "https://radionepalonline.com/en/2026/12/08/439750.html"
+                  },
+                  {
+                    "label": "OnlineKhabar：引述美国使馆说明（12月8日）",
+                    "labelEn": "OnlineKhabar: US Embassy comments (8 December)",
+                    "url": "https://www.onlinekhabar.com/2026/12/2072584/mcc-compact-in-nepal-extended-to-expire-in-2029"
+                  },
+                  {
+                    "label": "Kathmandu Post：董事会程序报道（12月8日）",
+                    "labelEn": "Kathmandu Post: reported board procedure (8 December)",
+                    "url": "https://kathmandupost.com/national/2026/12/08/nepal-us-formalise-extension-of-mcc-projects-by-a-year"
+                  }
+                ]
+              }
+            ],
+            "displayCategory": "国家政策与外交人事要闻",
+            "displayCategoryEn": "National policy & diplomatic appointments"
+          },
+          {
+            "category": "本国 ISP/DSP 和互联网运营商的投资动态",
+            "categoryEn": "ISP and internet infrastructure investment",
+            "items": [
+              {
+                "id": "np-worldlink-dhukkako-service-20261129",
+                "date": "2026-11-29",
+                "title": "WorldLink推出有条件的两小时报修服务承诺",
+                "titleEn": "WorldLink introduces a conditional two-hour repair commitment",
+                "badge": "NepaliTelecom及OnlineKhabar报道 · ISP服务策略",
+                "badgeEn": "NepaliTelecom and OnlineKhabar reporting · ISP service strategy",
+                "text": "NepaliTelecom及OnlineKhabar于11月29日报道，WorldLink推出“Dhukkako Connection”服务，宣布符合条件的用户报修后两小时内解决互联网故障，否则补偿两天服务。OnlineKhabar报道指出，两小时承诺仅适用于200 Mbps及以上套餐；下午4点后登记的投诉自次日早上7点开始计时，因降雨无法维修时待雨停恢复。公司同时介绍站外WorldLink WiFi及大范围中断后的Time Back补偿安排。相关内容是媒体转述的公司承诺，正式适用细则及实际履约效果仍须核实；报道未披露网络设备采购或供应商。",
+                "textEn": "NepaliTelecom and OnlineKhabar reported on 29 November that WorldLink introduced its Dhukkako Connection service, promising to resolve eligible internet faults within two hours of a complaint or provide two days of service as compensation. OnlineKhabar says the two-hour commitment applies only to packages of 200 Mbps or above; complaints registered after 4 p.m. are timed from 7 a.m. the next day, and rain-delayed repairs resume when rain stops. The company also described access to WorldLink WiFi outside the home and a separate Time Back compensation arrangement for widespread outages. These are company commitments reported by media; formal terms and actual performance remain to be verified. The reports disclose no network-equipment procurement or supplier.",
+                "opportunity": "研判：这是ISP围绕服务响应和客户体验的竞争动作。应取得WorldLink正式条款，核实适用套餐、计时规则、补偿领取方式和企业客户是否适用，并跟踪可验证的维修时效与投诉数据，对照其他运营商服务条款。承诺不等同于实际SLA达成，也不能据此推断新增设备订单、供应商参与或中标。",
+                "opportunityEn": "Analysis: this is an ISP service and customer-experience competitive move. Obtain WorldLink's formal terms to verify eligible packages, timing, compensation claims and enterprise eligibility, and track verifiable repair-time and complaint data against other providers' terms. The promise does not demonstrate actual SLA attainment, a new equipment order, vendor participation or an award.",
+                "links": [
+                  {
+                    "label": "NepaliTelecom：WorldLink公布服务承诺（11月29日）",
+                    "labelEn": "NepaliTelecom: WorldLink service commitments (29 November)",
+                    "url": "https://www.nepalitelecom.com/2026/11/worldlink-launches-dhukkako-connection-campaign-with-2-hour-internet-repair-commitment.html"
+                  },
+                  {
+                    "label": "OnlineKhabar：套餐和报修时段限制（11月29日）",
+                    "labelEn": "OnlineKhabar: package and complaint-hour conditions (29 November)",
+                    "url": "https://www.onlinekhabar.com/2026/11/2067198/worldlinks-dhukkoko-connection-campaign-free-internet-for-2-days-if-problem-is-not-resolved"
+                  },
+                  {
+                    "label": "Kantipur：WorldLink服务承诺（11月28日）",
+                    "labelEn": "Kantipur: WorldLink service commitments (28 November)",
+                    "url": "https://ekantipur.com/market/2026/11/28/worldlinks-dhukkko-connection-campaign-40-36.html"
+                  }
+                ]
+              }
+            ],
+            "displayCategory": "宽带与数字服务",
+            "displayCategoryEn": "Broadband & digital services"
+          },
+          {
+            "category": "ICT 竞争对手最新动态",
+            "categoryEn": "ICT equipment vendors and competitors",
+            "items": [
+              {
+                "id": "np-ntc-billing-bidders-reported-20261207",
+                "date": "2026-12-07",
+                "title": "媒体：Nepal Telecom计费系统招标收到亚信与浩鲸申请",
+                "titleEn": "Media: AsiaInfo and Whale Cloud apply for Nepal Telecom billing tender",
+                "badge": "媒体报道投标人 · 非中标结果",
+                "badgeEn": "Reported applicants · not an award",
+                "text": "Bizmandu于12月7日和Technology Khabar于12月8日报道，Nepal Telecom融合实时计费及客户支持系统招标收到两家中国企业AsiaInfo（亚信）和Whale Cloud（浩鲸）的申请。官方延期公告对应标号NDCL/CTO/ICB/02/083-84，并列出12月7日中午为投标截止时间；公告本身没有列出申请者。NepaliTelecom于12月8日报道估算采购额约35亿尼泊尔卢比，该金额为媒体估计而非已签合同金额。投标主体完整法定名称、正式开标名单、资格审查、评标结果及授标状态尚待官方文件核实；不能把申请视为合格、中标或签约，也不能据此确认硬件制造商。",
+                "textEn": "Bizmandu on 7 December and Technology Khabar on 8 December reported that Nepal Telecom received applications from China-based AsiaInfo and Whale Cloud for its convergent real-time billing and customer-support system. Nepal Telecom’s official extension notice identifies tender NDCL/CTO/ICB/02/083-84 and sets the submission deadline at noon on 7 December; the notice itself does not list applicants. NepaliTelecom reported an estimated procurement value of about NPR 3.5 billion on 8 December; this is a media estimate, not a signed contract price. The full legal identities, official opening list, qualification, evaluation and award status remain to be verified against official records. An application is not proof of qualification, award, contract execution or a hardware manufacturer.",
+                "opportunity": "客户及阶段：Nepal Telecom计费与客户支持系统进入投标截止后的核验阶段，已公开的亚信和浩鲸名称均是媒体报道而非官方开标名单。跟踪原始开标记录、投标资格和技术评审、授标及合同公告；核对系统范围、数据迁移、接口与运维要求。投标金额、最终入围名单、设备制造商和中标结果尚不确定。 取得官方文件后核对投标法人、联合体或分包关系，并将媒体估算与官方预算分开。",
+                "opportunityEn": "Customer and stage: Nepal Telecom’s billing and customer-support procurement has passed the stated submission deadline; the reported AsiaInfo and Whale Cloud names come from media rather than an official opening list. Track original opening records, bidder qualifications, technical evaluation, award and contract notices; verify system scope, data migration, interfaces and support requirements. Bid prices, final qualified bidders, equipment manufacturers and award remain unknown. Once official records are available, verify bidding legal entities, consortium or subcontracting relationships, and keep the media estimate separate from an official budget.",
+                "links": [
+                  {
+                    "label": "Nepal Telecom：招标延期公告",
+                    "labelEn": "Nepal Telecom: tender deadline extension",
+                    "url": "https://cms.ntc.net.np/storage/media/i0OCpWZ9z7Pg50OznKy2hf3sSKZzCyMQTWhrvUwq.pdf"
+                  },
+                  {
+                    "label": "Bizmandu：两家企业申请报道（12月7日）",
+                    "labelEn": "Bizmandu: reported applications by two firms (7 December)",
+                    "url": "https://bizmandu.com/content/20261207153957.html"
+                  },
+                  {
+                    "label": "Technology Khabar：申请企业报道（12月8日）",
+                    "labelEn": "Technology Khabar: reported applicants (8 December)",
+                    "url": "https://www.technologykhabar.com/2026/12/08/262605/"
+                  },
+                  {
+                    "label": "NepaliTelecom：项目估值与申请进展（12月8日）",
+                    "labelEn": "NepaliTelecom: reported estimate and applications (8 December)",
+                    "url": "https://www.nepalitelecom.com/2026/12/nepal-telecoms-new-billing-system-2026-contract-attracts-two-applicants.html"
+                  }
+                ]
+              }
+            ],
+            "displayCategory": "竞争格局与设备商动态",
+            "displayCategoryEn": "Competition & equipment vendors"
+          },
+          {
+            "category": "运营商在集团侧相关信息",
+            "categoryEn": "Operator group developments",
+            "items": [],
+            "displayCategory": "运营商集团战略",
+            "displayCategoryEn": "Operator group strategy"
+          },
+          {
+            "category": "外部关系与地缘政治",
+            "categoryEn": "External relations and geopolitics",
+            "items": [],
+            "displayCategory": "对外关系与市场影响",
+            "displayCategoryEn": "External relations & market impact"
+          },
+          {
+            "category": "本国主流媒体对华为的报道与评价",
+            "categoryEn": "Huawei media coverage",
+            "items": [],
+            "displayCategory": "华为在尼泊尔",
+            "displayCategoryEn": "Huawei in Nepal"
+          },
+          {
+            "category": "本国财团投资动态",
+            "categoryEn": "Consortium investment",
+            "items": [
+              {
+                "id": "np-investment-legal-reform-minister-20261129",
+                "date": "2026-11-29",
+                "title": "总统颁布部分投资与采购条例，具体条文待核",
+                "titleEn": "President issues some investment and procurement ordinances; detailed provisions require verification",
+                "badge": "总统府已公告颁布 · 具体条款待核",
+                "badgeEn": "Issuance announced by President’s Office · detailed provisions unverified",
+                "text": "总统府12月8日公告，总统根据内阁建议颁布五项条例，其中包括为便利投资及基础设施发展而修订善治、公共采购和投资相关法律的条例；另有劳动与海外就业、社会保障、药品、建筑材料方面的四项条例。12月9日《加德满都邮报》引述总统府发言人称，总统当天另颁布国家企业便利条例和修订财政相关法律的条例。此前11月29日外长称政府正研究改善投资环境的法律与监管调整，12月5日内阁提出颁布建议。关于信息技术服务对外付款，《加德满都邮报》12月8日曾报道拟议放宽规定限额内的逐笔央行批准；截至本次复核，尚未取得完整颁布文本及相关实施细则，无法确认这一拟议条款是否纳入、其额度和生效安排。不能把所有拟议措施一概视为已生效。",
+                "textEn": "On 8 December the President’s Office announced that the President had issued five ordinances on the Cabinet’s recommendation. These include an ordinance amending laws on good governance, public procurement and investment for investment facilitation and infrastructure development, as well as four ordinances concerning labour and foreign employment, social security, drugs and construction materials. On 9 December The Kathmandu Post quoted the President’s Office spokesperson saying the President had issued two more ordinances on national enterprise facilitation and financial laws. Earlier, the foreign minister said on 29 November that the government was studying legal and regulatory changes for investment, and the Cabinet recommended ordinances on 5 December. On 8 December The Kathmandu Post had described a proposed change to case-by-case central-bank approval for foreign payments for IT services within a prescribed limit. The complete issued texts and relevant implementation rules have not been obtained in this review: whether that particular proposal was adopted, its limit and commencement remain unverified. Issuance of some ordinances does not establish that every proposed measure is in force.",
+                "opportunity": "研判：部分条例已颁布，但具体适用范围、政府公报版本与实施时间需逐条核对，不能直接推断ICT审批已简化或项目已获批。获取正式条文及尼泊尔央行细则，核实IT服务对外付款的适用主体、限额与程序；跟踪公共采购条款以及后续项目和招标，勿把政策变化等同设备订单。",
+                "opportunityEn": "Analysis: some ordinances have been issued, but scope, gazette texts and commencement must be verified provision by provision; simplified ICT approvals or project awards cannot be inferred. Obtain the official text and Nepal Rastra Bank implementation rules to check the entities, limit and process for IT-service foreign payments. Follow the procurement provisions and any subsequent project tenders without treating a policy change as an equipment order.",
+                "links": [
+                  {
+                    "label": "OnlineKhabar：外长谈投资法律改革（11月29日）",
+                    "labelEn": "OnlineKhabar: foreign minister on investment-law reform (29 November)",
+                    "url": "https://english.onlinekhabar.com/govt-focused-on-legal-reforms-to-create-investment-friendly-environment-minister-khanal.html"
+                  },
+                  {
+                    "label": "Radio Nepal：总理办公室前期政策进展报道（11月28日，回顾截至11月27日）",
+                    "labelEn": "Radio Nepal: earlier PMO policy progress (28 November report, covering through 27 November)",
+                    "url": "https://radionepalonline.com/en/2026/11/28/439345.html"
+                  },
+                  {
+                    "label": "People’s Review：内阁建议总统颁布投资及基建相关条例（12月5日）",
+                    "labelEn": "People’s Review: Cabinet recommends investment and infrastructure ordinance (5 December)",
+                    "url": "https://peoplesreview.com.np/2026/12/05/cabinet-meetings-five-decisions/"
+                  },
+                  {
+                    "label": "Kathmandu Post：条例提案及总统府审阅（12月8日）",
+                    "labelEn": "Kathmandu Post: ordinance proposals and presidential review (8 December)",
+                    "url": "https://kathmandupost.com/national/2026/12/08/more-than-half-a-dozen-ordinances-propose-changes-to-31-laws"
+                  },
+                  {
+                    "label": "总统府：颁布五项条例公告（12月8日）",
+                    "labelEn": "President’s Office: announcement of five issued ordinances (8 December)",
+                    "url": "https://president.gov.np/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A5%87%E0%A4%B6%E0%A4%B9%E0%A4%B0%E0%A5%82-%E0%A4%9C%E0%A4%BE%E0%A4%B0%E0%A5%80-5/"
+                  },
+                  {
+                    "label": "Kathmandu Post：总统另颁布两项条例（12月9日）",
+                    "labelEn": "Kathmandu Post: President issues two further ordinances (9 December)",
+                    "url": "https://kathmandupost.com/national/2026/12/09/president-issues-two-more-ordinances-as-infrastructure-summit-opens"
+                  }
+                ]
+              }
+            ],
+            "displayCategory": "投资与产业资本",
+            "displayCategoryEn": "Investment & industry capital"
+          },
+          {
+            "category": "社交媒体新闻追踪",
+            "categoryEn": "Important social-media updates",
+            "items": [],
+            "displayCategory": "社媒传播追踪",
+            "displayCategoryEn": "Social coverage"
+          }
+        ]
+      }
+    },
+    "stats": {
+      "news": 17,
+      "opportunities": 17,
+      "telegram": 0,
+      "countryCounts": {
+        "np": 17
+      }
+    },
+    "current": false
+  },
+  {
     "issue": "W47-48",
     "generated": "2026-11-27",
     "windowStart": "2026-11-14",
