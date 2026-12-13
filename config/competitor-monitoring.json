@@ -12,15 +12,13 @@
       "sourceIds": [
         "np-whale-cloud"
       ],
-      "relatedEventIds": [
-        "np-ntc-billing-bidders-reported-20261207"
-      ],
-      "status": "媒体称参与投标 · 主体及资格待核，非授标",
-      "statusEn": "Reported applicant · legal identity and qualification unverified; not an award",
+      "relatedEventIds": [],
+      "status": "上期媒体线索 · 主体及资格待核，非授标",
+      "statusEn": "Previous-period media lead · identity and qualification unverified; not an award",
       "scope": "运营商业务与网络平台、云服务",
       "scopeEn": "Operator business/network platforms and cloud services",
-      "summary": "媒体称其申请Nepal Telecom计费系统招标；官方开标名单、完整法人名称及资格尚未核实，不能视为中标或签约。",
-      "summaryEn": "Media report an application for Nepal Telecom’s billing tender. The official opening list, full legal identity and qualification remain unverified; this is not an award or signed contract.",
+      "summary": "12月7日媒体称其申请Nepal Telecom计费系统招标，属上期历史观察；官方开标名单、完整法人名称及资格尚未核实，不能视为中标或签约。",
+      "summaryEn": "A 7 December media report said it applied for Nepal Telecom’s billing tender; this is a previous-period observation. The official opening list, full legal identity and qualification remain unverified; this is not an award or signed contract.",
       "action": "跟踪官方开标名单、资格及评标结果、授标与合同公告，并核实投标法人。",
       "actionEn": "Track the official opening list, qualifications, evaluation, award and contract notices, and verify the bidding legal entity.",
       "evidenceUrl": "https://bizmandu.com/content/20261207153957.html"
@@ -33,15 +31,13 @@
       "sourceIds": [
         "np-asiainfo"
       ],
-      "relatedEventIds": [
-        "np-ntc-billing-bidders-reported-20261207"
-      ],
-      "status": "媒体称参与投标 · 主体及资格待核，非授标",
-      "statusEn": "Reported applicant · legal identity and qualification unverified; not an award",
+      "relatedEventIds": [],
+      "status": "上期媒体线索 · 主体及资格待核，非授标",
+      "statusEn": "Previous-period media lead · identity and qualification unverified; not an award",
       "scope": "BSS/OSS、CRM、计费与网络管理",
       "scopeEn": "BSS/OSS, CRM, billing and network management",
-      "summary": "媒体称其申请Nepal Telecom计费系统招标；官方开标名单、完整法人名称及资格尚未核实，不能视为中标或签约。",
-      "summaryEn": "Media report an application for Nepal Telecom’s billing tender. The official opening list, full legal identity and qualification remain unverified; this is not an award or signed contract.",
+      "summary": "12月7日媒体称其申请Nepal Telecom计费系统招标，属上期历史观察；官方开标名单、完整法人名称及资格尚未核实，不能视为中标或签约。",
+      "summaryEn": "A 7 December media report said it applied for Nepal Telecom’s billing tender; this is a previous-period observation. The official opening list, full legal identity and qualification remain unverified; this is not an award or signed contract.",
       "action": "跟踪官方开标名单、资格及评标结果、授标与合同公告，并核实投标法人。",
       "actionEn": "Track the official opening list, qualifications, evaluation, award and contract notices, and verify the bidding legal entity.",
       "evidenceUrl": "https://bizmandu.com/content/20261207153957.html"
@@ -93,8 +89,8 @@
         "np-ncell"
       ],
       "relatedEventIds": [],
-      "status": "上期已核验 · 非本期新项目",
-      "statusEn": "Verified in the previous issue · not a new award",
+      "status": "历史已核验 · 非本期新项目",
+      "statusEn": "Historically verified · not a new award this period",
       "scope": "卫星连接与应急回传",
       "scopeEn": "Satellite access and emergency backhaul",
       "summary": "Ncell 官方公告确认采用 Eutelsat 低轨卫星方案，为灾区提供本地 Wi-Fi 连接。",
@@ -112,8 +108,8 @@
         "np-worldlink"
       ],
       "relatedEventIds": [],
-      "status": "9月29日新增媒体线索 · 非中标确认",
-      "statusEn": "29 September media lead · not an award",
+      "status": "9月29日历史媒体线索 · 非中标确认",
+      "statusEn": "Historical 29 September media lead · not an award",
       "scope": "电力通信与SCADA；历史光传输及接入",
       "scopeEn": "Utility communications and SCADA; historical optical/access footprint",
       "summary": "NepalKhabar 9月29日报道NEA数字通信与SCADA项目进度和技术路线争议，并提及Nokia。涉及厂商影响的说法尚无官方文件或独立证据佐证，不作为事实采纳；这不是新中标，也不计入已复核新闻总数。WorldLink旧机构介绍仍仅作历史背景。",

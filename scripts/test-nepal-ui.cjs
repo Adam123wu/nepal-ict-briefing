@@ -74,10 +74,10 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('.competitor-card').count(),competitorHasNews?11:0,'The competitor section should open by default when it has news');
  if(competitorHasNews){
   assert.equal(await page.locator(`[data-issue="${portal.report.issue}"] .accordion-trigger`).filter({hasText:'竞争对手情报'}).getAttribute('aria-expanded'),'true');
-  await page.locator('.accordion-trigger').filter({hasText:'竞争对手情报'}).click();
+  await page.locator(`[data-issue="${portal.report.issue}"] .accordion-trigger`).filter({hasText:'竞争对手情报'}).click();
   assert.equal(await page.locator('.competitor-card').count(),0,'The competitor section can be collapsed');
  }
- await page.locator('.accordion-trigger').filter({hasText:'竞争对手情报'}).click();
+ await page.locator(`[data-issue="${portal.report.issue}"] .accordion-trigger`).filter({hasText:'竞争对手情报'}).click();
  for(const title of ['运营商集团战略','华为在尼泊尔']) assert(!(await page.locator(`[data-issue="${portal.report.issue}"] .accordion`).innerText()).includes(title));
  const external=sections.find(section=>section.category==='外部关系与地缘政治');
  assert.equal((await page.locator(`[data-issue="${portal.report.issue}"] .accordion`).innerText()).includes('对外关系与市场影响'),external.items.length>0,'External-relations heading must reflect current-period content rather than a fixed placeholder');

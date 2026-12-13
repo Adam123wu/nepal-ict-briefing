@@ -29,7 +29,7 @@ export async function syncNepal(){
  // Keep the immutable snapshot on disk, but show that issue only once.
  const visibleHistory=history.filter(issue=>issue.issue!==report.issue&&!(issue.windowStart===report.windowStart&&issue.windowEnd===report.windowEnd));
  const items=report.countries.np.sections.flatMap(s=>s.items);
- report.stats={news:items.length,opportunities:items.filter(i=>i.opportunity).length,telegram:feed.items.length,countryCounts:{np:items.length}};
+ report.stats={news:items.length,opportunities:items.filter(i=>i.opportunity&&i.isCommercialOpportunity!==false).length,telegram:feed.items.length,countryCounts:{np:items.length}};
  await fs.mkdir('data',{recursive:true});
  const collected=await read('config/nepal-source-candidates.json');
  await save('data/refresh-status.json',{generatedAt:collected.generatedAt,candidateCount:collected.candidates.length,failedSources:sources.filter(s=>s.scanError).length});
