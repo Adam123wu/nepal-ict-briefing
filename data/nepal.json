@@ -50,13 +50,19 @@
     "period": "2026年12月12日—12月25日 · 尼泊尔独立版",
     "periodEn": "12–25 December 2026 · Nepal edition",
     "sourceFile": "nepal-w51-52.html",
-    "status": "12月13日复核：通信部长就拟议新闻委员会条例及媒体立法发表看法；条例状态仍待官方文件核实。",
-    "statusEn": "13 December review: the communications minister commented on the proposed Press Council ordinance and media legislation; the ordinance’s status requires official verification.",
+    "status": "12月13日复核：内政部长谈综合紧急热线，财长提出三年基建支出规划；采购与实施细节待核。",
+    "statusEn": "13 December review: the home minister discussed an integrated emergency helpline and the finance minister outlined three-year infrastructure spending plans; procurement and implementation details require verification.",
     "summary": [
-      "通信部长12月12日表示，拟议新闻委员会条例及媒体立法不会限制新闻自由；条例据报道仍在总统办公室研究，尚未核实生效。"
+      "内政部长称拟将100号码发展为综合紧急热线，软硬件采购准备完成；正式招标、预算和供应商待核。",
+      "财长提出统筹三年基建支出规划；媒体对合同金额报道不一致，具体项目及实施细节待核。",
+      "通信部长12月12日表示，拟议新闻委员会条例及媒体立法不会限制新闻自由；条例据报道仍在总统办公室研究，尚未核实生效。",
+      "媒体称国家警戒中心调查基础设施部合同授予投诉，约60部员工手机被收取检查；调查结论和涉事合同尚未披露。"
     ],
     "summaryEn": [
-      "On 12 December, the communications minister said the proposed Press Council ordinance and media legislation would not restrict press freedom; the ordinance reportedly remains under presidential review and its entry into force is not verified."
+      "The home minister says procurement preparations are complete for an integrated emergency helpline based on 100; tender, budget and suppliers remain unverified.",
+      "The finance minister outlined a three-year infrastructure spending approach; reported contract amounts differ and projects and implementation details remain unverified.",
+      "On 12 December, the communications minister said the proposed Press Council ordinance and media legislation would not restrict press freedom; the ordinance reportedly remains under presidential review and its entry into force is not verified.",
+      "Media report a National Vigilance Centre inquiry into infrastructure-ministry contract awards; about 60 staff phones were collected for examination, with contracts and findings undisclosed."
     ],
     "countries": {
       "np": {
@@ -83,7 +89,7 @@
                 "badge": "部长表态 · 条例状态待核",
                 "badgeEn": "Ministerial remarks · ordinance status unverified",
                 "text": "Ratopati报道，通信部长Bikram Timilsina于12月12日在尼泊尔经济记者协会年会上表示，拟议新闻委员会条例及正在准备的大众传媒立法不会限制新闻自由和表达自由；他称相关条例已提交总统办公室超过一个月，仍在研究。国际记者联合会（IFJ）此前于11月18日对拟议修订缺乏磋商以及可能扩大新闻委员会权力表示关切；该组织的观点与部长表态均为各自立场。此次报道未提供条例正式签发或生效文件，不能认定相关规定已经生效。",
-                "textEn": "Ratopati reported that Communications Minister Bikram Timilsina told the Nepal Economic Journalists Association’ annual meeting on 12 December that the proposed Press Council ordinance and media legislation under preparation would not restrict press or expression freedoms. He said the ordinance had been before the President’s Office for more than a month and remained under review. On 18 November, the International Federation of Journalists (IFJ) had raised concerns about lack of consultation and the proposed expansion of Press Council powers. These are the minister’s and the federation’s respective positions. The reporting does not provide official issuance or commencement documents, so the provisions cannot be treated as effective.",
+                "textEn": "Ratopati reported that Communications Minister Bikram Timilsina told the Nepal Economic Journalists Association’s annual meeting on 12 December that the proposed Press Council ordinance and media legislation under preparation would not restrict press or expression freedoms. He said the ordinance had been before the President’s Office for more than a month and remained under review. On 18 November, the International Federation of Journalists (IFJ) had raised concerns about lack of consultation and the proposed expansion of Press Council powers. These are the minister’s and the federation’s respective positions. The reporting does not provide official issuance or commencement documents, so the provisions cannot be treated as effective.",
                 "opportunity": "研判：数字媒体治理的适用范围和权力边界仍需以正式文本为准。跟踪总统办公室、公报和议会公开文件，核实是否签发、生效时间及适用对象，并关注媒体机构与记者组织的后续意见；这项表态不构成新采购或设备订单。 若最终条例扩大监管范围，受影响的媒体机构可能需要审查内容治理流程；具体义务以正式文本为准，尚无客户项目或采购依据。",
                 "opportunityEn": "Analysis: the scope and powers of digital-media governance depend on the final official text. Follow the President’s Office, Gazette and parliamentary records for issuance, commencement and applicability, as well as subsequent input from media and journalists’ groups. The remarks do not establish a new procurement or equipment order. If the final ordinance expands oversight, affected media organizations may need to review content-governance processes; obligations depend on the official text, and no customer project or procurement is established.",
                 "links": [
@@ -107,14 +113,91 @@
           {
             "category": "本国头部客户的新机会点",
             "categoryEn": "Key-account opportunities",
-            "items": [],
+            "items": [
+              {
+                "id": "np-integrated-emergency-helpline-minister-20261212",
+                "date": "2026-12-12",
+                "title": "内政部长称拟升级 100 紧急热线，软硬件采购准备完成",
+                "titleEn": "Home minister says integrated emergency helpline procurement preparations are complete",
+                "badge": "部长社媒表态经媒体报道 · 未证实招标或上线",
+                "badgeEn": "Ministerial social-media statement reported by media · tender and launch unverified",
+                "text": "TechPana 12月13日报道，内政部长 Sudhan Gurung 12月12日晚通过社交媒体表示，政府拟将现有警务紧急号码100发展为整合各类紧急服务的热线，并称所需软硬件采购准备已经完成。Sajhapath亦报道了同一表态，不能视为对采购执行情况的独立证明。TechPana指出，整合警方、消防和救护号码的构想早在2024年已有工作组报告，但当时未实施。本次未取得部长原帖或政府采购文件；预算、范围、招标编号、供应商与上线时间均未核实。",
+                "textEn": "TechPana reported on 13 December that Home Minister Sudhan Gurung said on social media on the evening of 12 December that the government intends to develop police emergency number 100 into an integrated helpline for emergency services, and that preparations to procure the required software and hardware are complete. Sajhapath also reported the same statement; this does not independently establish that procurement has been executed. TechPana says a task force had proposed integrating police, fire and ambulance numbers in 2024, but the plan was not implemented then. This review did not obtain the minister’s original post or official procurement documents. The budget, scope, tender number, suppliers and launch date remain unverified.",
+                "opportunity": "客户与阶段：内政部及警方可能涉及紧急呼叫系统的规划，现有依据仅是媒体转述的部长表态，并非正式招标或授标。关注内政部、警方及公共采购机构公告，核对项目业主、需求范围、预算、采购方式、进度及既有系统接口；在正式文件披露前，不能推定合同、厂商参与或采购金额。",
+                "opportunityEn": "Customer and stage: the Home Ministry and police may be involved in emergency-call system planning, but the current evidence is a media report of the minister’s statement, not a tender or award. Monitor ministry, police and public procurement notices for the project owner, scope, budget, procurement method, timetable and any existing-system interfaces. Do not infer a contract, vendor participation or amount before official documents are available.",
+                "links": [
+                  {
+                    "label": "TechPana：部长谈紧急热线整合（12月13日）",
+                    "labelEn": "TechPana: minister on emergency-helpline integration (13 December)",
+                    "url": "https://techpana.com/en/government-merge-emergency-services-one-number/"
+                  },
+                  {
+                    "label": "Sajhapath：内政部长社媒表态报道（12月13日）",
+                    "labelEn": "Sajhapath: report of home minister’s social-media statement (13 December)",
+                    "url": "https://www.sajhapath.com/2026/12/131209/"
+                  }
+                ],
+                "isCommercialOpportunity": false
+              }
+            ],
             "displayCategory": "重点客户与商机",
             "displayCategoryEn": "Key accounts & opportunities"
           },
           {
             "category": "本国政治与大选进展及内幕",
             "categoryEn": "Politics and elections",
-            "items": [],
+            "items": [
+              {
+                "id": "np-infrastructure-contract-investigation-20261213",
+                "date": "2026-12-13",
+                "title": "媒体：基础设施部合同授予受调查，监察中心请求警方技术协助",
+                "titleEn": "Media: contract-award investigation at infrastructure ministry prompts police technical assistance",
+                "badge": "媒体引述官员 · 调查中",
+                "badgeEn": "Media citing officials · investigation underway",
+                "text": "《加德满都邮报》12月13日报道，国家警戒中心（National Vigilance Centre）在接到有关合同授予涉嫌违规的投诉后展开调查，并请求警方协助检查材料。报道引述政府消息人士称，至少60名基础设施发展部员工涉及调查，警方收取约60部手机供检查；警方人士表示，其工作是按警戒中心要求提供技术协助。报道未披露具体合同、涉事项目或调查结论；调查和投诉不等于犯罪事实成立、起诉或定罪。",
+                "textEn": "The Kathmandu Post reported on 13 December that the National Vigilance Centre opened an investigation following a complaint alleging irregularities in contract awards and requested police assistance to examine material. Citing a government source, the report said at least 60 Ministry of Infrastructure Development employees were under investigation and police collected about 60 phones for examination. Police officials described their role as technical assistance requested by the centre. The report does not identify the contracts, affected projects or investigative findings; a complaint or investigation does not establish wrongdoing, charges or a conviction.",
+                "opportunity": "研判：调查可能影响相关合同的审查和推进节奏，但报道未说明哪些合同受影响，不能推定项目暂停或某家企业违规。跟踪警戒中心及采购方的正式结论、具体项目和后续采购公告；目前没有证据表明涉及 ICT 招标或设备订单。",
+                "opportunityEn": "Analysis: the investigation could affect scrutiny and progress of relevant contracts, but the report does not identify which contracts are affected, and neither project suspension nor wrongdoing by a company can be inferred. Monitor formal findings by the centre and procuring agencies, identified projects and subsequent procurement notices. No ICT tender or equipment order is established.",
+                "isCommercialOpportunity": false,
+                "links": [
+                  {
+                    "label": "Kathmandu Post：基础设施部合同授予调查报道（12月13日）",
+                    "labelEn": "Kathmandu Post: infrastructure-ministry contract-award investigation (13 December)",
+                    "url": "https://kathmandupost.com/national/2026/12/13/police-seize-phones-of-60-infrastructure-ministry-employees"
+                  }
+                ]
+              },
+              {
+                "id": "np-finance-infrastructure-three-year-planning-20261213",
+                "date": "2026-12-13",
+                "title": "财长提出按三年框架规划基建支出，合同金额报道不一",
+                "titleEn": "Finance minister outlines three-year infrastructure spending approach; reported contract amounts differ",
+                "badge": "部长公开表态 · 实施细节待核",
+                "badgeEn": "Ministerial remarks · implementation details unverified",
+                "text": "New Business Age及B360报道，财政部长 Swarnim Wagle 于12月13日在达纳洪地区 Devghat 的讨论会上表示，政府正考虑按中期支出框架统筹三年支出，以改善基建项目的资金安排与执行。他还谈到为启动基建合同作准备；不同媒体对相关金额的报道不一致，本简报暂不采用具体数值。报道未列明项目清单、预算文件或具体ICT采购，部长表态不等于合同已经签署或项目已经获批。",
+                "textEn": "New Business Age and B360 reported that Finance Minister Swarnim Wagle said at a discussion in Devghat, Tanahun, on 13 December that the government is considering planning three years of expenditure under the Medium-Term Expenditure Framework to improve financing and execution of infrastructure projects. He also discussed preparations to initiate infrastructure contracts; media reports differ on the amount, so this briefing does not use a figure. The reports do not provide a project list, budget document or specific ICT procurement. The remarks do not establish signed contracts or approved projects.",
+                "opportunity": "研判：更长周期的资金规划若落实，可能影响公共项目的预算可预期性，但现阶段不能推断新增ICT需求或确定项目机会。跟踪财政部正式中期支出框架、预算批复和采购公告，核实项目名单、金额与实施时间，并分别确认合同是否签署。",
+                "opportunityEn": "Analysis: if implemented, longer-horizon expenditure planning could affect funding predictability for public projects, but it does not establish additional ICT demand or a specific opportunity. Follow the Finance Ministry’s formal medium-term expenditure framework, budget approvals and procurement notices to verify project lists, amounts and implementation dates, and separately confirm whether contracts are signed.",
+                "isCommercialOpportunity": false,
+                "links": [
+                  {
+                    "label": "New Business Age：财长谈基建支出规划（12月13日）",
+                    "labelEn": "New Business Age: finance minister on infrastructure spending plans (13 December)",
+                    "url": "https://www.newbusinessage.com/news/50997/government-plans-new-approach-to-infrastructure-spending--finance-minister/"
+                  },
+                  {
+                    "label": "B360：财长谈三年预算规划（12月13日）",
+                    "labelEn": "B360: finance minister on three-year budget planning (13 December)",
+                    "url": "https://www.b360nepal.com/detail/30893/govt-will-adopt-new-approach-to-accelerate-infrastructure-development-finance-minister"
+                  },
+                  {
+                    "label": "OnlineKhabar / RSS：同一讲话的另一金额报道（12月13日）",
+                    "labelEn": "OnlineKhabar / RSS: different amount reported for the same remarks (13 December)",
+                    "url": "https://english.onlinekhabar.com/govt-plans-to-mobilise-3-years-budget-at-once-for-infrastructure-development-finance-minister.html"
+                  }
+                ]
+              }
+            ],
             "displayCategory": "国家政策与外交人事要闻",
             "displayCategoryEn": "National policy & diplomatic appointments"
           },
@@ -171,11 +254,11 @@
       }
     },
     "stats": {
-      "news": 1,
+      "news": 4,
       "opportunities": 0,
       "telegram": 0,
       "countryCounts": {
-        "np": 1
+        "np": 4
       }
     }
   },
@@ -188,13 +271,19 @@
       "period": "2026年12月12日—12月25日 · 尼泊尔独立版",
       "periodEn": "12–25 December 2026 · Nepal edition",
       "sourceFile": "nepal-w51-52.html",
-      "status": "12月13日复核：通信部长就拟议新闻委员会条例及媒体立法发表看法；条例状态仍待官方文件核实。",
-      "statusEn": "13 December review: the communications minister commented on the proposed Press Council ordinance and media legislation; the ordinance’s status requires official verification.",
+      "status": "12月13日复核：内政部长谈综合紧急热线，财长提出三年基建支出规划；采购与实施细节待核。",
+      "statusEn": "13 December review: the home minister discussed an integrated emergency helpline and the finance minister outlined three-year infrastructure spending plans; procurement and implementation details require verification.",
       "summary": [
-        "通信部长12月12日表示，拟议新闻委员会条例及媒体立法不会限制新闻自由；条例据报道仍在总统办公室研究，尚未核实生效。"
+        "内政部长称拟将100号码发展为综合紧急热线，软硬件采购准备完成；正式招标、预算和供应商待核。",
+        "财长提出统筹三年基建支出规划；媒体对合同金额报道不一致，具体项目及实施细节待核。",
+        "通信部长12月12日表示，拟议新闻委员会条例及媒体立法不会限制新闻自由；条例据报道仍在总统办公室研究，尚未核实生效。",
+        "媒体称国家警戒中心调查基础设施部合同授予投诉，约60部员工手机被收取检查；调查结论和涉事合同尚未披露。"
       ],
       "summaryEn": [
-        "On 12 December, the communications minister said the proposed Press Council ordinance and media legislation would not restrict press freedom; the ordinance reportedly remains under presidential review and its entry into force is not verified."
+        "The home minister says procurement preparations are complete for an integrated emergency helpline based on 100; tender, budget and suppliers remain unverified.",
+        "The finance minister outlined a three-year infrastructure spending approach; reported contract amounts differ and projects and implementation details remain unverified.",
+        "On 12 December, the communications minister said the proposed Press Council ordinance and media legislation would not restrict press freedom; the ordinance reportedly remains under presidential review and its entry into force is not verified.",
+        "Media report a National Vigilance Centre inquiry into infrastructure-ministry contract awards; about 60 staff phones were collected for examination, with contracts and findings undisclosed."
       ],
       "countries": {
         "np": {
@@ -221,7 +310,7 @@
                   "badge": "部长表态 · 条例状态待核",
                   "badgeEn": "Ministerial remarks · ordinance status unverified",
                   "text": "Ratopati报道，通信部长Bikram Timilsina于12月12日在尼泊尔经济记者协会年会上表示，拟议新闻委员会条例及正在准备的大众传媒立法不会限制新闻自由和表达自由；他称相关条例已提交总统办公室超过一个月，仍在研究。国际记者联合会（IFJ）此前于11月18日对拟议修订缺乏磋商以及可能扩大新闻委员会权力表示关切；该组织的观点与部长表态均为各自立场。此次报道未提供条例正式签发或生效文件，不能认定相关规定已经生效。",
-                  "textEn": "Ratopati reported that Communications Minister Bikram Timilsina told the Nepal Economic Journalists Association’ annual meeting on 12 December that the proposed Press Council ordinance and media legislation under preparation would not restrict press or expression freedoms. He said the ordinance had been before the President’s Office for more than a month and remained under review. On 18 November, the International Federation of Journalists (IFJ) had raised concerns about lack of consultation and the proposed expansion of Press Council powers. These are the minister’s and the federation’s respective positions. The reporting does not provide official issuance or commencement documents, so the provisions cannot be treated as effective.",
+                  "textEn": "Ratopati reported that Communications Minister Bikram Timilsina told the Nepal Economic Journalists Association’s annual meeting on 12 December that the proposed Press Council ordinance and media legislation under preparation would not restrict press or expression freedoms. He said the ordinance had been before the President’s Office for more than a month and remained under review. On 18 November, the International Federation of Journalists (IFJ) had raised concerns about lack of consultation and the proposed expansion of Press Council powers. These are the minister’s and the federation’s respective positions. The reporting does not provide official issuance or commencement documents, so the provisions cannot be treated as effective.",
                   "opportunity": "研判：数字媒体治理的适用范围和权力边界仍需以正式文本为准。跟踪总统办公室、公报和议会公开文件，核实是否签发、生效时间及适用对象，并关注媒体机构与记者组织的后续意见；这项表态不构成新采购或设备订单。 若最终条例扩大监管范围，受影响的媒体机构可能需要审查内容治理流程；具体义务以正式文本为准，尚无客户项目或采购依据。",
                   "opportunityEn": "Analysis: the scope and powers of digital-media governance depend on the final official text. Follow the President’s Office, Gazette and parliamentary records for issuance, commencement and applicability, as well as subsequent input from media and journalists’ groups. The remarks do not establish a new procurement or equipment order. If the final ordinance expands oversight, affected media organizations may need to review content-governance processes; obligations depend on the official text, and no customer project or procurement is established.",
                   "links": [
@@ -245,14 +334,91 @@
             {
               "category": "本国头部客户的新机会点",
               "categoryEn": "Key-account opportunities",
-              "items": [],
+              "items": [
+                {
+                  "id": "np-integrated-emergency-helpline-minister-20261212",
+                  "date": "2026-12-12",
+                  "title": "内政部长称拟升级 100 紧急热线，软硬件采购准备完成",
+                  "titleEn": "Home minister says integrated emergency helpline procurement preparations are complete",
+                  "badge": "部长社媒表态经媒体报道 · 未证实招标或上线",
+                  "badgeEn": "Ministerial social-media statement reported by media · tender and launch unverified",
+                  "text": "TechPana 12月13日报道，内政部长 Sudhan Gurung 12月12日晚通过社交媒体表示，政府拟将现有警务紧急号码100发展为整合各类紧急服务的热线，并称所需软硬件采购准备已经完成。Sajhapath亦报道了同一表态，不能视为对采购执行情况的独立证明。TechPana指出，整合警方、消防和救护号码的构想早在2024年已有工作组报告，但当时未实施。本次未取得部长原帖或政府采购文件；预算、范围、招标编号、供应商与上线时间均未核实。",
+                  "textEn": "TechPana reported on 13 December that Home Minister Sudhan Gurung said on social media on the evening of 12 December that the government intends to develop police emergency number 100 into an integrated helpline for emergency services, and that preparations to procure the required software and hardware are complete. Sajhapath also reported the same statement; this does not independently establish that procurement has been executed. TechPana says a task force had proposed integrating police, fire and ambulance numbers in 2024, but the plan was not implemented then. This review did not obtain the minister’s original post or official procurement documents. The budget, scope, tender number, suppliers and launch date remain unverified.",
+                  "opportunity": "客户与阶段：内政部及警方可能涉及紧急呼叫系统的规划，现有依据仅是媒体转述的部长表态，并非正式招标或授标。关注内政部、警方及公共采购机构公告，核对项目业主、需求范围、预算、采购方式、进度及既有系统接口；在正式文件披露前，不能推定合同、厂商参与或采购金额。",
+                  "opportunityEn": "Customer and stage: the Home Ministry and police may be involved in emergency-call system planning, but the current evidence is a media report of the minister’s statement, not a tender or award. Monitor ministry, police and public procurement notices for the project owner, scope, budget, procurement method, timetable and any existing-system interfaces. Do not infer a contract, vendor participation or amount before official documents are available.",
+                  "links": [
+                    {
+                      "label": "TechPana：部长谈紧急热线整合（12月13日）",
+                      "labelEn": "TechPana: minister on emergency-helpline integration (13 December)",
+                      "url": "https://techpana.com/en/government-merge-emergency-services-one-number/"
+                    },
+                    {
+                      "label": "Sajhapath：内政部长社媒表态报道（12月13日）",
+                      "labelEn": "Sajhapath: report of home minister’s social-media statement (13 December)",
+                      "url": "https://www.sajhapath.com/2026/12/131209/"
+                    }
+                  ],
+                  "isCommercialOpportunity": false
+                }
+              ],
               "displayCategory": "重点客户与商机",
               "displayCategoryEn": "Key accounts & opportunities"
             },
             {
               "category": "本国政治与大选进展及内幕",
               "categoryEn": "Politics and elections",
-              "items": [],
+              "items": [
+                {
+                  "id": "np-infrastructure-contract-investigation-20261213",
+                  "date": "2026-12-13",
+                  "title": "媒体：基础设施部合同授予受调查，监察中心请求警方技术协助",
+                  "titleEn": "Media: contract-award investigation at infrastructure ministry prompts police technical assistance",
+                  "badge": "媒体引述官员 · 调查中",
+                  "badgeEn": "Media citing officials · investigation underway",
+                  "text": "《加德满都邮报》12月13日报道，国家警戒中心（National Vigilance Centre）在接到有关合同授予涉嫌违规的投诉后展开调查，并请求警方协助检查材料。报道引述政府消息人士称，至少60名基础设施发展部员工涉及调查，警方收取约60部手机供检查；警方人士表示，其工作是按警戒中心要求提供技术协助。报道未披露具体合同、涉事项目或调查结论；调查和投诉不等于犯罪事实成立、起诉或定罪。",
+                  "textEn": "The Kathmandu Post reported on 13 December that the National Vigilance Centre opened an investigation following a complaint alleging irregularities in contract awards and requested police assistance to examine material. Citing a government source, the report said at least 60 Ministry of Infrastructure Development employees were under investigation and police collected about 60 phones for examination. Police officials described their role as technical assistance requested by the centre. The report does not identify the contracts, affected projects or investigative findings; a complaint or investigation does not establish wrongdoing, charges or a conviction.",
+                  "opportunity": "研判：调查可能影响相关合同的审查和推进节奏，但报道未说明哪些合同受影响，不能推定项目暂停或某家企业违规。跟踪警戒中心及采购方的正式结论、具体项目和后续采购公告；目前没有证据表明涉及 ICT 招标或设备订单。",
+                  "opportunityEn": "Analysis: the investigation could affect scrutiny and progress of relevant contracts, but the report does not identify which contracts are affected, and neither project suspension nor wrongdoing by a company can be inferred. Monitor formal findings by the centre and procuring agencies, identified projects and subsequent procurement notices. No ICT tender or equipment order is established.",
+                  "isCommercialOpportunity": false,
+                  "links": [
+                    {
+                      "label": "Kathmandu Post：基础设施部合同授予调查报道（12月13日）",
+                      "labelEn": "Kathmandu Post: infrastructure-ministry contract-award investigation (13 December)",
+                      "url": "https://kathmandupost.com/national/2026/12/13/police-seize-phones-of-60-infrastructure-ministry-employees"
+                    }
+                  ]
+                },
+                {
+                  "id": "np-finance-infrastructure-three-year-planning-20261213",
+                  "date": "2026-12-13",
+                  "title": "财长提出按三年框架规划基建支出，合同金额报道不一",
+                  "titleEn": "Finance minister outlines three-year infrastructure spending approach; reported contract amounts differ",
+                  "badge": "部长公开表态 · 实施细节待核",
+                  "badgeEn": "Ministerial remarks · implementation details unverified",
+                  "text": "New Business Age及B360报道，财政部长 Swarnim Wagle 于12月13日在达纳洪地区 Devghat 的讨论会上表示，政府正考虑按中期支出框架统筹三年支出，以改善基建项目的资金安排与执行。他还谈到为启动基建合同作准备；不同媒体对相关金额的报道不一致，本简报暂不采用具体数值。报道未列明项目清单、预算文件或具体ICT采购，部长表态不等于合同已经签署或项目已经获批。",
+                  "textEn": "New Business Age and B360 reported that Finance Minister Swarnim Wagle said at a discussion in Devghat, Tanahun, on 13 December that the government is considering planning three years of expenditure under the Medium-Term Expenditure Framework to improve financing and execution of infrastructure projects. He also discussed preparations to initiate infrastructure contracts; media reports differ on the amount, so this briefing does not use a figure. The reports do not provide a project list, budget document or specific ICT procurement. The remarks do not establish signed contracts or approved projects.",
+                  "opportunity": "研判：更长周期的资金规划若落实，可能影响公共项目的预算可预期性，但现阶段不能推断新增ICT需求或确定项目机会。跟踪财政部正式中期支出框架、预算批复和采购公告，核实项目名单、金额与实施时间，并分别确认合同是否签署。",
+                  "opportunityEn": "Analysis: if implemented, longer-horizon expenditure planning could affect funding predictability for public projects, but it does not establish additional ICT demand or a specific opportunity. Follow the Finance Ministry’s formal medium-term expenditure framework, budget approvals and procurement notices to verify project lists, amounts and implementation dates, and separately confirm whether contracts are signed.",
+                  "isCommercialOpportunity": false,
+                  "links": [
+                    {
+                      "label": "New Business Age：财长谈基建支出规划（12月13日）",
+                      "labelEn": "New Business Age: finance minister on infrastructure spending plans (13 December)",
+                      "url": "https://www.newbusinessage.com/news/50997/government-plans-new-approach-to-infrastructure-spending--finance-minister/"
+                    },
+                    {
+                      "label": "B360：财长谈三年预算规划（12月13日）",
+                      "labelEn": "B360: finance minister on three-year budget planning (13 December)",
+                      "url": "https://www.b360nepal.com/detail/30893/govt-will-adopt-new-approach-to-accelerate-infrastructure-development-finance-minister"
+                    },
+                    {
+                      "label": "OnlineKhabar / RSS：同一讲话的另一金额报道（12月13日）",
+                      "labelEn": "OnlineKhabar / RSS: different amount reported for the same remarks (13 December)",
+                      "url": "https://english.onlinekhabar.com/govt-plans-to-mobilise-3-years-budget-at-once-for-infrastructure-development-finance-minister.html"
+                    }
+                  ]
+                }
+              ],
               "displayCategory": "国家政策与外交人事要闻",
               "displayCategoryEn": "National policy & diplomatic appointments"
             },
@@ -309,11 +475,11 @@
         }
       },
       "stats": {
-        "news": 1,
+        "news": 4,
         "opportunities": 0,
         "telegram": 0,
         "countryCounts": {
-          "np": 1
+          "np": 4
         }
       },
       "current": true
@@ -6807,12 +6973,12 @@
     ],
     "status": {
       "version": 1,
-      "lastCheckedAt": "2026-12-12T21:22:24+05:45",
+      "lastCheckedAt": "2026-12-13T20:12:57+05:45",
       "topics": {
         "ntc-realtime-billing-tender": {
           "reportItemId": "np-ntc-crtb-tender-20260923",
           "fingerprint": "913208cbed153a09e73c2c1adce7e714b04a756ec5c43f16cea92070480bbaf4",
-          "lastCheckedAt": "2026-12-12T21:22:24+05:45",
+          "lastCheckedAt": "2026-12-13T20:12:57+05:45",
           "lastChangeAt": "2026-10-20T11:48:26+05:45",
           "evidenceUrls": []
         }
