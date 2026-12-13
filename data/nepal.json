@@ -123,8 +123,8 @@
                 "badgeEn": "Ministerial social-media statement reported by media · tender and launch unverified",
                 "text": "TechPana 12月13日报道，内政部长 Sudhan Gurung 12月12日晚通过社交媒体表示，政府拟将现有警务紧急号码100发展为整合各类紧急服务的热线，并称所需软硬件采购准备已经完成。Sajhapath亦报道了同一表态，不能视为对采购执行情况的独立证明。TechPana指出，整合警方、消防和救护号码的构想早在2024年已有工作组报告，但当时未实施。本次未取得部长原帖或政府采购文件；预算、范围、招标编号、供应商与上线时间均未核实。",
                 "textEn": "TechPana reported on 13 December that Home Minister Sudhan Gurung said on social media on the evening of 12 December that the government intends to develop police emergency number 100 into an integrated helpline for emergency services, and that preparations to procure the required software and hardware are complete. Sajhapath also reported the same statement; this does not independently establish that procurement has been executed. TechPana says a task force had proposed integrating police, fire and ambulance numbers in 2024, but the plan was not implemented then. This review did not obtain the minister’s original post or official procurement documents. The budget, scope, tender number, suppliers and launch date remain unverified.",
-                "opportunity": "客户与阶段：内政部及警方可能涉及紧急呼叫系统的规划，现有依据仅是媒体转述的部长表态，并非正式招标或授标。关注内政部、警方及公共采购机构公告，核对项目业主、需求范围、预算、采购方式、进度及既有系统接口；在正式文件披露前，不能推定合同、厂商参与或采购金额。",
-                "opportunityEn": "Customer and stage: the Home Ministry and police may be involved in emergency-call system planning, but the current evidence is a media report of the minister’s statement, not a tender or award. Monitor ministry, police and public procurement notices for the project owner, scope, budget, procurement method, timetable and any existing-system interfaces. Do not infer a contract, vendor participation or amount before official documents are available.",
+                "opportunity": "客户与阶段：内政部及警方可能涉及紧急呼叫系统的规划，现有依据仅是媒体转述的部长表态，并非正式招标或授标。关注内政部、警方及公共采购机构公告，核对项目业主、需求范围、预算、采购方式、进度及既有系统接口；在正式文件披露前，不能推定合同、厂商参与或采购金额。 若未来启动正式采购，可能涉及呼叫接续、调度及应急通信；具体技术需求仍未披露。",
+                "opportunityEn": "Customer and stage: the Home Ministry and police may be involved in emergency-call system planning, but the current evidence is a media report of the minister’s statement, not a tender or award. Monitor ministry, police and public procurement notices for the project owner, scope, budget, procurement method, timetable and any existing-system interfaces. Do not infer a contract, vendor participation or amount before official documents are available. If formal procurement proceeds, call handling, dispatch and emergency communications may be relevant; actual technical requirements have not been disclosed.",
                 "links": [
                   {
                     "label": "TechPana：部长谈紧急热线整合（12月13日）",
@@ -176,8 +176,8 @@
                 "badgeEn": "Ministerial remarks · implementation details unverified",
                 "text": "New Business Age及B360报道，财政部长 Swarnim Wagle 于12月13日在达纳洪地区 Devghat 的讨论会上表示，政府正考虑按中期支出框架统筹三年支出，以改善基建项目的资金安排与执行。他还谈到为启动基建合同作准备；不同媒体对相关金额的报道不一致，本简报暂不采用具体数值。报道未列明项目清单、预算文件或具体ICT采购，部长表态不等于合同已经签署或项目已经获批。",
                 "textEn": "New Business Age and B360 reported that Finance Minister Swarnim Wagle said at a discussion in Devghat, Tanahun, on 13 December that the government is considering planning three years of expenditure under the Medium-Term Expenditure Framework to improve financing and execution of infrastructure projects. He also discussed preparations to initiate infrastructure contracts; media reports differ on the amount, so this briefing does not use a figure. The reports do not provide a project list, budget document or specific ICT procurement. The remarks do not establish signed contracts or approved projects.",
-                "opportunity": "研判：更长周期的资金规划若落实，可能影响公共项目的预算可预期性，但现阶段不能推断新增ICT需求或确定项目机会。跟踪财政部正式中期支出框架、预算批复和采购公告，核实项目名单、金额与实施时间，并分别确认合同是否签署。",
-                "opportunityEn": "Analysis: if implemented, longer-horizon expenditure planning could affect funding predictability for public projects, but it does not establish additional ICT demand or a specific opportunity. Follow the Finance Ministry’s formal medium-term expenditure framework, budget approvals and procurement notices to verify project lists, amounts and implementation dates, and separately confirm whether contracts are signed.",
+                "opportunity": "研判：更长周期的资金规划若落实，可能影响公共项目的预算可预期性，但现阶段不能推断新增ICT需求或确定项目机会。跟踪财政部正式中期支出框架、预算批复和采购公告，核实项目名单、金额与实施时间，并分别确认合同是否签署。 核对财政预算红皮书及有关部委年度采购计划，确认是否存在 ICT 部分。",
+                "opportunityEn": "Analysis: if implemented, longer-horizon expenditure planning could affect funding predictability for public projects, but it does not establish additional ICT demand or a specific opportunity. Follow the Finance Ministry’s formal medium-term expenditure framework, budget approvals and procurement notices to verify project lists, amounts and implementation dates, and separately confirm whether contracts are signed. Check the budget red book and ministry procurement plans for any ICT components.",
                 "isCommercialOpportunity": false,
                 "links": [
                   {
@@ -344,8 +344,8 @@
                   "badgeEn": "Ministerial social-media statement reported by media · tender and launch unverified",
                   "text": "TechPana 12月13日报道，内政部长 Sudhan Gurung 12月12日晚通过社交媒体表示，政府拟将现有警务紧急号码100发展为整合各类紧急服务的热线，并称所需软硬件采购准备已经完成。Sajhapath亦报道了同一表态，不能视为对采购执行情况的独立证明。TechPana指出，整合警方、消防和救护号码的构想早在2024年已有工作组报告，但当时未实施。本次未取得部长原帖或政府采购文件；预算、范围、招标编号、供应商与上线时间均未核实。",
                   "textEn": "TechPana reported on 13 December that Home Minister Sudhan Gurung said on social media on the evening of 12 December that the government intends to develop police emergency number 100 into an integrated helpline for emergency services, and that preparations to procure the required software and hardware are complete. Sajhapath also reported the same statement; this does not independently establish that procurement has been executed. TechPana says a task force had proposed integrating police, fire and ambulance numbers in 2024, but the plan was not implemented then. This review did not obtain the minister’s original post or official procurement documents. The budget, scope, tender number, suppliers and launch date remain unverified.",
-                  "opportunity": "客户与阶段：内政部及警方可能涉及紧急呼叫系统的规划，现有依据仅是媒体转述的部长表态，并非正式招标或授标。关注内政部、警方及公共采购机构公告，核对项目业主、需求范围、预算、采购方式、进度及既有系统接口；在正式文件披露前，不能推定合同、厂商参与或采购金额。",
-                  "opportunityEn": "Customer and stage: the Home Ministry and police may be involved in emergency-call system planning, but the current evidence is a media report of the minister’s statement, not a tender or award. Monitor ministry, police and public procurement notices for the project owner, scope, budget, procurement method, timetable and any existing-system interfaces. Do not infer a contract, vendor participation or amount before official documents are available.",
+                  "opportunity": "客户与阶段：内政部及警方可能涉及紧急呼叫系统的规划，现有依据仅是媒体转述的部长表态，并非正式招标或授标。关注内政部、警方及公共采购机构公告，核对项目业主、需求范围、预算、采购方式、进度及既有系统接口；在正式文件披露前，不能推定合同、厂商参与或采购金额。 若未来启动正式采购，可能涉及呼叫接续、调度及应急通信；具体技术需求仍未披露。",
+                  "opportunityEn": "Customer and stage: the Home Ministry and police may be involved in emergency-call system planning, but the current evidence is a media report of the minister’s statement, not a tender or award. Monitor ministry, police and public procurement notices for the project owner, scope, budget, procurement method, timetable and any existing-system interfaces. Do not infer a contract, vendor participation or amount before official documents are available. If formal procurement proceeds, call handling, dispatch and emergency communications may be relevant; actual technical requirements have not been disclosed.",
                   "links": [
                     {
                       "label": "TechPana：部长谈紧急热线整合（12月13日）",
@@ -397,8 +397,8 @@
                   "badgeEn": "Ministerial remarks · implementation details unverified",
                   "text": "New Business Age及B360报道，财政部长 Swarnim Wagle 于12月13日在达纳洪地区 Devghat 的讨论会上表示，政府正考虑按中期支出框架统筹三年支出，以改善基建项目的资金安排与执行。他还谈到为启动基建合同作准备；不同媒体对相关金额的报道不一致，本简报暂不采用具体数值。报道未列明项目清单、预算文件或具体ICT采购，部长表态不等于合同已经签署或项目已经获批。",
                   "textEn": "New Business Age and B360 reported that Finance Minister Swarnim Wagle said at a discussion in Devghat, Tanahun, on 13 December that the government is considering planning three years of expenditure under the Medium-Term Expenditure Framework to improve financing and execution of infrastructure projects. He also discussed preparations to initiate infrastructure contracts; media reports differ on the amount, so this briefing does not use a figure. The reports do not provide a project list, budget document or specific ICT procurement. The remarks do not establish signed contracts or approved projects.",
-                  "opportunity": "研判：更长周期的资金规划若落实，可能影响公共项目的预算可预期性，但现阶段不能推断新增ICT需求或确定项目机会。跟踪财政部正式中期支出框架、预算批复和采购公告，核实项目名单、金额与实施时间，并分别确认合同是否签署。",
-                  "opportunityEn": "Analysis: if implemented, longer-horizon expenditure planning could affect funding predictability for public projects, but it does not establish additional ICT demand or a specific opportunity. Follow the Finance Ministry’s formal medium-term expenditure framework, budget approvals and procurement notices to verify project lists, amounts and implementation dates, and separately confirm whether contracts are signed.",
+                  "opportunity": "研判：更长周期的资金规划若落实，可能影响公共项目的预算可预期性，但现阶段不能推断新增ICT需求或确定项目机会。跟踪财政部正式中期支出框架、预算批复和采购公告，核实项目名单、金额与实施时间，并分别确认合同是否签署。 核对财政预算红皮书及有关部委年度采购计划，确认是否存在 ICT 部分。",
+                  "opportunityEn": "Analysis: if implemented, longer-horizon expenditure planning could affect funding predictability for public projects, but it does not establish additional ICT demand or a specific opportunity. Follow the Finance Ministry’s formal medium-term expenditure framework, budget approvals and procurement notices to verify project lists, amounts and implementation dates, and separately confirm whether contracts are signed. Check the budget red book and ministry procurement plans for any ICT components.",
                   "isCommercialOpportunity": false,
                   "links": [
                     {
@@ -6844,15 +6844,15 @@
   },
   "editorial": {
     "lastCodexReviewDate": "2026-12-13",
-    "lastCodexReviewAt": "2026-12-13T05:37:29Z",
-    "lastCodexCommit": "6423534ac4cf4a6c663840efaa3ab94b540a5a72",
-    "lastCandidateGeneratedAt": "2026-12-13T05:31:34.457992+00:00",
+    "lastCodexReviewAt": "2026-12-13T18:43:58Z",
+    "lastCodexCommit": "520715f48f4246d3d69e172cbdb3708fd115335e",
+    "lastCandidateGeneratedAt": "2026-12-13T08:59:48.899079+00:00",
     "lastFallbackDate": "2026-12-13",
     "lastFallbackAt": "2026-12-13T05:32:01.169927+00:00",
     "fallbackStatus": "not-needed",
     "fallbackStatusEn": "Not needed",
-    "note": "已核验新一期部长表态并复核兜底候选；上期已完整归档。",
-    "noteEn": "Reviewed the new-period ministerial remarks and fallback candidates; the previous issue has been preserved.",
+    "note": "已复核延迟采集的候选并更新统一热线、基建规划和合同调查；DeepSeek 草稿经审阅。",
+    "noteEn": "Reviewed the delayed collection and updated the helpline, infrastructure planning and contract investigation; DeepSeek draft reviewed.",
     "lastTargetedReviewDate": "2026-09-30",
     "lastTargetedReviewAt": "2026-09-30T18:10:58Z",
     "targetedReviewScope": "Four requested operator topics: fibre and 4G merged into one NTA release; one attributed Ncell tax disclosure; one prior-period tourism partnership excluded from current counts. Original NTA tables checked; underlying Ncell tax statement remains unavailable. Not an exhaustive daily review."
@@ -6860,11 +6860,11 @@
   "fallback": {
     "status": "clear",
     "statusEn": "Cleared after editorial review",
-    "generatedAt": "2026-12-13T05:37:29Z",
+    "generatedAt": "2026-12-13T18:43:58Z",
     "reviewDate": "2026-12-13",
-    "sourceCandidateGeneratedAt": "2026-12-13T05:31:34.457992+00:00",
-    "note": "候选已逐条核验；无待审候选。",
-    "noteEn": "Candidates reviewed individually; none remain pending.",
+    "sourceCandidateGeneratedAt": "2026-12-13T08:59:48.899079+00:00",
+    "note": "候选已复核；无待审兜底候选。",
+    "noteEn": "Candidates reviewed; no fallback items remain pending.",
     "items": []
   },
   "policyTracker": {
