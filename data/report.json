@@ -1,20 +1,26 @@
 {
   "issue": "W51-52",
-  "generated": "2026-12-13",
+  "generated": "2026-12-15",
   "windowStart": "2026-12-12",
   "windowEnd": "2026-12-25",
   "period": "2026年12月12日—12月25日 · 尼泊尔独立版",
   "periodEn": "12–25 December 2026 · Nepal edition",
   "sourceFile": "nepal-w51-52.html",
-  "status": "12月13日复核：内政部长谈综合紧急热线，财长提出三年基建支出规划；采购与实施细节待核。",
-  "statusEn": "13 December review: the home minister discussed an integrated emergency helpline and the finance minister outlined three-year infrastructure spending plans; procurement and implementation details require verification.",
+  "status": "12月15日复核：Nepal Telecom 光纤终端短缺、ISPAN 资费声明及总统召集众议院会议。",
+  "statusEn": "15 December review: Nepal Telecom fibre terminal shortage, ISPAN tariff statement and a presidential summons of the House.",
   "summary": [
+    "Nepal Telecom 光纤用户终端短缺影响安装；媒体引述历史采购合同，交付状态待核。",
+    "ISPAN 称未集体决定提高网费，提醒运营商遵守已获 NTA 核准的资费。",
+    "总统应议员请求召集众议院于12月23日开会；条例讨论结果未定。",
     "内政部长称拟将100号码发展为综合紧急热线，软硬件采购准备完成；正式招标、预算和供应商待核。",
     "财长提出统筹三年基建支出规划；媒体对合同金额报道不一致，具体项目及实施细节待核。",
     "通信部长12月12日表示，拟议新闻委员会条例及媒体立法不会限制新闻自由；条例据报道仍在总统办公室研究，尚未核实生效。",
     "媒体称国家警戒中心调查基础设施部合同授予投诉，约60部员工手机被收取检查；调查结论和涉事合同尚未披露。"
   ],
   "summaryEn": [
+    "Nepal Telecom fibre terminal shortages affect installations; media report a historical procurement contract and delivery remains unverified.",
+    "ISPAN says it has made no collective decision to increase internet charges and urges providers to use NTA-approved tariffs.",
+    "The President has summoned the House for 23 December after lawmakers’ request; outcomes of any ordinance discussions are unknown.",
     "The home minister says procurement preparations are complete for an integrated emergency helpline based on 100; tender, budget and suppliers remain unverified.",
     "The finance minister outlined a three-year infrastructure spending approach; reported contract amounts differ and projects and implementation details remain unverified.",
     "On 12 December, the communications minister said the proposed Press Council ordinance and media legislation would not restrict press freedom; the ordinance reportedly remains under presidential review and its entry into force is not verified.",
@@ -29,7 +35,43 @@
         {
           "category": "本国运营商最新动态",
           "categoryEn": "Operator developments",
-          "items": [],
+          "items": [
+            {
+              "id": "np-nepal-telecom-fibre-router-shortage-20261214",
+              "date": "2026-12-14",
+              "title": "Nepal Telecom 光纤终端短缺，安装进度受到影响",
+              "titleEn": "Nepal Telecom faces fibre terminal shortage and installation delays",
+              "badge": "媒体引述运营商 · 历史采购待核",
+              "badgeEn": "Media reports citing operator · historical procurement requires verification",
+              "text": "TechPana 于12月14日报道，Nepal Telecom 的低价光纤套餐需求上升，客户因终端路由器库存不足面临安装等待；报道引述运营商官员称，已安排10万台 Wi‑Fi 6 用户终端供应，但实际交付时间和等待客户数量尚未独立核实。报道还引述公司发言人称已与四川天邑康和通信公司签约；此前2026年10月的拟授标公告转载列出同一企业及采购编号 NDCL/CTO/ICB/13/082-83。这是历史采购背景和媒体对合同的转述，尚未取得最终合同或交付文件，不能视为本期新签约、新授标或已完成供货。NepaliTelecom 于12月15日亦报道终端短缺。 TechPana 和招标信息平台还报道，Nepal Telecom 于12月12日就FTTH终端及配件的航空运输征求密封报价；这是物流服务线索，并非新的设备授标。截止时间、预算和采购文件仍须向运营商核实。",
+              "textEn": "TechPana reported on 14 December that demand for Nepal Telecom’s low-cost fibre plan had risen and customer installations were delayed by a shortage of terminal routers. It cited operator officials saying arrangements existed to supply 100,000 Wi-Fi 6 customer devices; actual delivery timing and the number of waiting customers have not been independently established. The report also quoted a company spokesperson saying a contract had been signed with Sichuan Tianyi Comheart Telecom. A reproduction of the October 2026 intent-to-award notice identifies the same company and tender NDCL/CTO/ICB/13/082-83. This is historical procurement context and media attribution: the final contract and delivery records were not obtained, and it is not a new-period contract, award or completed delivery. NepaliTelecom also reported the shortage on 15 December. TechPana and a tender-information platform also report that Nepal Telecom sought sealed quotations on 12 December for air freight of FTTH terminals and accessories. This concerns logistics services, not a new equipment award. The deadline, budget and procurement documents require verification with the operator.",
+              "opportunity": "研判：终端供应约束可能影响光纤装机和竞争节奏；不能把媒体报道的数量视为新增采购需求。跟踪 Nepal Telecom 的交付、库存和安装排队进度，核验原始采购合同、终端规格、售后与供应商角色；任何后续采购须以公开正式文件为准。",
+              "opportunityEn": "Analysis: constrained terminal supply may affect fibre installations and competition; the reported quantity is not evidence of additional procurement demand. Track Nepal Telecom delivery, inventory and installation queues, and verify the original contract, device specifications, support and supplier roles. Any subsequent procurement requires a formal public notice.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "TechPana：终端短缺及运营商表态（12月14日）",
+                  "labelEn": "TechPana: router shortage and operator comments (14 December)",
+                  "url": "https://techpana.com/ntc-cheap-packages-cause-router-shortages/"
+                },
+                {
+                  "label": "NepaliTelecom：光纤终端短缺（12月15日）",
+                  "labelEn": "NepaliTelecom: fibre terminal shortage (15 December)",
+                  "url": "https://www.nepalitelecom.com/2026/12/nepal-telecom-faces-router-shortage-as-nt-fiber-demand-surges.html"
+                },
+                {
+                  "label": "Suchanaa：历史拟授标公告转载",
+                  "labelEn": "Suchanaa: reproduction of historical intent-to-award notice",
+                  "url": "https://suchanaa.com/notices/intend-to-award/nepal-doorsanchar-company-limited-ntc-VUbv/"
+                },
+                {
+                  "label": "Tendermandu：FTTH终端航空运输询价信息（12月12日）",
+                  "labelEn": "Tendermandu: FTTH terminal air-freight quotation notice (12 December)",
+                  "url": "https://tendermandu.com/notices/be30cfcbfd287197"
+                }
+              ]
+            }
+          ],
           "displayCategory": "运营商、数字能源与网络建设",
           "displayCategoryEn": "Operators, digital energy & network infrastructure"
         },
@@ -104,6 +146,31 @@
           "categoryEn": "Politics and elections",
           "items": [
             {
+              "id": "np-president-house-session-dec23-20261215",
+              "date": "2026-12-15",
+              "title": "总统应议员请求召集众议院于12月23日开会",
+              "titleEn": "President summons House session for 23 December after lawmakers’ request",
+              "badge": "总统府公告 · 会议尚未举行",
+              "badgeEn": "President’s Office announcement · session pending",
+              "text": "总统府12月15日公告，总统依据宪法第93条第3款，在超过四分之一众议员12月14日提出书面请求后，召集众议院于12月23日下午2点开会。《加德满都邮报》称，76名反对党议员提出请求，涉及政府使用条例、新闻自由及灾后重建等议题；议题为媒体对请求内容的报道，会议尚未举行，也无法预判任何条例或议案结果。",
+              "textEn": "On 15 December the President’s Office announced that the President, acting under Article 93(3) of the Constitution after a written request by more than one quarter of House members on 14 December, had summoned the House of Representatives for 2 p.m. on 23 December. The Kathmandu Post reported that 76 opposition lawmakers signed the request, citing matters including the government’s use of ordinances, press freedom and flood recovery. These issues are media reporting on the petition; the session has not yet taken place and no outcome for any ordinance or bill is established.",
+              "opportunity": "研判：会议可能影响政策讨论时程，但不能推断法规被否决、修订或批准。跟踪总统府和议会正式议程、会议记录及后续表决，并区分已经颁布与仅提出的条例；不将政治议程计为采购项目。",
+              "opportunityEn": "Analysis: the session may affect the timetable for policy discussion, but rejection, amendment or approval of legislation cannot be inferred. Follow official presidential and parliamentary agendas, records and subsequent votes, distinguishing issued ordinances from proposals; do not treat the political agenda as procurement.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "总统府：召集众议院公告（12月15日）",
+                  "labelEn": "President’s Office: House session announcement (15 December)",
+                  "url": "https://president.gov.np/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%A7%E0%A4%BF-%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%95%E0%A5%8B-%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%B6%E0%A4%A8-2/"
+                },
+                {
+                  "label": "Kathmandu Post：议员请求与会议背景（12月15日）",
+                  "labelEn": "Kathmandu Post: petition and session background (15 December)",
+                  "url": "https://kathmandupost.com/national/2026/12/15/president-summons-house-of-representatives-session-for-december-23"
+                }
+              ]
+            },
+            {
               "id": "np-infrastructure-contract-investigation-20261213",
               "date": "2026-12-13",
               "title": "媒体：基础设施部合同授予受调查，监察中心请求警方技术协助",
@@ -160,7 +227,33 @@
         {
           "category": "本国 ISP/DSP 和互联网运营商的投资动态",
           "categoryEn": "ISP and internet infrastructure investment",
-          "items": [],
+          "items": [
+            {
+              "id": "np-ispan-no-collective-tariff-decision-20261214",
+              "date": "2026-12-14",
+              "title": "ISPAN 澄清未集体决定上调网费，并要求遵循监管核准资费",
+              "titleEn": "ISPAN says no collective tariff increase was decided and urges use of approved rates",
+              "badge": "行业协会声明 · 通过媒体报道",
+              "badgeEn": "Industry association statement reported by media",
+              "text": "NepaliTelecom 与 New Business Age 于12月14日报道，尼泊尔互联网服务提供商协会 ISPAN 表示，协会未集体决定提高互联网资费；协会同时提醒成员，新套餐或现有资费调整须事先取得 NTA 批准，并要求公开获批套餐及开具含增值税账单。协会另建议 NTA 在审查资费时考虑设备、带宽与运营成本。两家报道均转述同一协会声明，不能由此认定每家运营商价格均未变化，也不能断定未来不会调整。",
+              "textEn": "On 14 December NepaliTelecom and New Business Age reported that the Internet Service Providers’ Association of Nepal (ISPAN) said it had made no collective decision to raise internet tariffs. The association reminded members that new packages or changes to approved rates require prior Nepal Telecommunications Authority approval, and called for approved tariffs to be published and VAT-inclusive bills issued. It also asked the NTA to consider equipment, bandwidth and operating costs when reviewing tariffs. Both reports describe the same association statement; it does not establish that every provider’s prices are unchanged or that prices cannot change later.",
+              "opportunity": "研判：套餐可负担性与合规定价会影响宽带竞争，但协会表态不等于监管机构批准新价。核对 NTA 实际批复、运营商当前及历史套餐和税费口径，再评估用户迁移或网络扩容；尚无具体设备采购。",
+              "opportunityEn": "Analysis: package affordability and approved pricing may affect broadband competition, but the association’s statement is not NTA approval of new rates. Compare actual regulatory approvals, current and previous operator packages and tax treatment before assessing subscriber migration or network expansion; no specific equipment purchase is established.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "NepaliTelecom：ISPAN 资费声明（12月14日）",
+                  "labelEn": "NepaliTelecom: ISPAN tariff statement (14 December)",
+                  "url": "https://www.nepalitelecom.com/2026/12/no-collective-decision-to-increase-internet-prices-in-nepal-ispan.html"
+                },
+                {
+                  "label": "New Business Age：协会资费声明（12月14日）",
+                  "labelEn": "New Business Age: association tariff statement (14 December)",
+                  "url": "https://www.newbusinessage.com/news/51008/isps-have-made-no-collective-decision-to-increase-internet-tariffs--ispan/"
+                }
+              ]
+            }
+          ],
           "displayCategory": "宽带与数字服务",
           "displayCategoryEn": "Broadband & digital services"
         },
@@ -210,11 +303,11 @@
     }
   },
   "stats": {
-    "news": 4,
+    "news": 7,
     "opportunities": 0,
     "telegram": 0,
     "countryCounts": {
-      "np": 4
+      "np": 7
     }
   }
 }
