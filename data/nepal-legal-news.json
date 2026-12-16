@@ -25,10 +25,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-15T15:16:26.940925+00:00",
+      "lastCollectedAt": "2026-12-16T09:26:16.251618+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.nta.gov.np/",
-      "lastAttemptAt": "2026-12-15T15:16:26.940925+00:00",
+      "lastAttemptAt": "2026-12-16T09:26:16.251618+00:00",
       "scanPages": [
         {
           "url": "https://www.nta.gov.np/",
@@ -60,10 +60,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-15T15:16:27.210182+00:00",
+      "lastCollectedAt": "2026-12-16T09:26:16.379689+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://mocit.gov.np/",
-      "lastAttemptAt": "2026-12-15T15:16:27.210182+00:00",
+      "lastAttemptAt": "2026-12-16T09:26:16.379689+00:00",
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "English + Nepali",
@@ -71,12 +71,12 @@
         {
           "url": "https://mocit.gov.np/",
           "success": true,
-          "candidateCount": 52,
+          "candidateCount": 53,
           "limitReached": false
         }
       ],
-      "candidateCount": 52,
-      "candidateCountBeforeLimit": 52,
+      "candidateCount": 53,
+      "candidateCountBeforeLimit": 53,
       "candidateLimitReached": false
     },
     {
@@ -98,21 +98,21 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-15T15:16:37.791891+00:00",
+      "lastCollectedAt": "2026-12-16T09:26:23.856297+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.nrb.org.np/",
-      "lastAttemptAt": "2026-12-15T15:16:37.791891+00:00",
-      "candidateCountBeforeLimit": 9,
+      "lastAttemptAt": "2026-12-16T09:26:23.856297+00:00",
+      "candidateCountBeforeLimit": 8,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://www.nrb.org.np/",
           "success": true,
-          "candidateCount": 9,
+          "candidateCount": 8,
           "limitReached": false
         }
       ],
-      "candidateCount": 9
+      "candidateCount": 8
     },
     {
       "id": "np-law",
@@ -133,10 +133,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-15T15:16:38.377139+00:00",
+      "lastCollectedAt": "2026-12-16T09:26:24.260807+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://lawcommission.gov.np/",
-      "lastAttemptAt": "2026-12-15T15:16:38.377139+00:00",
+      "lastAttemptAt": "2026-12-16T09:26:24.260807+00:00",
       "candidateCountBeforeLimit": 6,
       "candidateLimitReached": false,
       "scanPages": [
@@ -171,7 +171,7 @@
       "lastCollectedAt": null,
       "scope": "Nepal",
       "verificationUrl": "https://rajpatra.dop.gov.np/",
-      "lastAttemptAt": "2026-12-15T15:16:38.389312+00:00",
+      "lastAttemptAt": "2026-12-16T09:26:24.449437+00:00",
       "scanError": "URLError",
       "scanPages": [
         {
@@ -202,10 +202,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-15T15:16:38.534142+00:00",
+      "lastCollectedAt": "2026-12-16T09:26:24.643462+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ppmo.gov.np/",
-      "lastAttemptAt": "2026-12-15T15:16:38.534142+00:00",
+      "lastAttemptAt": "2026-12-16T09:26:24.643462+00:00",
       "candidateCountBeforeLimit": 128,
       "candidateLimitReached": true,
       "scanPages": [
@@ -237,10 +237,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-15T15:16:40.831670+00:00",
+      "lastCollectedAt": "2026-12-16T09:26:26.362653+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ird.gov.np/",
-      "lastAttemptAt": "2026-12-15T15:16:40.831670+00:00",
+      "lastAttemptAt": "2026-12-16T09:26:26.362653+00:00",
       "candidateCountBeforeLimit": 22,
       "candidateLimitReached": false,
       "scanPages": [
@@ -272,10 +272,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-15T15:16:40.951278+00:00",
+      "lastCollectedAt": "2026-12-16T09:26:26.846945+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ibn.gov.np/",
-      "lastAttemptAt": "2026-12-15T15:16:40.951278+00:00",
+      "lastAttemptAt": "2026-12-16T09:26:26.846945+00:00",
       "candidateCountBeforeLimit": 10,
       "candidateLimitReached": false,
       "scanPages": [
