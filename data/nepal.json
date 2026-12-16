@@ -44,15 +44,18 @@
   },
   "report": {
     "issue": "W51-52",
-    "generated": "2026-12-15",
+    "generated": "2026-12-16",
     "windowStart": "2026-12-12",
     "windowEnd": "2026-12-25",
     "period": "2026年12月12日—12月25日 · 尼泊尔独立版",
     "periodEn": "12–25 December 2026 · Nepal edition",
     "sourceFile": "nepal-w51-52.html",
-    "status": "12月15日复核：Nepal Telecom 光纤终端短缺、ISPAN 资费声明及总统召集众议院会议。",
-    "statusEn": "15 December review: Nepal Telecom fibre terminal shortage, ISPAN tariff statement and a presidential summons of the House.",
+    "status": "12月16日复核：Nepal Telecom 198热线据报道维护后恢复；内阁公布用电税率、贷款及立法提案。",
+    "statusEn": "16 December review: Nepal Telecom 198 reportedly resumed after maintenance; the Cabinet announced electricity VAT, financing and legislative proposals.",
     "summary": [
+      "内阁推荐九名尼泊尔驻外大使人选；议会听证、驻在国同意及总统正式任命仍待完成。",
+      "Nepal Telecom 198热线因维护短暂停用，媒体报道运营商称现已恢复；具体时长待核。",
+      "内阁宣布居民用电增值税调整、接受亚行水务贷款及拟提交两项修法草案；正式细则和立法程序待核。",
       "Nepal Telecom 光纤用户终端短缺影响安装；媒体引述历史采购合同，交付状态待核。",
       "ISPAN 称未集体决定提高网费，提醒运营商遵守已获 NTA 核准的资费。",
       "总统应议员请求召集众议院于12月23日开会；条例讨论结果未定。",
@@ -62,6 +65,9 @@
       "媒体称国家警戒中心调查基础设施部合同授予投诉，约60部员工手机被收取检查；调查结论和涉事合同尚未披露。"
     ],
     "summaryEn": [
+      "Cabinet recommended nine Nepalese ambassadorial nominees; hearings, host-state consent and presidential appointments remain pending.",
+      "Nepal Telecom’s 198 support line was briefly suspended for maintenance and the operator reportedly says it has resumed; the duration is unverified.",
+      "The Cabinet announced household electricity VAT changes, a concessional ADB water-sector loan and two bills for submission; official rules and legislative steps need verification.",
       "Nepal Telecom fibre terminal shortages affect installations; media report a historical procurement contract and delivery remains unverified.",
       "ISPAN says it has made no collective decision to increase internet charges and urges providers to use NTA-approved tariffs.",
       "The President has summoned the House for 23 December after lawmakers’ request; outcomes of any ordinance discussions are unknown.",
@@ -80,6 +86,31 @@
             "category": "本国运营商最新动态",
             "categoryEn": "Operator developments",
             "items": [
+              {
+                "id": "np-ntc-198-maintenance-restored-20261216",
+                "date": "2026-12-16",
+                "title": "Nepal Telecom 198 客服热线维护后据报道恢复",
+                "titleEn": "Nepal Telecom 198 support line reportedly restored after maintenance",
+                "badge": "媒体转述运营商通告 · 未独立实测",
+                "badgeEn": "Media reports citing operator notice · not independently tested",
+                "text": "Equity Nepal 于12月16日报道，Nepal Telecom 因技术维护暂时停止通过198热线受理报装和投诉，并建议客户使用线上投诉入口。NepaliTelecom 当日报道，运营商称维护完成后198已恢复，可办理 FTTH、ADSL 和固定电话（PSTN）相关查询、报装与投诉；线上入口仍可使用。两项报道描述同一维护事件，本次未取得运营商原始公告或独立实测，亦未披露确切中断时长，不代表移动或宽带网络整体中断。",
+                "textEn": "Equity Nepal reported on 16 December that Nepal Telecom temporarily suspended new-connection requests and complaints via its 198 support line for technical maintenance and directed customers to its online complaint portal. NepaliTelecom reported later the same day that the operator said maintenance was complete and 198 had resumed handling FTTH, ADSL and fixed-line (PSTN) inquiries, connection requests and complaints; the online portal remained available. These reports concern one maintenance event. The operator’s original notice was not obtained and service was not independently tested; the duration is undisclosed and the reports do not establish a wider mobile or broadband outage.",
+                "opportunity": "研判：客服通道维护可能短时影响报装和投诉受理；目前没有证据表明网络本身中断或出现设备采购。跟踪运营商后续通告及故障受理表现，核对恢复时间、替代通道可用性和客户体验。",
+                "opportunityEn": "Analysis: support-channel maintenance may briefly affect connection requests and complaint handling; there is no evidence of a network outage or equipment procurement. Follow operator notices and support performance, verifying restoration time, alternative-channel availability and customer experience.",
+                "isCommercialOpportunity": false,
+                "links": [
+                  {
+                    "label": "Equity Nepal：198热线临时维护（12月16日）",
+                    "labelEn": "Equity Nepal: 198 maintenance notice (16 December)",
+                    "url": "https://equitynepal.com/2026/12/16/112198/"
+                  },
+                  {
+                    "label": "NepaliTelecom：热线据报道恢复（12月16日）",
+                    "labelEn": "NepaliTelecom: hotline reportedly restored (16 December)",
+                    "url": "https://www.nepalitelecom.com/2026/12/nepal-telecom-restores-198-support-number-after-temporary-maintenance.html"
+                  }
+                ]
+              },
               {
                 "id": "np-nepal-telecom-fibre-router-shortage-20261214",
                 "date": "2026-12-14",
@@ -130,8 +161,8 @@
                 "titleEn": "Communications minister comments on proposed Press Council ordinance and media legislation",
                 "badge": "部长表态 · 条例状态待核",
                 "badgeEn": "Ministerial remarks · ordinance status unverified",
-                "text": "Ratopati报道，通信部长Bikram Timilsina于12月12日在尼泊尔经济记者协会年会上表示，拟议新闻委员会条例及正在准备的大众传媒立法不会限制新闻自由和表达自由；他称相关条例已提交总统办公室超过一个月，仍在研究。国际记者联合会（IFJ）此前于11月18日对拟议修订缺乏磋商以及可能扩大新闻委员会权力表示关切；该组织的观点与部长表态均为各自立场。此次报道未提供条例正式签发或生效文件，不能认定相关规定已经生效。",
-                "textEn": "Ratopati reported that Communications Minister Bikram Timilsina told the Nepal Economic Journalists Association’s annual meeting on 12 December that the proposed Press Council ordinance and media legislation under preparation would not restrict press or expression freedoms. He said the ordinance had been before the President’s Office for more than a month and remained under review. On 18 November, the International Federation of Journalists (IFJ) had raised concerns about lack of consultation and the proposed expansion of Press Council powers. These are the minister’s and the federation’s respective positions. The reporting does not provide official issuance or commencement documents, so the provisions cannot be treated as effective.",
+                "text": "Ratopati报道，通信部长Bikram Timilsina于12月12日在尼泊尔经济记者协会年会上表示，拟议新闻委员会条例及正在准备的大众传媒立法不会限制新闻自由和表达自由；他称相关条例已提交总统办公室超过一个月，仍在研究。国际记者联合会（IFJ）此前于11月18日对拟议修订缺乏磋商以及可能扩大新闻委员会权力表示关切；该组织的观点与部长表态均为各自立场。此次报道未提供条例正式签发或生效文件，不能认定相关规定已经生效。 Radio Nepal 于12月16日报道，部长在媒体政策对话中再次强调新闻自由、事实核验及应对虚假信息和深度伪造，并称新闻委员会与大众传媒法案仍在同利益相关方讨论；这属于新的公开表态，未证明条例已签发或生效。",
+                "textEn": "Ratopati reported that Communications Minister Bikram Timilsina told the Nepal Economic Journalists Association’s annual meeting on 12 December that the proposed Press Council ordinance and media legislation under preparation would not restrict press or expression freedoms. He said the ordinance had been before the President’s Office for more than a month and remained under review. On 18 November, the International Federation of Journalists (IFJ) had raised concerns about lack of consultation and the proposed expansion of Press Council powers. These are the minister’s and the federation’s respective positions. The reporting does not provide official issuance or commencement documents, so the provisions cannot be treated as effective. Radio Nepal reported on 16 December that the minister again emphasized press freedom, fact-checking and the challenge of misinformation and deepfakes at a media-policy dialogue, and said stakeholder discussions continued on Press Council and mass communications bills. These are new public remarks and do not establish that the ordinance has been issued or commenced.",
                 "opportunity": "研判：数字媒体治理的适用范围和权力边界仍需以正式文本为准。跟踪总统办公室、公报和议会公开文件，核实是否签发、生效时间及适用对象，并关注媒体机构与记者组织的后续意见；这项表态不构成新采购或设备订单。 若最终条例扩大监管范围，受影响的媒体机构可能需要审查内容治理流程；具体义务以正式文本为准，尚无客户项目或采购依据。",
                 "opportunityEn": "Analysis: the scope and powers of digital-media governance depend on the final official text. Follow the President’s Office, Gazette and parliamentary records for issuance, commencement and applicability, as well as subsequent input from media and journalists’ groups. The remarks do not establish a new procurement or equipment order. If the final ordinance expands oversight, affected media organizations may need to review content-governance processes; obligations depend on the official text, and no customer project or procurement is established.",
                 "links": [
@@ -144,6 +175,11 @@
                     "label": "国际记者联合会：此前对拟议修订及磋商的关切（11月18日）",
                     "labelEn": "IFJ: earlier concerns about the proposed amendments and consultation (18 November)",
                     "url": "https://www.ifj.org/fr/salle-de-presse/nouvelles/detail/article/nepal-government-issues-amendments-to-press-council-act-without-consultation"
+                  },
+                  {
+                    "label": "Radio Nepal：媒体责任与AI伪造讲话（12月16日，尼泊尔语）",
+                    "labelEn": "Radio Nepal: remarks on media responsibility and AI-generated fakes (16 December, Nepali)",
+                    "url": "https://radionepalonline.com/2026/12/16/756493.html"
                   }
                 ],
                 "isCommercialOpportunity": false
@@ -189,6 +225,51 @@
             "category": "本国政治与大选进展及内幕",
             "categoryEn": "Politics and elections",
             "items": [
+              {
+                "id": "np-nine-ambassadors-nominated-20261216",
+                "date": "2026-12-16",
+                "title": "内阁推荐九名尼泊尔驻外大使人选，任命程序尚待完成",
+                "titleEn": "Cabinet recommends nine Nepalese ambassadorial nominees; appointments pending",
+                "badge": "媒体引述内阁与外交部 · 提名阶段",
+                "badgeEn": "Media citing Cabinet and Foreign Ministry · nominations pending",
+                "text": "OnlineKhabar 12月16日报道，尼泊尔内阁推荐九名职业外交官担任驻外大使，其名单为：Surendra Yadav 拟派奥地利、Kumar Raj Kharel 拟派埃及、Dilip Kumar Paudel 拟派日本、Bishnu Prasad Gautam 拟派俄罗斯、Gehendra Raj Bhandari 拟派孟加拉国、Ramkaji Khadka 拟派巴林、Kaushal Kishor Rai 拟派卡塔尔、Maniratna Sharma 拟派缅甸、Laxman Khanal 拟派巴西。报道称外交部确认内阁推荐；《加德满都邮报》引述部长证实推荐九人。人选还须经过议会听证、驻在国同意及总统正式任命，不能称其已就任。",
+                "textEn": "OnlineKhabar reported on 16 December that Nepal’s Cabinet recommended nine career diplomats for ambassadorial postings: Surendra Yadav to Austria, Kumar Raj Kharel to Egypt, Dilip Kumar Paudel to Japan, Bishnu Prasad Gautam to Russia, Gehendra Raj Bhandari to Bangladesh, Ramkaji Khadka to Bahrain, Kaushal Kishor Rai to Qatar, Maniratna Sharma to Myanmar, and Laxman Khanal to Brazil. The outlet reported Foreign Ministry confirmation; The Kathmandu Post separately cited a minister confirming nine recommendations. Parliamentary hearings, receiving-state consent and formal presidential appointment remain necessary, so these nominees are not yet serving ambassadors.",
+                "opportunity": "研判：驻外机构人事可能影响后续经贸与外交联络，但推荐本身不构成投资协议或ICT项目。跟踪议会听证、驻在国同意、总统任命及履新，确认国家与人选后再更新人员矩阵；各环节时间未公布。",
+                "opportunityEn": "Analysis: diplomatic staffing may affect future commercial and diplomatic engagement, but nominations do not establish investment agreements or ICT projects. Track parliamentary hearings, host-state consent, presidential appointments and assumption of duty, and update the personnel matrix only after the individuals and postings are confirmed; no timetable has been disclosed.",
+                "isCommercialOpportunity": false,
+                "links": [
+                  {
+                    "label": "OnlineKhabar：九名推荐人选及派驻国家（12月16日）",
+                    "labelEn": "OnlineKhabar: nine nominees and proposed postings (16 December)",
+                    "url": "https://english.onlinekhabar.com/government-recommends-nine-ambassadors-for-diplomatic-postings.html"
+                  },
+                  {
+                    "label": "Kathmandu Post：内阁推荐及后续程序（12月16日）",
+                    "labelEn": "Kathmandu Post: Cabinet recommendations and remaining process (16 December)",
+                    "url": "https://kathmandupost.com/national/2026/12/16/government-recommends-career-diplomats-as-ambassadors-to-nine-countries"
+                  }
+                ]
+              },
+              {
+                "id": "np-cabinet-energy-vat-adb-bills-20261216",
+                "date": "2026-12-16",
+                "title": "内阁宣布居民用电税率调整，并通过贷款及立法提案",
+                "titleEn": "Cabinet announces household electricity VAT changes and approves loan and legislative proposals",
+                "badge": "媒体报道内阁决定 · 公报及立法进程待核",
+                "badgeEn": "Media report of Cabinet decisions · gazette and legislative steps require verification",
+                "text": "Nepal News 报道，12月16日内阁决定对每月用电不超过150度的居民用电免征增值税，对超过该用量的消费者电力服务应税价值适用1%税率；报道亦称调整当日生效，但本次未取得政府公报和税务实施细则，适用口径及生效安排仍待核实。同次会议还决定接受亚洲开发银行5000万美元加德满都谷地水务改革优惠贷款，并批准将公共债务管理及外国就业修法草案提交联邦议会；草案提交安排及议会结果尚待后续核实。",
+                "textEn": "Nepal News reported that on 16 December the Cabinet decided to exempt household electricity consumption of up to 150 units per month from VAT and apply a 1% rate to the taxable value of electricity services for consumers using more than 150 units. The report says the change took effect that day, but this review did not obtain the government gazette or tax implementation rules, so the scope and commencement require verification. At the same meeting, the Cabinet decided to accept a USD 50 million concessional Asian Development Bank loan for Kathmandu Valley water-sector reform and approved public-debt-management and foreign-employment amendment bills for submission to the federal Parliament; submission and legislative outcomes remain to be verified.",
+                "opportunity": "研判：居民用电税率与公共融资决定反映政策环境变化，需先核对正式条文、适用对象、贷款安排和议会程序。本次报道没有确认 ICT 预算、招标或设备订单，不应据此建立采购机会。",
+                "opportunityEn": "Analysis: the household electricity VAT and public-financing decisions affect the policy context. Verify the official provisions, eligible consumers, loan arrangements and parliamentary procedure first. The report establishes no ICT budget, tender or equipment order and should not be treated as a procurement opportunity.",
+                "isCommercialOpportunity": false,
+                "links": [
+                  {
+                    "label": "Nepal News：12月16日内阁主要决定",
+                    "labelEn": "Nepal News: major Cabinet decisions (16 December)",
+                    "url": "https://english.nepalnews.com/s/nation/major-decisions-of-the-council-of-ministers-meeting-today/"
+                  }
+                ]
+              },
               {
                 "id": "np-president-house-session-dec23-20261215",
                 "date": "2026-12-15",
@@ -347,26 +428,29 @@
       }
     },
     "stats": {
-      "news": 7,
+      "news": 10,
       "opportunities": 0,
       "telegram": 0,
       "countryCounts": {
-        "np": 7
+        "np": 10
       }
     }
   },
   "issues": [
     {
       "issue": "W51-52",
-      "generated": "2026-12-15",
+      "generated": "2026-12-16",
       "windowStart": "2026-12-12",
       "windowEnd": "2026-12-25",
       "period": "2026年12月12日—12月25日 · 尼泊尔独立版",
       "periodEn": "12–25 December 2026 · Nepal edition",
       "sourceFile": "nepal-w51-52.html",
-      "status": "12月15日复核：Nepal Telecom 光纤终端短缺、ISPAN 资费声明及总统召集众议院会议。",
-      "statusEn": "15 December review: Nepal Telecom fibre terminal shortage, ISPAN tariff statement and a presidential summons of the House.",
+      "status": "12月16日复核：Nepal Telecom 198热线据报道维护后恢复；内阁公布用电税率、贷款及立法提案。",
+      "statusEn": "16 December review: Nepal Telecom 198 reportedly resumed after maintenance; the Cabinet announced electricity VAT, financing and legislative proposals.",
       "summary": [
+        "内阁推荐九名尼泊尔驻外大使人选；议会听证、驻在国同意及总统正式任命仍待完成。",
+        "Nepal Telecom 198热线因维护短暂停用，媒体报道运营商称现已恢复；具体时长待核。",
+        "内阁宣布居民用电增值税调整、接受亚行水务贷款及拟提交两项修法草案；正式细则和立法程序待核。",
         "Nepal Telecom 光纤用户终端短缺影响安装；媒体引述历史采购合同，交付状态待核。",
         "ISPAN 称未集体决定提高网费，提醒运营商遵守已获 NTA 核准的资费。",
         "总统应议员请求召集众议院于12月23日开会；条例讨论结果未定。",
@@ -376,6 +460,9 @@
         "媒体称国家警戒中心调查基础设施部合同授予投诉，约60部员工手机被收取检查；调查结论和涉事合同尚未披露。"
       ],
       "summaryEn": [
+        "Cabinet recommended nine Nepalese ambassadorial nominees; hearings, host-state consent and presidential appointments remain pending.",
+        "Nepal Telecom’s 198 support line was briefly suspended for maintenance and the operator reportedly says it has resumed; the duration is unverified.",
+        "The Cabinet announced household electricity VAT changes, a concessional ADB water-sector loan and two bills for submission; official rules and legislative steps need verification.",
         "Nepal Telecom fibre terminal shortages affect installations; media report a historical procurement contract and delivery remains unverified.",
         "ISPAN says it has made no collective decision to increase internet charges and urges providers to use NTA-approved tariffs.",
         "The President has summoned the House for 23 December after lawmakers’ request; outcomes of any ordinance discussions are unknown.",
@@ -394,6 +481,31 @@
               "category": "本国运营商最新动态",
               "categoryEn": "Operator developments",
               "items": [
+                {
+                  "id": "np-ntc-198-maintenance-restored-20261216",
+                  "date": "2026-12-16",
+                  "title": "Nepal Telecom 198 客服热线维护后据报道恢复",
+                  "titleEn": "Nepal Telecom 198 support line reportedly restored after maintenance",
+                  "badge": "媒体转述运营商通告 · 未独立实测",
+                  "badgeEn": "Media reports citing operator notice · not independently tested",
+                  "text": "Equity Nepal 于12月16日报道，Nepal Telecom 因技术维护暂时停止通过198热线受理报装和投诉，并建议客户使用线上投诉入口。NepaliTelecom 当日报道，运营商称维护完成后198已恢复，可办理 FTTH、ADSL 和固定电话（PSTN）相关查询、报装与投诉；线上入口仍可使用。两项报道描述同一维护事件，本次未取得运营商原始公告或独立实测，亦未披露确切中断时长，不代表移动或宽带网络整体中断。",
+                  "textEn": "Equity Nepal reported on 16 December that Nepal Telecom temporarily suspended new-connection requests and complaints via its 198 support line for technical maintenance and directed customers to its online complaint portal. NepaliTelecom reported later the same day that the operator said maintenance was complete and 198 had resumed handling FTTH, ADSL and fixed-line (PSTN) inquiries, connection requests and complaints; the online portal remained available. These reports concern one maintenance event. The operator’s original notice was not obtained and service was not independently tested; the duration is undisclosed and the reports do not establish a wider mobile or broadband outage.",
+                  "opportunity": "研判：客服通道维护可能短时影响报装和投诉受理；目前没有证据表明网络本身中断或出现设备采购。跟踪运营商后续通告及故障受理表现，核对恢复时间、替代通道可用性和客户体验。",
+                  "opportunityEn": "Analysis: support-channel maintenance may briefly affect connection requests and complaint handling; there is no evidence of a network outage or equipment procurement. Follow operator notices and support performance, verifying restoration time, alternative-channel availability and customer experience.",
+                  "isCommercialOpportunity": false,
+                  "links": [
+                    {
+                      "label": "Equity Nepal：198热线临时维护（12月16日）",
+                      "labelEn": "Equity Nepal: 198 maintenance notice (16 December)",
+                      "url": "https://equitynepal.com/2026/12/16/112198/"
+                    },
+                    {
+                      "label": "NepaliTelecom：热线据报道恢复（12月16日）",
+                      "labelEn": "NepaliTelecom: hotline reportedly restored (16 December)",
+                      "url": "https://www.nepalitelecom.com/2026/12/nepal-telecom-restores-198-support-number-after-temporary-maintenance.html"
+                    }
+                  ]
+                },
                 {
                   "id": "np-nepal-telecom-fibre-router-shortage-20261214",
                   "date": "2026-12-14",
@@ -444,8 +556,8 @@
                   "titleEn": "Communications minister comments on proposed Press Council ordinance and media legislation",
                   "badge": "部长表态 · 条例状态待核",
                   "badgeEn": "Ministerial remarks · ordinance status unverified",
-                  "text": "Ratopati报道，通信部长Bikram Timilsina于12月12日在尼泊尔经济记者协会年会上表示，拟议新闻委员会条例及正在准备的大众传媒立法不会限制新闻自由和表达自由；他称相关条例已提交总统办公室超过一个月，仍在研究。国际记者联合会（IFJ）此前于11月18日对拟议修订缺乏磋商以及可能扩大新闻委员会权力表示关切；该组织的观点与部长表态均为各自立场。此次报道未提供条例正式签发或生效文件，不能认定相关规定已经生效。",
-                  "textEn": "Ratopati reported that Communications Minister Bikram Timilsina told the Nepal Economic Journalists Association’s annual meeting on 12 December that the proposed Press Council ordinance and media legislation under preparation would not restrict press or expression freedoms. He said the ordinance had been before the President’s Office for more than a month and remained under review. On 18 November, the International Federation of Journalists (IFJ) had raised concerns about lack of consultation and the proposed expansion of Press Council powers. These are the minister’s and the federation’s respective positions. The reporting does not provide official issuance or commencement documents, so the provisions cannot be treated as effective.",
+                  "text": "Ratopati报道，通信部长Bikram Timilsina于12月12日在尼泊尔经济记者协会年会上表示，拟议新闻委员会条例及正在准备的大众传媒立法不会限制新闻自由和表达自由；他称相关条例已提交总统办公室超过一个月，仍在研究。国际记者联合会（IFJ）此前于11月18日对拟议修订缺乏磋商以及可能扩大新闻委员会权力表示关切；该组织的观点与部长表态均为各自立场。此次报道未提供条例正式签发或生效文件，不能认定相关规定已经生效。 Radio Nepal 于12月16日报道，部长在媒体政策对话中再次强调新闻自由、事实核验及应对虚假信息和深度伪造，并称新闻委员会与大众传媒法案仍在同利益相关方讨论；这属于新的公开表态，未证明条例已签发或生效。",
+                  "textEn": "Ratopati reported that Communications Minister Bikram Timilsina told the Nepal Economic Journalists Association’s annual meeting on 12 December that the proposed Press Council ordinance and media legislation under preparation would not restrict press or expression freedoms. He said the ordinance had been before the President’s Office for more than a month and remained under review. On 18 November, the International Federation of Journalists (IFJ) had raised concerns about lack of consultation and the proposed expansion of Press Council powers. These are the minister’s and the federation’s respective positions. The reporting does not provide official issuance or commencement documents, so the provisions cannot be treated as effective. Radio Nepal reported on 16 December that the minister again emphasized press freedom, fact-checking and the challenge of misinformation and deepfakes at a media-policy dialogue, and said stakeholder discussions continued on Press Council and mass communications bills. These are new public remarks and do not establish that the ordinance has been issued or commenced.",
                   "opportunity": "研判：数字媒体治理的适用范围和权力边界仍需以正式文本为准。跟踪总统办公室、公报和议会公开文件，核实是否签发、生效时间及适用对象，并关注媒体机构与记者组织的后续意见；这项表态不构成新采购或设备订单。 若最终条例扩大监管范围，受影响的媒体机构可能需要审查内容治理流程；具体义务以正式文本为准，尚无客户项目或采购依据。",
                   "opportunityEn": "Analysis: the scope and powers of digital-media governance depend on the final official text. Follow the President’s Office, Gazette and parliamentary records for issuance, commencement and applicability, as well as subsequent input from media and journalists’ groups. The remarks do not establish a new procurement or equipment order. If the final ordinance expands oversight, affected media organizations may need to review content-governance processes; obligations depend on the official text, and no customer project or procurement is established.",
                   "links": [
@@ -458,6 +570,11 @@
                       "label": "国际记者联合会：此前对拟议修订及磋商的关切（11月18日）",
                       "labelEn": "IFJ: earlier concerns about the proposed amendments and consultation (18 November)",
                       "url": "https://www.ifj.org/fr/salle-de-presse/nouvelles/detail/article/nepal-government-issues-amendments-to-press-council-act-without-consultation"
+                    },
+                    {
+                      "label": "Radio Nepal：媒体责任与AI伪造讲话（12月16日，尼泊尔语）",
+                      "labelEn": "Radio Nepal: remarks on media responsibility and AI-generated fakes (16 December, Nepali)",
+                      "url": "https://radionepalonline.com/2026/12/16/756493.html"
                     }
                   ],
                   "isCommercialOpportunity": false
@@ -503,6 +620,51 @@
               "category": "本国政治与大选进展及内幕",
               "categoryEn": "Politics and elections",
               "items": [
+                {
+                  "id": "np-nine-ambassadors-nominated-20261216",
+                  "date": "2026-12-16",
+                  "title": "内阁推荐九名尼泊尔驻外大使人选，任命程序尚待完成",
+                  "titleEn": "Cabinet recommends nine Nepalese ambassadorial nominees; appointments pending",
+                  "badge": "媒体引述内阁与外交部 · 提名阶段",
+                  "badgeEn": "Media citing Cabinet and Foreign Ministry · nominations pending",
+                  "text": "OnlineKhabar 12月16日报道，尼泊尔内阁推荐九名职业外交官担任驻外大使，其名单为：Surendra Yadav 拟派奥地利、Kumar Raj Kharel 拟派埃及、Dilip Kumar Paudel 拟派日本、Bishnu Prasad Gautam 拟派俄罗斯、Gehendra Raj Bhandari 拟派孟加拉国、Ramkaji Khadka 拟派巴林、Kaushal Kishor Rai 拟派卡塔尔、Maniratna Sharma 拟派缅甸、Laxman Khanal 拟派巴西。报道称外交部确认内阁推荐；《加德满都邮报》引述部长证实推荐九人。人选还须经过议会听证、驻在国同意及总统正式任命，不能称其已就任。",
+                  "textEn": "OnlineKhabar reported on 16 December that Nepal’s Cabinet recommended nine career diplomats for ambassadorial postings: Surendra Yadav to Austria, Kumar Raj Kharel to Egypt, Dilip Kumar Paudel to Japan, Bishnu Prasad Gautam to Russia, Gehendra Raj Bhandari to Bangladesh, Ramkaji Khadka to Bahrain, Kaushal Kishor Rai to Qatar, Maniratna Sharma to Myanmar, and Laxman Khanal to Brazil. The outlet reported Foreign Ministry confirmation; The Kathmandu Post separately cited a minister confirming nine recommendations. Parliamentary hearings, receiving-state consent and formal presidential appointment remain necessary, so these nominees are not yet serving ambassadors.",
+                  "opportunity": "研判：驻外机构人事可能影响后续经贸与外交联络，但推荐本身不构成投资协议或ICT项目。跟踪议会听证、驻在国同意、总统任命及履新，确认国家与人选后再更新人员矩阵；各环节时间未公布。",
+                  "opportunityEn": "Analysis: diplomatic staffing may affect future commercial and diplomatic engagement, but nominations do not establish investment agreements or ICT projects. Track parliamentary hearings, host-state consent, presidential appointments and assumption of duty, and update the personnel matrix only after the individuals and postings are confirmed; no timetable has been disclosed.",
+                  "isCommercialOpportunity": false,
+                  "links": [
+                    {
+                      "label": "OnlineKhabar：九名推荐人选及派驻国家（12月16日）",
+                      "labelEn": "OnlineKhabar: nine nominees and proposed postings (16 December)",
+                      "url": "https://english.onlinekhabar.com/government-recommends-nine-ambassadors-for-diplomatic-postings.html"
+                    },
+                    {
+                      "label": "Kathmandu Post：内阁推荐及后续程序（12月16日）",
+                      "labelEn": "Kathmandu Post: Cabinet recommendations and remaining process (16 December)",
+                      "url": "https://kathmandupost.com/national/2026/12/16/government-recommends-career-diplomats-as-ambassadors-to-nine-countries"
+                    }
+                  ]
+                },
+                {
+                  "id": "np-cabinet-energy-vat-adb-bills-20261216",
+                  "date": "2026-12-16",
+                  "title": "内阁宣布居民用电税率调整，并通过贷款及立法提案",
+                  "titleEn": "Cabinet announces household electricity VAT changes and approves loan and legislative proposals",
+                  "badge": "媒体报道内阁决定 · 公报及立法进程待核",
+                  "badgeEn": "Media report of Cabinet decisions · gazette and legislative steps require verification",
+                  "text": "Nepal News 报道，12月16日内阁决定对每月用电不超过150度的居民用电免征增值税，对超过该用量的消费者电力服务应税价值适用1%税率；报道亦称调整当日生效，但本次未取得政府公报和税务实施细则，适用口径及生效安排仍待核实。同次会议还决定接受亚洲开发银行5000万美元加德满都谷地水务改革优惠贷款，并批准将公共债务管理及外国就业修法草案提交联邦议会；草案提交安排及议会结果尚待后续核实。",
+                  "textEn": "Nepal News reported that on 16 December the Cabinet decided to exempt household electricity consumption of up to 150 units per month from VAT and apply a 1% rate to the taxable value of electricity services for consumers using more than 150 units. The report says the change took effect that day, but this review did not obtain the government gazette or tax implementation rules, so the scope and commencement require verification. At the same meeting, the Cabinet decided to accept a USD 50 million concessional Asian Development Bank loan for Kathmandu Valley water-sector reform and approved public-debt-management and foreign-employment amendment bills for submission to the federal Parliament; submission and legislative outcomes remain to be verified.",
+                  "opportunity": "研判：居民用电税率与公共融资决定反映政策环境变化，需先核对正式条文、适用对象、贷款安排和议会程序。本次报道没有确认 ICT 预算、招标或设备订单，不应据此建立采购机会。",
+                  "opportunityEn": "Analysis: the household electricity VAT and public-financing decisions affect the policy context. Verify the official provisions, eligible consumers, loan arrangements and parliamentary procedure first. The report establishes no ICT budget, tender or equipment order and should not be treated as a procurement opportunity.",
+                  "isCommercialOpportunity": false,
+                  "links": [
+                    {
+                      "label": "Nepal News：12月16日内阁主要决定",
+                      "labelEn": "Nepal News: major Cabinet decisions (16 December)",
+                      "url": "https://english.nepalnews.com/s/nation/major-decisions-of-the-council-of-ministers-meeting-today/"
+                    }
+                  ]
+                },
                 {
                   "id": "np-president-house-session-dec23-20261215",
                   "date": "2026-12-15",
@@ -661,11 +823,11 @@
         }
       },
       "stats": {
-        "news": 7,
+        "news": 10,
         "opportunities": 0,
         "telegram": 0,
         "countryCounts": {
-          "np": 7
+          "np": 10
         }
       },
       "current": true
@@ -7215,12 +7377,12 @@
     ],
     "status": {
       "version": 1,
-      "lastCheckedAt": "2026-12-16T02:06:15+05:45",
+      "lastCheckedAt": "2026-12-16T18:12:07+05:45",
       "topics": {
         "ntc-realtime-billing-tender": {
           "reportItemId": "np-ntc-crtb-tender-20260923",
           "fingerprint": "913208cbed153a09e73c2c1adce7e714b04a756ec5c43f16cea92070480bbaf4",
-          "lastCheckedAt": "2026-12-16T02:06:15+05:45",
+          "lastCheckedAt": "2026-12-16T18:12:07+05:45",
           "lastChangeAt": "2026-10-20T11:48:26+05:45",
           "evidenceUrls": []
         }
