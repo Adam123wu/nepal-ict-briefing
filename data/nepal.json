@@ -95,8 +95,8 @@
                 "badgeEn": "Media reports citing operator notice · not independently tested",
                 "text": "Equity Nepal 于12月16日报道，Nepal Telecom 因技术维护暂时停止通过198热线受理报装和投诉，并建议客户使用线上投诉入口。NepaliTelecom 当日报道，运营商称维护完成后198已恢复，可办理 FTTH、ADSL 和固定电话（PSTN）相关查询、报装与投诉；线上入口仍可使用。两项报道描述同一维护事件，本次未取得运营商原始公告或独立实测，亦未披露确切中断时长，不代表移动或宽带网络整体中断。",
                 "textEn": "Equity Nepal reported on 16 December that Nepal Telecom temporarily suspended new-connection requests and complaints via its 198 support line for technical maintenance and directed customers to its online complaint portal. NepaliTelecom reported later the same day that the operator said maintenance was complete and 198 had resumed handling FTTH, ADSL and fixed-line (PSTN) inquiries, connection requests and complaints; the online portal remained available. These reports concern one maintenance event. The operator’s original notice was not obtained and service was not independently tested; the duration is undisclosed and the reports do not establish a wider mobile or broadband outage.",
-                "opportunity": "研判：客服通道维护可能短时影响报装和投诉受理；目前没有证据表明网络本身中断或出现设备采购。跟踪运营商后续通告及故障受理表现，核对恢复时间、替代通道可用性和客户体验。",
-                "opportunityEn": "Analysis: support-channel maintenance may briefly affect connection requests and complaint handling; there is no evidence of a network outage or equipment procurement. Follow operator notices and support performance, verifying restoration time, alternative-channel availability and customer experience.",
+                "opportunity": "研判：客服通道维护可能短时影响报装和投诉受理；目前没有证据表明网络本身中断或出现设备采购。跟踪运营商后续通告及故障受理表现，核对恢复时间、替代通道可用性和客户体验。 如需评估服务恢复质量，还须核对投诉回执和处理时限。",
+                "opportunityEn": "Analysis: support-channel maintenance may briefly affect connection requests and complaint handling; there is no evidence of a network outage or equipment procurement. Follow operator notices and support performance, verifying restoration time, alternative-channel availability and customer experience. Assessing recovery quality also requires checking complaint acknowledgements and handling times.",
                 "isCommercialOpportunity": false,
                 "links": [
                   {
@@ -259,8 +259,8 @@
                 "badgeEn": "Media report of Cabinet decisions · gazette and legislative steps require verification",
                 "text": "Nepal News 报道，12月16日内阁决定对每月用电不超过150度的居民用电免征增值税，对超过该用量的消费者电力服务应税价值适用1%税率；报道亦称调整当日生效，但本次未取得政府公报和税务实施细则，适用口径及生效安排仍待核实。同次会议还决定接受亚洲开发银行5000万美元加德满都谷地水务改革优惠贷款，并批准将公共债务管理及外国就业修法草案提交联邦议会；草案提交安排及议会结果尚待后续核实。",
                 "textEn": "Nepal News reported that on 16 December the Cabinet decided to exempt household electricity consumption of up to 150 units per month from VAT and apply a 1% rate to the taxable value of electricity services for consumers using more than 150 units. The report says the change took effect that day, but this review did not obtain the government gazette or tax implementation rules, so the scope and commencement require verification. At the same meeting, the Cabinet decided to accept a USD 50 million concessional Asian Development Bank loan for Kathmandu Valley water-sector reform and approved public-debt-management and foreign-employment amendment bills for submission to the federal Parliament; submission and legislative outcomes remain to be verified.",
-                "opportunity": "研判：居民用电税率与公共融资决定反映政策环境变化，需先核对正式条文、适用对象、贷款安排和议会程序。本次报道没有确认 ICT 预算、招标或设备订单，不应据此建立采购机会。",
-                "opportunityEn": "Analysis: the household electricity VAT and public-financing decisions affect the policy context. Verify the official provisions, eligible consumers, loan arrangements and parliamentary procedure first. The report establishes no ICT budget, tender or equipment order and should not be treated as a procurement opportunity.",
+                "opportunity": "研判：居民用电税率与公共融资决定反映政策环境变化，需先核对正式条文、适用对象、贷款安排和议会程序。本次报道没有确认 ICT 预算、招标或设备订单，不应据此建立采购机会。 核对电力账单示例，以及亚行官方协议与采购计划。",
+                "opportunityEn": "Analysis: the household electricity VAT and public-financing decisions affect the policy context. Verify the official provisions, eligible consumers, loan arrangements and parliamentary procedure first. The report establishes no ICT budget, tender or equipment order and should not be treated as a procurement opportunity. Check electricity bill examples and the ADB’s official agreement and procurement plan.",
                 "isCommercialOpportunity": false,
                 "links": [
                   {
@@ -490,8 +490,8 @@
                   "badgeEn": "Media reports citing operator notice · not independently tested",
                   "text": "Equity Nepal 于12月16日报道，Nepal Telecom 因技术维护暂时停止通过198热线受理报装和投诉，并建议客户使用线上投诉入口。NepaliTelecom 当日报道，运营商称维护完成后198已恢复，可办理 FTTH、ADSL 和固定电话（PSTN）相关查询、报装与投诉；线上入口仍可使用。两项报道描述同一维护事件，本次未取得运营商原始公告或独立实测，亦未披露确切中断时长，不代表移动或宽带网络整体中断。",
                   "textEn": "Equity Nepal reported on 16 December that Nepal Telecom temporarily suspended new-connection requests and complaints via its 198 support line for technical maintenance and directed customers to its online complaint portal. NepaliTelecom reported later the same day that the operator said maintenance was complete and 198 had resumed handling FTTH, ADSL and fixed-line (PSTN) inquiries, connection requests and complaints; the online portal remained available. These reports concern one maintenance event. The operator’s original notice was not obtained and service was not independently tested; the duration is undisclosed and the reports do not establish a wider mobile or broadband outage.",
-                  "opportunity": "研判：客服通道维护可能短时影响报装和投诉受理；目前没有证据表明网络本身中断或出现设备采购。跟踪运营商后续通告及故障受理表现，核对恢复时间、替代通道可用性和客户体验。",
-                  "opportunityEn": "Analysis: support-channel maintenance may briefly affect connection requests and complaint handling; there is no evidence of a network outage or equipment procurement. Follow operator notices and support performance, verifying restoration time, alternative-channel availability and customer experience.",
+                  "opportunity": "研判：客服通道维护可能短时影响报装和投诉受理；目前没有证据表明网络本身中断或出现设备采购。跟踪运营商后续通告及故障受理表现，核对恢复时间、替代通道可用性和客户体验。 如需评估服务恢复质量，还须核对投诉回执和处理时限。",
+                  "opportunityEn": "Analysis: support-channel maintenance may briefly affect connection requests and complaint handling; there is no evidence of a network outage or equipment procurement. Follow operator notices and support performance, verifying restoration time, alternative-channel availability and customer experience. Assessing recovery quality also requires checking complaint acknowledgements and handling times.",
                   "isCommercialOpportunity": false,
                   "links": [
                     {
@@ -654,8 +654,8 @@
                   "badgeEn": "Media report of Cabinet decisions · gazette and legislative steps require verification",
                   "text": "Nepal News 报道，12月16日内阁决定对每月用电不超过150度的居民用电免征增值税，对超过该用量的消费者电力服务应税价值适用1%税率；报道亦称调整当日生效，但本次未取得政府公报和税务实施细则，适用口径及生效安排仍待核实。同次会议还决定接受亚洲开发银行5000万美元加德满都谷地水务改革优惠贷款，并批准将公共债务管理及外国就业修法草案提交联邦议会；草案提交安排及议会结果尚待后续核实。",
                   "textEn": "Nepal News reported that on 16 December the Cabinet decided to exempt household electricity consumption of up to 150 units per month from VAT and apply a 1% rate to the taxable value of electricity services for consumers using more than 150 units. The report says the change took effect that day, but this review did not obtain the government gazette or tax implementation rules, so the scope and commencement require verification. At the same meeting, the Cabinet decided to accept a USD 50 million concessional Asian Development Bank loan for Kathmandu Valley water-sector reform and approved public-debt-management and foreign-employment amendment bills for submission to the federal Parliament; submission and legislative outcomes remain to be verified.",
-                  "opportunity": "研判：居民用电税率与公共融资决定反映政策环境变化，需先核对正式条文、适用对象、贷款安排和议会程序。本次报道没有确认 ICT 预算、招标或设备订单，不应据此建立采购机会。",
-                  "opportunityEn": "Analysis: the household electricity VAT and public-financing decisions affect the policy context. Verify the official provisions, eligible consumers, loan arrangements and parliamentary procedure first. The report establishes no ICT budget, tender or equipment order and should not be treated as a procurement opportunity.",
+                  "opportunity": "研判：居民用电税率与公共融资决定反映政策环境变化，需先核对正式条文、适用对象、贷款安排和议会程序。本次报道没有确认 ICT 预算、招标或设备订单，不应据此建立采购机会。 核对电力账单示例，以及亚行官方协议与采购计划。",
+                  "opportunityEn": "Analysis: the household electricity VAT and public-financing decisions affect the policy context. Verify the official provisions, eligible consumers, loan arrangements and parliamentary procedure first. The report establishes no ICT budget, tender or equipment order and should not be treated as a procurement opportunity. Check electricity bill examples and the ADB’s official agreement and procurement plan.",
                   "isCommercialOpportunity": false,
                   "links": [
                     {
@@ -7191,85 +7191,29 @@
     "coverageGapEn": "No Nepal Telegram channels verified through official websites yet."
   },
   "editorial": {
-    "lastCodexReviewDate": "2026-12-15",
-    "lastCodexReviewAt": "2026-12-15T18:43:37Z",
-    "lastCodexCommit": "a89dcb55611837a4b4a514130b7393e18ba75702",
-    "lastCandidateGeneratedAt": "2026-12-15T15:17:09.871840+00:00",
+    "lastCodexReviewDate": "2026-12-16",
+    "lastCodexReviewAt": "2026-12-16T18:39:40Z",
+    "lastCodexCommit": "d124e00d9616c5a53b88d28f520fd9ccf6484346",
+    "lastCandidateGeneratedAt": "2026-12-16T09:26:52.994045+00:00",
     "lastFallbackDate": "2026-12-16",
     "lastFallbackAt": "2026-12-16T09:27:13.078657+00:00",
-    "fallbackStatus": "pending_codex_review",
-    "fallbackStatusEn": "Pending Codex review",
-    "note": "DeepSeek 自动正文分析更新 2 条；Codex 正式审校日期保持不变。",
-    "noteEn": "DeepSeek refreshed 2 automatic article analyses; the Codex review date is unchanged.",
+    "fallbackStatus": "not-needed",
+    "fallbackStatusEn": "Not needed",
+    "note": "已核验热线、内阁与驻外人事并审阅两条兜底来源及 DeepSeek 草稿。",
+    "noteEn": "Reviewed helpline, Cabinet and diplomatic developments, both fallback sources and the DeepSeek draft.",
     "lastTargetedReviewDate": "2026-09-30",
     "lastTargetedReviewAt": "2026-09-30T18:10:58Z",
     "targetedReviewScope": "Four requested operator topics: fibre and 4G merged into one NTA release; one attributed Ncell tax disclosure; one prior-period tourism partnership excluded from current counts. Original NTA tables checked; underlying Ncell tax statement remains unavailable. Not an exhaustive daily review."
   },
   "fallback": {
-    "status": "pending_codex_review",
-    "statusEn": "Pending Codex review",
-    "generatedAt": "2026-12-16T09:27:13.078657+00:00",
+    "status": "clear",
+    "statusEn": "Cleared after editorial review",
+    "generatedAt": "2026-12-16T18:39:40Z",
     "reviewDate": "2026-12-16",
     "sourceCandidateGeneratedAt": "2026-12-16T09:26:52.994045+00:00",
-    "model": "deepseek-flash",
-    "note": "DeepSeek 已读取可访问的公开网页正文，生成中英文摘要和条件性影响分析。内容未经 Codex 人工式审校，日期由来源链接推定，不能视为独立事实核验；不计入已核验新闻或商机。",
-    "noteEn": "DeepSeek read accessible public webpage text and generated bilingual summaries and conditional analysis. This is not Codex editorial review or independent fact verification. Dates are inferred from source URLs; entries are excluded from reviewed-news and opportunity counts.",
-    "usage": {
-      "prompt_tokens": 25457,
-      "completion_tokens": 1223,
-      "total_tokens": 26680,
-      "prompt_tokens_details": {
-        "cached_tokens": 384
-      },
-      "prompt_cache_hit_tokens": 384,
-      "prompt_cache_miss_tokens": 25073
-    },
-    "items": [
-      {
-        "id": "2572f08b26dbcffc5110",
-        "date": "2026-12-16",
-        "url": "https://radionepalonline.com/en/2026/12/16/440137.html",
-        "sourceId": "np-radio-nepal",
-        "sourceName": "Radio Nepal public broadcaster",
-        "sourceTier": "T1",
-        "title": "通信部长蒂米尔西纳呼吁以事实提问加强问责",
-        "titleEn": "Communications Minister Timilsina urges fact-based questioning to strengthen accountability",
-        "section": "政府与监管动态",
-        "sectionEn": "Government & regulation",
-        "status": "DeepSeek 正文分析 · 待 Codex 核验",
-        "statusEn": "DeepSeek article analysis · pending Codex review",
-        "summary": "据Radio Nepal报道，信息与通信部长比克拉姆·蒂米尔西纳博士在纪念《The Rising Nepal》创刊61周年的媒体与善治政策对话会上表示，媒体应超越政治和利益考量，向政府和公共机构提出有力且基于证据的提问。他称政府期待对政策与决策的审视，并强调独立媒体应服务公共利益；同时指出数字增长和人工智能带来机遇，但虚假信息、被操纵内容和深度伪造对公众信任构成挑战，呼吁媒体重视事实核查、纠错和记者培训。他还表示政府对新闻自由和编辑自主的承诺，并称与利益相关方就《新闻委员会法案》和《大众传播法案》的对话仍在继续。",
-        "summaryEn": "According to Radio Nepal, Information and Communications Minister Dr Bikram Timilsina told a policy dialogue on media and good governance marking The Rising Nepal's 61st anniversary that media should rise above political and vested interests and ask strong, evidence-based questions of the government and public bodies. He said the government expects scrutiny of policies and decisions, stressed that independent media should serve the public interest, and noted that rapid digital growth and artificial intelligence create opportunities but that misinformation, manipulated content, deepfakes and sensationalism challenge public trust. He urged fact-checking, error correction and journalist training, reaffirmed the government's commitment to press freedom and editorial autonomy, and said stakeholder dialogue continues on the Press Council Bill and the Mass Communications Bill.",
-        "analysis": "若上述表态属实，这反映通信主管部委在媒体治理与数字内容诚信议题上的政策取向，可能影响新闻机构对虚假信息和网络内容的合规安排。对普通用户而言，潜在影响在于信息环境质量与对公共信息的信任度，具体内容监管义务仍待立法明确。下一步可核实两项法案的文本与议会进程，并查证部长讲话是否有正式新闻稿或政策文件支撑；目前仅为讲话与对话进行中的主张，缺乏法律生效与执法细节的证据。",
-        "analysisEn": "If accurate, the remarks signal the communications ministry's policy direction on media governance and digital content integrity, which could shape newsrooms' compliance approaches to misinformation and online content. For ordinary users, the potential impact concerns information quality and trust in public information; concrete content-regulation obligations await legislation. A next verification step is to check the texts and parliamentary status of the two bills and whether the minister's speech is backed by an official release or policy document. At present these are statements and an ongoing dialogue, with no evidence yet of enacted rules or enforcement details.",
-        "sourceSha256": "cc4e947c6bf20ff4ee24d624b0e034d0055d85ddcc82f27af6323dcd40a6fff5",
-        "sourceTextChars": 1910,
-        "dateBasis": "URL-derived; event date requires review",
-        "evidenceId": "2572f08b26dbcffc5110:0"
-      },
-      {
-        "id": "6877606185ad25677fec",
-        "date": "2026-12-14",
-        "url": "https://radionepalonline.com/en/2026/12/14/440009.html",
-        "sourceId": "np-radio-nepal",
-        "sourceName": "Radio Nepal public broadcaster",
-        "sourceTier": "T1",
-        "title": "博特科西山洪灾后需求评估强调“重建得更好”以实现韧性恢复",
-        "titleEn": "PDNA on Bhotekoshi flash flood underscores 'building back better' for resilient recovery",
-        "section": "国家政策与外交人事要闻",
-        "sectionEn": "National policy & diplomatic appointments",
-        "status": "DeepSeek 正文分析 · 待 Codex 核验",
-        "statusEn": "DeepSeek article analysis · pending Codex review",
-        "summary": "据Radio Nepal报道，国家计划委员会公布了关于博特科西山洪的灾后需求评估报告，强调以“重建得更好”实现韧性恢复。报告指出需以多灾害风险分析指导重建，并加强冰湖和危险边坡监测及多灾害早期预警；总理巴拉德拉·沙阿在报告中承诺建设更安全社区和韧性基础设施，财政部长斯瓦尔尼姆·瓦格尔呼吁国际社会提供新增赠款融资。报告估计损失超过4726.6亿卢比，并称恢复需7066亿卢比；报告还提到采用数字化数据采集系统开展损失调查。",
-        "summaryEn": "According to Radio Nepal, the National Planning Commission released a Post-disaster Needs Assessment report on the Bhotekoshi flash floods emphasizing 'building back better' for resilient recovery. The report says multi-hazard risk analysis should guide reconstruction and calls for stronger monitoring of glacial lakes and unstable slopes plus multi-hazard early warning. Prime Minister Balendra Shah is quoted as pledging safer communities and resilient infrastructure, and Finance Minister Swarnim Wagle urged new grant-based international finance. The report estimates damages above NPR 472.66 billion and says NPR 706.6 billion is needed for recovery; it also mentions a digital data collection system used for the survey.",
-        "analysis": "若报道准确，该报告属于国家级灾后政策文件，其对早期预警和跨部门数据采集的强调可能涉及通信与信息技术在灾害监测中的应用，但报道未具体说明通信基础设施受损或运营商角色。对居民而言，潜在影响在于预警覆盖和重建标准能否降低未来灾害风险。下一步应核对国家计划委员会发布的报告原文，确认早期预警的技术方案、融资落实情况以及与通信网络的关联；目前缺少实施时间表、责任机构和资金承诺的证据。",
-        "analysisEn": "If the report is as described, it is a national post-disaster policy document whose emphasis on early warning and cross-agency data collection may involve communications and ICT in disaster monitoring, though the article does not specify telecom infrastructure damage or operator roles. For residents, the potential impact is whether warning coverage and reconstruction standards reduce future disaster risk. A next verification step is to check the National Planning Commission's original report for warning-system technology, financing arrangements and any link to communications networks. Evidence on timelines, responsible agencies and funding commitments is currently lacking.",
-        "sourceSha256": "4b323fa9c464f1e844c0955f906b9276913060562f625015d756e68393a7f3b2",
-        "sourceTextChars": 6256,
-        "dateBasis": "URL-derived; event date requires review",
-        "evidenceId": "6877606185ad25677fec:9"
-      }
-    ]
+    "note": "两条兜底来源已核验：部长讲话并入既有专题，旧灾评估未重复计数。",
+    "noteEn": "Both fallback sources reviewed: the minister’s remarks were merged into an existing topic and the earlier disaster assessment was not counted again.",
+    "items": []
   },
   "policyTracker": {
     "version": 1,
