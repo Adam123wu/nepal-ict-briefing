@@ -1,10 +1,66 @@
 {
-  "status": "clear",
-  "statusEn": "Cleared after editorial review",
-  "generatedAt": "2026-12-16T18:39:40Z",
-  "reviewDate": "2026-12-16",
-  "sourceCandidateGeneratedAt": "2026-12-16T09:26:52.994045+00:00",
-  "note": "两条兜底来源已核验：部长讲话并入既有专题，旧灾评估未重复计数。",
-  "noteEn": "Both fallback sources reviewed: the minister’s remarks were merged into an existing topic and the earlier disaster assessment was not counted again.",
-  "items": []
+  "status": "pending_codex_review",
+  "statusEn": "Pending Codex review",
+  "generatedAt": "2026-12-17T01:43:29.585144+00:00",
+  "reviewDate": "2026-12-17",
+  "sourceCandidateGeneratedAt": "2026-12-17T01:43:09.325873+00:00",
+  "model": "deepseek-flash",
+  "note": "DeepSeek 已读取可访问的公开网页正文，生成中英文摘要和条件性影响分析。内容未经 Codex 人工式审校，日期由来源链接推定，不能视为独立事实核验；不计入已核验新闻或商机。",
+  "noteEn": "DeepSeek read accessible public webpage text and generated bilingual summaries and conditional analysis. This is not Codex editorial review or independent fact verification. Dates are inferred from source URLs; entries are excluded from reviewed-news and opportunity counts.",
+  "usage": {
+    "prompt_tokens": 6274,
+    "completion_tokens": 1195,
+    "total_tokens": 7469,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 5890
+  },
+  "items": [
+    {
+      "id": "2572f08b26dbcffc5110",
+      "date": "2026-12-16",
+      "url": "https://radionepalonline.com/en/2026/12/16/440137.html",
+      "sourceId": "np-radio-nepal",
+      "sourceName": "Radio Nepal public broadcaster",
+      "sourceTier": "T1",
+      "title": "通信部长蒂米尔西纳呼吁以事实为依据提问以加强问责",
+      "titleEn": "Communications Minister Timilsina urges fact-based questioning to strengthen accountability",
+      "section": "政府与监管动态",
+      "sectionEn": "Government & regulation",
+      "status": "DeepSeek 正文分析 · 待 Codex 核验",
+      "statusEn": "DeepSeek article analysis · pending Codex review",
+      "summary": "据Radio Nepal报道，信息与通信部长比克拉姆·蒂米尔西纳博士在《崛起的尼泊尔报》创刊61周年媒体与良政政策对话开幕式上表示，媒体应超越政治和既得利益，向政府和公共机构提出有证据支撑的质询。他指出，快速数字化和人工智能带来机遇的同时，虚假信息、被操纵内容、深度伪造和煽情报道构成挑战，呼吁媒体重视事实核查、更正错误和记者培训。他重申政府对新闻自由和编辑自主的承诺，并称与利益相关方的对话仍在围绕新闻委员会法案和大众传播法案进行。相关表态属部长发言与政策讨论说明，报道未说明任何立法已获通过。",
+      "summaryEn": "Radio Nepal reported that Information and Communications Minister Dr Bikram Timilsina told a policy dialogue marking The Rising Nepal's 61st anniversary that media should rise above political and vested interests and ask evidence-based questions of government and public bodies. He said rapid digital growth and artificial intelligence create opportunities but misinformation, manipulated content, deepfakes and sensationalism threaten public trust, urging fact-checking, error correction and journalist training. He reaffirmed commitment to press freedom and editorial autonomy, and said stakeholder dialogue continues on the Press Council Bill and the Mass Communications Bill. These are ministerial remarks and policy discussion descriptions; the report states no legislation was passed.",
+      "analysis": "若部长表态反映政策走向，公众和媒体机构可能面临更强调事实核查与内容责任的要求，同时仍需保留批评声音。该报道只描述讲话与座谈，未给出Press Council Bill或Mass Communications Bill的具体条款、时间表或表决安排，也未说明政府将如何落实。下一步可核查两个法案的官方文本与议会程序记录，并确认监管机构是否发布可操作指引。仅凭单一政府 broadcaster 转述，不能视为独立验证。",
+      "analysisEn": "If the minister's remarks reflect policy direction, media outlets and the public may face greater emphasis on fact-checking and content accountability while critical voices remain protected. The report describes only remarks and a dialogue; it gives no concrete provisions, timetable or voting steps for the Press Council Bill or Mass Communications Bill, nor how the government would implement them. A next verification step is to check official bill texts and parliamentary records and confirm whether regulators issue operational guidance. A single public broadcaster account cannot be treated as independent verification.",
+      "sourceSha256": "15bd9e21e5b0a27807d241b12a1bc91e256d5ef603c009768ddd09a264bfcf71",
+      "sourceTextChars": 1910,
+      "dateBasis": "URL-derived; event date requires review",
+      "evidenceId": "2572f08b26dbcffc5110:0"
+    },
+    {
+      "id": "516da6cc5f04dc513783",
+      "date": "2026-12-17",
+      "url": "https://www.technologykhabar.com/2026/12/17/263401/",
+      "sourceId": "np-technologykhabar",
+      "sourceName": "TechnologyKhabar",
+      "sourceTier": "T2",
+      "title": "诺基亚将在芬兰裁减205个岗位",
+      "titleEn": "Nokia to cut 205 jobs in Finland",
+      "section": "竞争格局与设备商动态",
+      "sectionEn": "Competition & equipment vendors",
+      "status": "DeepSeek 正文分析 · 待 Codex 核验",
+      "statusEn": "DeepSeek article analysis · pending Codex review",
+      "summary": "据TechnologyKhabar引述路透社援引公司发言人的报道，网络设备制造商诺基亚将在芬兰裁减约205个岗位，并称该公司于10月启动的重组会谈已经结束。报道引述芬兰周报Talusselka称，多数受影响员工将接受自愿离职方案。报道还称，诺基亚去年在芬兰雇佣约6785人，全球员约78000人。文中同时出现多条无关推荐链接，未提供更多裁员细节或运营影响说明。",
+      "summaryEn": "TechnologyKhabar, citing Reuters and a company spokesperson, reports that network equipment maker Nokia will cut about 205 jobs in Finland and that restructuring talks begun in October have concluded. It cites Finnish weekly Talouselka as saying most affected employees will accept voluntary departure packages. The report also states Nokia employed about 6,785 people in Finland last year and about 78,000 worldwide. The page also carries unrelated recommendation links and gives no further details on the cuts or operational impact.",
+      "analysis": "若裁员属实，诺基亚4G和5G设备业务的人员安排可能出现调整，芬兰相关供应商、承包商和客户可能关注交付与支持是否受影响。但报道仅说明裁员数量和自愿离职方案，未披露部门分布、研发或制造环节变化，也无官方公告细节。下一步应核对诺基亚正式新闻稿或监管披露，并查看芬兰工会及员工代表的最新说明。相比其他运营商或政府事件，该报道的关注点在于诺基亚作为全球网络设备供应商的 workforce 变化，而非尼泊尔本土运营商或监管行动。建议在产品交付、厂商支持承诺和本地团队是否受影响方面保持条件性判断，避免以一则转述作为确定结论。",
+      "analysisEn": "If the cuts are confirmed, Nokia's 4G and 5G equipment operations may see changes in staffing, and Finnish suppliers, contractors and customers may watch whether delivery and support are affected. The report gives only the number of cuts and the voluntary departure scheme, with no breakdown by unit, R&D or manufacturing changes and no official release details. A next verification step is to check Nokia's formal statement or regulatory disclosure and the latest account from Finnish unions or employee representatives. Compared with local Nepali operator or government items, this report concerns workforce changes at a global network equipment vendor rather than a Nepali operator or regulatory action. Keep the judgment conditional and avoid treating one secondary report as a confirmed conclusion.",
+      "sourceSha256": "8860d59a0de23075f679e8a4820bd30cd1e94a3ecd7f0de044a007b9f2dbc166",
+      "sourceTextChars": 1278,
+      "dateBasis": "URL-derived; event date requires review",
+      "evidenceId": "516da6cc5f04dc513783:0"
+    }
+  ]
 }
