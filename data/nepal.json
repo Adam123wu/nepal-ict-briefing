@@ -44,15 +44,17 @@
   },
   "report": {
     "issue": "W51-52",
-    "generated": "2026-12-16",
+    "generated": "2026-12-17",
     "windowStart": "2026-12-12",
     "windowEnd": "2026-12-25",
     "period": "2026年12月12日—12月25日 · 尼泊尔独立版",
     "periodEn": "12–25 December 2026 · Nepal edition",
     "sourceFile": "nepal-w51-52.html",
-    "status": "12月16日复核：Nepal Telecom 198热线据报道维护后恢复；内阁公布用电税率、贷款及立法提案。",
-    "statusEn": "16 December review: Nepal Telecom 198 reportedly resumed after maintenance; the Cabinet announced electricity VAT, financing and legislative proposals.",
+    "status": "12月17日复核：最高法院就合同调查中收取员工手机要求政府说明；相关程序仍在进行。",
+    "statusEn": "17 December review: the Supreme Court sought a government explanation for phone seizures in the contract investigation; proceedings continue.",
     "summary": [
+      "合同调查后续：媒体称最高法院要求说明手机收取依据，12月21日听取双方意见；尚未发出临时禁令。",
+      "Daraz 与 DGO 宣布合作，通过电商渠道销售流媒体订阅；具体合同及收入未披露。",
       "内阁推荐九名尼泊尔驻外大使人选；议会听证、驻在国同意及总统正式任命仍待完成。",
       "Nepal Telecom 198热线因维护短暂停用，媒体报道运营商称现已恢复；具体时长待核。",
       "内阁宣布居民用电增值税调整、接受亚行水务贷款及拟提交两项修法草案；正式细则和立法程序待核。",
@@ -65,6 +67,8 @@
       "媒体称国家警戒中心调查基础设施部合同授予投诉，约60部员工手机被收取检查；调查结论和涉事合同尚未披露。"
     ],
     "summaryEn": [
+      "Contract investigation follow-up: media report the Supreme Court sought an explanation for phone seizures and will hear both sides on 21 December; no interim order has been issued.",
+      "Daraz and DGO announced streaming-subscription distribution through the marketplace; contract terms and revenue were not disclosed.",
       "Cabinet recommended nine Nepalese ambassadorial nominees; hearings, host-state consent and presidential appointments remain pending.",
       "Nepal Telecom’s 198 support line was briefly suspended for maintenance and the operator reportedly says it has resumed; the duration is unverified.",
       "The Cabinet announced household electricity VAT changes, a concessional ADB water-sector loan and two bills for submission; official rules and legislative steps need verification.",
@@ -298,20 +302,30 @@
               {
                 "id": "np-infrastructure-contract-investigation-20261213",
                 "date": "2026-12-13",
-                "title": "媒体：基础设施部合同授予受调查，监察中心请求警方技术协助",
-                "titleEn": "Media: contract-award investigation at infrastructure ministry prompts police technical assistance",
-                "badge": "媒体引述官员 · 调查中",
-                "badgeEn": "Media citing officials · investigation underway",
-                "text": "《加德满都邮报》12月13日报道，国家警戒中心（National Vigilance Centre）在接到有关合同授予涉嫌违规的投诉后展开调查，并请求警方协助检查材料。报道引述政府消息人士称，至少60名基础设施发展部员工涉及调查，警方收取约60部手机供检查；警方人士表示，其工作是按警戒中心要求提供技术协助。报道未披露具体合同、涉事项目或调查结论；调查和投诉不等于犯罪事实成立、起诉或定罪。",
-                "textEn": "The Kathmandu Post reported on 13 December that the National Vigilance Centre opened an investigation following a complaint alleging irregularities in contract awards and requested police assistance to examine material. Citing a government source, the report said at least 60 Ministry of Infrastructure Development employees were under investigation and police collected about 60 phones for examination. Police officials described their role as technical assistance requested by the centre. The report does not identify the contracts, affected projects or investigative findings; a complaint or investigation does not establish wrongdoing, charges or a conviction.",
-                "opportunity": "研判：调查可能影响相关合同的审查和推进节奏，但报道未说明哪些合同受影响，不能推定项目暂停或某家企业违规。跟踪警戒中心及采购方的正式结论、具体项目和后续采购公告；目前没有证据表明涉及 ICT 招标或设备订单。",
-                "opportunityEn": "Analysis: the investigation could affect scrutiny and progress of relevant contracts, but the report does not identify which contracts are affected, and neither project suspension nor wrongdoing by a company can be inferred. Monitor formal findings by the centre and procuring agencies, identified projects and subsequent procurement notices. No ICT tender or equipment order is established.",
+                "title": "合同授予调查后续：最高法院要求政府说明手机收取依据",
+                "titleEn": "Contract-award investigation: Supreme Court seeks explanation for phone seizures",
+                "badge": "媒体报道法院审查 · 尚无临时禁令",
+                "badgeEn": "Media report of court review · no interim order yet",
+                "text": "《加德满都邮报》12月13日报道，国家警戒中心（National Vigilance Centre）在接到有关合同授予涉嫌违规的投诉后展开调查，并请求警方协助检查材料。报道引述政府消息人士称，至少60名基础设施发展部员工涉及调查，警方收取约60部手机供检查；警方人士表示，其工作是按警戒中心要求提供技术协助。报道未披露具体合同、涉事项目或调查结论；调查和投诉不等于犯罪事实成立、起诉或定罪。 《加德满都邮报》12月17日报道，最高法院单一法官席于12月16日要求政府解释收取员工手机的法律依据，拟于12月21日听取双方意见后再决定是否发出临时令；报道引警方称截至12月14日晚共收取107部手机。NepaliTelecom 报道法院要求15天内书面答复。本次未取得法院原令；法院尚未认定收取行为违法，也未立即签发临时禁令。",
+                "textEn": "The Kathmandu Post reported on 13 December that the National Vigilance Centre opened an investigation following a complaint alleging irregularities in contract awards and requested police assistance to examine material. Citing a government source, the report said at least 60 Ministry of Infrastructure Development employees were under investigation and police collected about 60 phones for examination. Police officials described their role as technical assistance requested by the centre. The report does not identify the contracts, affected projects or investigative findings; a complaint or investigation does not establish wrongdoing, charges or a conviction. The Kathmandu Post reported on 17 December that a single Supreme Court bench on 16 December sought the government’s explanation of the legal basis for the phone seizures and scheduled a hearing of both sides for 21 December before deciding whether to issue an interim order. It cited police saying 107 phones had been taken by the evening of 14 December. NepaliTelecom reported a 15-day deadline for a written response. The court’s original order was not obtained; the court had not found the seizures unlawful or issued an immediate interim order.",
+                "opportunity": "研判：调查可能影响相关合同的审查和推进节奏，但报道未说明哪些合同受影响，不能推定项目暂停或某家企业违规。跟踪警戒中心及采购方的正式结论、具体项目和后续采购公告；目前没有证据表明涉及 ICT 招标或设备订单。 跟踪12月21日拟举行的听证、法院原始命令和政府正式答复，不预判隐私或采购调查结果。",
+                "opportunityEn": "Analysis: the investigation could affect scrutiny and progress of relevant contracts, but the report does not identify which contracts are affected, and neither project suspension nor wrongdoing by a company can be inferred. Monitor formal findings by the centre and procuring agencies, identified projects and subsequent procurement notices. No ICT tender or equipment order is established. Follow the planned 21 December hearing, the original court order and the government’s response without predicting a privacy or procurement-investigation outcome.",
                 "isCommercialOpportunity": false,
                 "links": [
                   {
                     "label": "Kathmandu Post：基础设施部合同授予调查报道（12月13日）",
                     "labelEn": "Kathmandu Post: infrastructure-ministry contract-award investigation (13 December)",
                     "url": "https://kathmandupost.com/national/2026/12/13/police-seize-phones-of-60-infrastructure-ministry-employees"
+                  },
+                  {
+                    "label": "Kathmandu Post：最高法院要求说明收取手机依据（12月17日）",
+                    "labelEn": "Kathmandu Post: Supreme Court questions phone seizures (17 December)",
+                    "url": "https://kathmandupost.com/national/2026/12/17/supreme-court-questions-seizure-of-civil-servants-phones"
+                  },
+                  {
+                    "label": "NepaliTelecom：法院要求书面答复（12月17日）",
+                    "labelEn": "NepaliTelecom: court seeks written explanation (17 December)",
+                    "url": "https://www.nepalitelecom.com/2026/12/seizure-of-civil-servants-mobile-phones-supreme-court-seeks-explanation.html"
                   }
                 ]
               },
@@ -353,6 +367,31 @@
             "category": "本国 ISP/DSP 和互联网运营商的投资动态",
             "categoryEn": "ISP and internet infrastructure investment",
             "items": [
+              {
+                "id": "np-daraz-dgo-digital-subscription-partnership-20261216",
+                "date": "2026-12-16",
+                "title": "Daraz 与 DGO 合作，在电商平台销售流媒体订阅",
+                "titleEn": "Daraz and DGO partner to distribute streaming subscriptions on the marketplace",
+                "badge": "媒体报道合作 · 运营数据与合同待核",
+                "badgeEn": "Reported partnership · operating data and contract unverified",
+                "text": "NepaliTelecom 于12月16日报道，Daraz Nepal 与数字娱乐平台 DGO 宣布合作，用户可通过 Daraz 购买 DGO 订阅，观看流媒体内容、体育及直播频道。ShareSansar 于12月17日亦报道了这一合作；两则报道可能基于同一企业公告，不作为两项独立合作计数。合作合同、实际订阅人数、交易金额和设备采购均未披露。",
+                "textEn": "NepaliTelecom reported on 16 December that Daraz Nepal and digital entertainment platform DGO announced a partnership enabling users to purchase DGO subscriptions through Daraz for streaming content, sports and live television. ShareSansar also reported the partnership on 17 December. The reports may draw on the same corporate announcement and are counted as one event. The contract, actual subscription uptake, transaction value and any equipment procurement were not disclosed.",
+                "opportunity": "研判：电商渠道与流媒体订阅结合，反映数字内容分销方式的变化；当前不能推断合作收入、客户增长或ICT设备订单。跟踪双方正式公告、订阅服务实际开通情况、套餐价格及后续明确采购文件。",
+                "opportunityEn": "Analysis: combining marketplace distribution with streaming subscriptions signals a change in digital-content distribution, but it does not establish partnership revenue, subscriber growth or an ICT equipment order. Follow official announcements, actual availability, package pricing and any subsequent procurement documents.",
+                "isCommercialOpportunity": false,
+                "links": [
+                  {
+                    "label": "NepaliTelecom：Daraz 与 DGO 订阅合作（12月16日）",
+                    "labelEn": "NepaliTelecom: Daraz–DGO subscription partnership (16 December)",
+                    "url": "https://www.nepalitelecom.com/2026/12/daraz-partners-with-dgo-to-offer-jiohotstar-movies-live-tv-and-sports-on-its-platform.html"
+                  },
+                  {
+                    "label": "ShareSansar：数字内容分销合作报道（12月17日）",
+                    "labelEn": "ShareSansar: digital-content distribution partnership (17 December)",
+                    "url": "https://www.sharesansar.com/index.php/newsdetail/daraz-nepal-adds-entertainment-subscriptions-to-its-growing-digital-goods-portfolio-2026-12-17"
+                  }
+                ]
+              },
               {
                 "id": "np-ispan-no-collective-tariff-decision-20261214",
                 "date": "2026-12-14",
@@ -428,26 +467,28 @@
       }
     },
     "stats": {
-      "news": 10,
+      "news": 11,
       "opportunities": 0,
       "telegram": 0,
       "countryCounts": {
-        "np": 10
+        "np": 11
       }
     }
   },
   "issues": [
     {
       "issue": "W51-52",
-      "generated": "2026-12-16",
+      "generated": "2026-12-17",
       "windowStart": "2026-12-12",
       "windowEnd": "2026-12-25",
       "period": "2026年12月12日—12月25日 · 尼泊尔独立版",
       "periodEn": "12–25 December 2026 · Nepal edition",
       "sourceFile": "nepal-w51-52.html",
-      "status": "12月16日复核：Nepal Telecom 198热线据报道维护后恢复；内阁公布用电税率、贷款及立法提案。",
-      "statusEn": "16 December review: Nepal Telecom 198 reportedly resumed after maintenance; the Cabinet announced electricity VAT, financing and legislative proposals.",
+      "status": "12月17日复核：最高法院就合同调查中收取员工手机要求政府说明；相关程序仍在进行。",
+      "statusEn": "17 December review: the Supreme Court sought a government explanation for phone seizures in the contract investigation; proceedings continue.",
       "summary": [
+        "合同调查后续：媒体称最高法院要求说明手机收取依据，12月21日听取双方意见；尚未发出临时禁令。",
+        "Daraz 与 DGO 宣布合作，通过电商渠道销售流媒体订阅；具体合同及收入未披露。",
         "内阁推荐九名尼泊尔驻外大使人选；议会听证、驻在国同意及总统正式任命仍待完成。",
         "Nepal Telecom 198热线因维护短暂停用，媒体报道运营商称现已恢复；具体时长待核。",
         "内阁宣布居民用电增值税调整、接受亚行水务贷款及拟提交两项修法草案；正式细则和立法程序待核。",
@@ -460,6 +501,8 @@
         "媒体称国家警戒中心调查基础设施部合同授予投诉，约60部员工手机被收取检查；调查结论和涉事合同尚未披露。"
       ],
       "summaryEn": [
+        "Contract investigation follow-up: media report the Supreme Court sought an explanation for phone seizures and will hear both sides on 21 December; no interim order has been issued.",
+        "Daraz and DGO announced streaming-subscription distribution through the marketplace; contract terms and revenue were not disclosed.",
         "Cabinet recommended nine Nepalese ambassadorial nominees; hearings, host-state consent and presidential appointments remain pending.",
         "Nepal Telecom’s 198 support line was briefly suspended for maintenance and the operator reportedly says it has resumed; the duration is unverified.",
         "The Cabinet announced household electricity VAT changes, a concessional ADB water-sector loan and two bills for submission; official rules and legislative steps need verification.",
@@ -693,20 +736,30 @@
                 {
                   "id": "np-infrastructure-contract-investigation-20261213",
                   "date": "2026-12-13",
-                  "title": "媒体：基础设施部合同授予受调查，监察中心请求警方技术协助",
-                  "titleEn": "Media: contract-award investigation at infrastructure ministry prompts police technical assistance",
-                  "badge": "媒体引述官员 · 调查中",
-                  "badgeEn": "Media citing officials · investigation underway",
-                  "text": "《加德满都邮报》12月13日报道，国家警戒中心（National Vigilance Centre）在接到有关合同授予涉嫌违规的投诉后展开调查，并请求警方协助检查材料。报道引述政府消息人士称，至少60名基础设施发展部员工涉及调查，警方收取约60部手机供检查；警方人士表示，其工作是按警戒中心要求提供技术协助。报道未披露具体合同、涉事项目或调查结论；调查和投诉不等于犯罪事实成立、起诉或定罪。",
-                  "textEn": "The Kathmandu Post reported on 13 December that the National Vigilance Centre opened an investigation following a complaint alleging irregularities in contract awards and requested police assistance to examine material. Citing a government source, the report said at least 60 Ministry of Infrastructure Development employees were under investigation and police collected about 60 phones for examination. Police officials described their role as technical assistance requested by the centre. The report does not identify the contracts, affected projects or investigative findings; a complaint or investigation does not establish wrongdoing, charges or a conviction.",
-                  "opportunity": "研判：调查可能影响相关合同的审查和推进节奏，但报道未说明哪些合同受影响，不能推定项目暂停或某家企业违规。跟踪警戒中心及采购方的正式结论、具体项目和后续采购公告；目前没有证据表明涉及 ICT 招标或设备订单。",
-                  "opportunityEn": "Analysis: the investigation could affect scrutiny and progress of relevant contracts, but the report does not identify which contracts are affected, and neither project suspension nor wrongdoing by a company can be inferred. Monitor formal findings by the centre and procuring agencies, identified projects and subsequent procurement notices. No ICT tender or equipment order is established.",
+                  "title": "合同授予调查后续：最高法院要求政府说明手机收取依据",
+                  "titleEn": "Contract-award investigation: Supreme Court seeks explanation for phone seizures",
+                  "badge": "媒体报道法院审查 · 尚无临时禁令",
+                  "badgeEn": "Media report of court review · no interim order yet",
+                  "text": "《加德满都邮报》12月13日报道，国家警戒中心（National Vigilance Centre）在接到有关合同授予涉嫌违规的投诉后展开调查，并请求警方协助检查材料。报道引述政府消息人士称，至少60名基础设施发展部员工涉及调查，警方收取约60部手机供检查；警方人士表示，其工作是按警戒中心要求提供技术协助。报道未披露具体合同、涉事项目或调查结论；调查和投诉不等于犯罪事实成立、起诉或定罪。 《加德满都邮报》12月17日报道，最高法院单一法官席于12月16日要求政府解释收取员工手机的法律依据，拟于12月21日听取双方意见后再决定是否发出临时令；报道引警方称截至12月14日晚共收取107部手机。NepaliTelecom 报道法院要求15天内书面答复。本次未取得法院原令；法院尚未认定收取行为违法，也未立即签发临时禁令。",
+                  "textEn": "The Kathmandu Post reported on 13 December that the National Vigilance Centre opened an investigation following a complaint alleging irregularities in contract awards and requested police assistance to examine material. Citing a government source, the report said at least 60 Ministry of Infrastructure Development employees were under investigation and police collected about 60 phones for examination. Police officials described their role as technical assistance requested by the centre. The report does not identify the contracts, affected projects or investigative findings; a complaint or investigation does not establish wrongdoing, charges or a conviction. The Kathmandu Post reported on 17 December that a single Supreme Court bench on 16 December sought the government’s explanation of the legal basis for the phone seizures and scheduled a hearing of both sides for 21 December before deciding whether to issue an interim order. It cited police saying 107 phones had been taken by the evening of 14 December. NepaliTelecom reported a 15-day deadline for a written response. The court’s original order was not obtained; the court had not found the seizures unlawful or issued an immediate interim order.",
+                  "opportunity": "研判：调查可能影响相关合同的审查和推进节奏，但报道未说明哪些合同受影响，不能推定项目暂停或某家企业违规。跟踪警戒中心及采购方的正式结论、具体项目和后续采购公告；目前没有证据表明涉及 ICT 招标或设备订单。 跟踪12月21日拟举行的听证、法院原始命令和政府正式答复，不预判隐私或采购调查结果。",
+                  "opportunityEn": "Analysis: the investigation could affect scrutiny and progress of relevant contracts, but the report does not identify which contracts are affected, and neither project suspension nor wrongdoing by a company can be inferred. Monitor formal findings by the centre and procuring agencies, identified projects and subsequent procurement notices. No ICT tender or equipment order is established. Follow the planned 21 December hearing, the original court order and the government’s response without predicting a privacy or procurement-investigation outcome.",
                   "isCommercialOpportunity": false,
                   "links": [
                     {
                       "label": "Kathmandu Post：基础设施部合同授予调查报道（12月13日）",
                       "labelEn": "Kathmandu Post: infrastructure-ministry contract-award investigation (13 December)",
                       "url": "https://kathmandupost.com/national/2026/12/13/police-seize-phones-of-60-infrastructure-ministry-employees"
+                    },
+                    {
+                      "label": "Kathmandu Post：最高法院要求说明收取手机依据（12月17日）",
+                      "labelEn": "Kathmandu Post: Supreme Court questions phone seizures (17 December)",
+                      "url": "https://kathmandupost.com/national/2026/12/17/supreme-court-questions-seizure-of-civil-servants-phones"
+                    },
+                    {
+                      "label": "NepaliTelecom：法院要求书面答复（12月17日）",
+                      "labelEn": "NepaliTelecom: court seeks written explanation (17 December)",
+                      "url": "https://www.nepalitelecom.com/2026/12/seizure-of-civil-servants-mobile-phones-supreme-court-seeks-explanation.html"
                     }
                   ]
                 },
@@ -748,6 +801,31 @@
               "category": "本国 ISP/DSP 和互联网运营商的投资动态",
               "categoryEn": "ISP and internet infrastructure investment",
               "items": [
+                {
+                  "id": "np-daraz-dgo-digital-subscription-partnership-20261216",
+                  "date": "2026-12-16",
+                  "title": "Daraz 与 DGO 合作，在电商平台销售流媒体订阅",
+                  "titleEn": "Daraz and DGO partner to distribute streaming subscriptions on the marketplace",
+                  "badge": "媒体报道合作 · 运营数据与合同待核",
+                  "badgeEn": "Reported partnership · operating data and contract unverified",
+                  "text": "NepaliTelecom 于12月16日报道，Daraz Nepal 与数字娱乐平台 DGO 宣布合作，用户可通过 Daraz 购买 DGO 订阅，观看流媒体内容、体育及直播频道。ShareSansar 于12月17日亦报道了这一合作；两则报道可能基于同一企业公告，不作为两项独立合作计数。合作合同、实际订阅人数、交易金额和设备采购均未披露。",
+                  "textEn": "NepaliTelecom reported on 16 December that Daraz Nepal and digital entertainment platform DGO announced a partnership enabling users to purchase DGO subscriptions through Daraz for streaming content, sports and live television. ShareSansar also reported the partnership on 17 December. The reports may draw on the same corporate announcement and are counted as one event. The contract, actual subscription uptake, transaction value and any equipment procurement were not disclosed.",
+                  "opportunity": "研判：电商渠道与流媒体订阅结合，反映数字内容分销方式的变化；当前不能推断合作收入、客户增长或ICT设备订单。跟踪双方正式公告、订阅服务实际开通情况、套餐价格及后续明确采购文件。",
+                  "opportunityEn": "Analysis: combining marketplace distribution with streaming subscriptions signals a change in digital-content distribution, but it does not establish partnership revenue, subscriber growth or an ICT equipment order. Follow official announcements, actual availability, package pricing and any subsequent procurement documents.",
+                  "isCommercialOpportunity": false,
+                  "links": [
+                    {
+                      "label": "NepaliTelecom：Daraz 与 DGO 订阅合作（12月16日）",
+                      "labelEn": "NepaliTelecom: Daraz–DGO subscription partnership (16 December)",
+                      "url": "https://www.nepalitelecom.com/2026/12/daraz-partners-with-dgo-to-offer-jiohotstar-movies-live-tv-and-sports-on-its-platform.html"
+                    },
+                    {
+                      "label": "ShareSansar：数字内容分销合作报道（12月17日）",
+                      "labelEn": "ShareSansar: digital-content distribution partnership (17 December)",
+                      "url": "https://www.sharesansar.com/index.php/newsdetail/daraz-nepal-adds-entertainment-subscriptions-to-its-growing-digital-goods-portfolio-2026-12-17"
+                    }
+                  ]
+                },
                 {
                   "id": "np-ispan-no-collective-tariff-decision-20261214",
                   "date": "2026-12-14",
@@ -823,11 +901,11 @@
         }
       },
       "stats": {
-        "news": 10,
+        "news": 11,
         "opportunities": 0,
         "telegram": 0,
         "countryCounts": {
-          "np": 10
+          "np": 11
         }
       },
       "current": true
@@ -7378,12 +7456,12 @@
     ],
     "status": {
       "version": 1,
-      "lastCheckedAt": "2026-12-16T18:12:07+05:45",
+      "lastCheckedAt": "2026-12-17T13:04:45+05:45",
       "topics": {
         "ntc-realtime-billing-tender": {
           "reportItemId": "np-ntc-crtb-tender-20260923",
           "fingerprint": "913208cbed153a09e73c2c1adce7e714b04a756ec5c43f16cea92070480bbaf4",
-          "lastCheckedAt": "2026-12-16T18:12:07+05:45",
+          "lastCheckedAt": "2026-12-17T13:04:45+05:45",
           "lastChangeAt": "2026-10-20T11:48:26+05:45",
           "evidenceUrls": []
         }
