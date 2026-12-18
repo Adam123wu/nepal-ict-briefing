@@ -1,14 +1,17 @@
 {
   "issue": "W51-52",
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "windowStart": "2026-12-12",
   "windowEnd": "2026-12-25",
   "period": "2026年12月12日—12月25日 · 尼泊尔独立版",
   "periodEn": "12–25 December 2026 · Nepal edition",
   "sourceFile": "nepal-w51-52.html",
-  "status": "12月17日复核：最高法院就合同调查中收取员工手机要求政府说明；相关程序仍在进行。",
-  "statusEn": "17 December review: the Supreme Court sought a government explanation for phone seizures in the contract investigation; proceedings continue.",
+  "status": "12月18日复核：新增网络安全监测现状与5G监管和运营商立场，具体项目及采购待核。",
+  "statusEn": "18 December review: added cybersecurity monitoring and 5G regulator/operator positions; specific projects and procurement remain unverified.",
   "summary": [
+    "媒体梳理5G频谱及投资问题；460亿卢比为历史估算，不是新预算。",
+    "网络安全中心负责人称约21个机构系统已接入监测，接入时间及效果待核。",
+    "总统12月17日正式任命并主持四名驻美、韩、西班牙及斯里兰卡大使宣誓；赴任和递交国书时间待核。",
     "合同调查后续：媒体称最高法院要求说明手机收取依据，12月21日听取双方意见；尚未发出临时禁令。",
     "Daraz 与 DGO 宣布合作，通过电商渠道销售流媒体订阅；具体合同及收入未披露。",
     "内阁推荐九名尼泊尔驻外大使人选；议会听证、驻在国同意及总统正式任命仍待完成。",
@@ -23,6 +26,9 @@
     "媒体称国家警戒中心调查基础设施部合同授予投诉，约60部员工手机被收取检查；调查结论和涉事合同尚未披露。"
   ],
   "summaryEn": [
+    "Media review unresolved 5G spectrum and investment issues; NPR 46 billion is a historical estimate, not a new budget.",
+    "The cybersecurity centre chief says about 21 institutional systems are connected to monitoring; integration dates and performance await verification.",
+    "On 17 December the President appointed and swore in ambassadors to the United States, South Korea, Spain and Sri Lanka; arrival and credentials remain unverified.",
     "Contract investigation follow-up: media report the Supreme Court sought an explanation for phone seizures and will hear both sides on 21 December; no interim order has been issued.",
     "Daraz and DGO announced streaming-subscription distribution through the marketplace; contract terms and revenue were not disclosed.",
     "Cabinet recommended nine Nepalese ambassadorial nominees; hearings, host-state consent and presidential appointments remain pending.",
@@ -46,6 +52,36 @@
           "category": "本国运营商最新动态",
           "categoryEn": "Operator developments",
           "items": [
+            {
+              "id": "np-5g-operator-regulatory-positions-20261218",
+              "date": "2026-12-18",
+              "title": "媒体梳理5G进展：频谱、投资和商业模式待明确",
+              "titleEn": "Media reviews Nepal 5G outlook amid unresolved spectrum and investment questions",
+              "badge": "媒体转述 · 历史估算非新预算",
+              "badgeEn": "Media attribution · historical estimate is not a new budget",
+              "text": "OnlineKhabar 12月18日报道，尼泊尔电信管理局（NTA）发言人称已识别可用于5G的频段并准备拍卖程序；Nepal Telecom 发言人称仍需明确频谱、架构及成本，Ncell 官员对试验许可和回报提出关切。监管准备和运营商评估均有既往背景，不代表本期已拍卖频谱、确定投资或启动商用。报道所引全国5G投资约460亿尼泊尔卢比为历史测算，2025年已有报道，不是本期新增预算；原始研究和当前假设尚未核实。",
+              "textEn": "OnlineKhabar reported on 18 December that a Nepal Telecommunications Authority spokesperson said potential 5G spectrum bands and auction procedures had been prepared. A Nepal Telecom spokesperson said spectrum, architecture and cost still needed clarification, while an Ncell official raised trial-permission and return concerns. The regulatory preparations and assessments have prior history; they do not establish a new auction, investment decision or commercial launch. The reported estimate of roughly NPR 46 billion for nationwide 5G was already reported in 2025 and is not a new budget; the original study and current assumptions remain unverified.",
+              "opportunity": "研判：频谱、网络共享与融资条件可能影响未来部署；目前没有具体采购或厂商授标。跟踪NTA正式拍卖公告、运营商投资计划和招标文件，核实历史估算范围。",
+              "opportunityEn": "Analysis: spectrum, network sharing and financing may affect rollout; no specific procurement or vendor award is established. Track formal NTA auction notices, operator investment plans and tenders, and verify the historical estimate’s scope.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "OnlineKhabar：5G进展报道（12月18日）",
+                  "labelEn": "OnlineKhabar: 5G outlook (18 December)",
+                  "url": "https://english.onlinekhabar.com/nepal-5g-stalls-over-investment.html"
+                },
+                {
+                  "label": "New Business Age：既有投资估算（2025年）",
+                  "labelEn": "New Business Age: previous investment estimate (2025)",
+                  "url": "https://www.newbusinessage.com/news/44186/nepals-5g-plans-face-uncertainty-amid-financial-strain-and-policy-gaps/"
+                },
+                {
+                  "label": "Kathmandu Post：既有频谱拍卖准备（2026年6月）",
+                  "labelEn": "Kathmandu Post: previous auction preparations (June 2026)",
+                  "url": "https://kathmandupost.com/science-technology/2026/06/21/nta-says-it-is-ready-for-5g-spectrum-auction"
+                }
+              ]
+            },
             {
               "id": "np-ntc-198-maintenance-restored-20261216",
               "date": "2026-12-16",
@@ -114,6 +150,31 @@
           "category": "本国部委最新动态",
           "categoryEn": "Ministry and regulator developments",
           "items": [
+            {
+              "id": "np-ncsc-integrated-systems-statement-20261218",
+              "date": "2026-12-18",
+              "title": "网络安全中心负责人称约21个机构系统已接入监测",
+              "titleEn": "Cybersecurity centre chief says about 21 institutional systems are connected to monitoring",
+              "badge": "官员接受媒体采访 · 接入日期待核",
+              "badgeEn": "Official comments reported by media · integration dates unverified",
+              "text": "《加德满都邮报》12月18日报道，尼泊尔国家网络安全中心负责人 Anil Kumar Dutta 称，约21个政府及机构系统已接入中心安全监测，更多系统正分阶段接入。他称中心向机构发出风险提示并协助处理。该数字是媒体转述的现状，不代表21套系统在12月18日新增接入；系统清单、接入日期及检测效果尚未独立核实。",
+              "textEn": "The Kathmandu Post reported on 18 December that National Cyber Security Centre chief Anil Kumar Dutta said approximately 21 government and institutional systems had been integrated into the centre’s security monitoring, with further systems being connected in phases. He said the centre alerts agencies to risks and assists with response. This is a media-reported current figure, not evidence that 21 systems were newly connected on 18 December. The system list, integration dates and actual detection performance were not independently verified.",
+              "opportunity": "研判：集中监测扩展可能涉及系统接入和告警处置需求，但报道没有披露采购范围、预算或供应商。跟踪中心公告和采购文件，核实系统范围与项目阶段；官员表态不构成订单或中标。",
+              "opportunityEn": "Analysis: expanded central monitoring may involve integration and alert-response needs, but the report gives no procurement scope, budget or vendors. Follow official notices and procurement documents to verify system scope and project stage; the statement is not an order or award.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "Kathmandu Post：网络安全中心监测接入（12月18日）",
+                  "labelEn": "Kathmandu Post: cybersecurity monitoring integration (18 December)",
+                  "url": "https://kathmandupost.com/science-technology/2026/12/18/cyberattacks-expose-vulnerabilities-across-aviation-banking-and-food-supply-chains-globally"
+                },
+                {
+                  "label": "尼泊尔国家网络安全中心官网",
+                  "labelEn": "Nepal National Cyber Security Centre",
+                  "url": "https://www.ncsc.gov.np/"
+                }
+              ]
+            },
             {
               "id": "np-press-council-minister-remarks-20261212",
               "date": "2026-12-12",
@@ -185,6 +246,36 @@
           "category": "本国政治与大选进展及内幕",
           "categoryEn": "Politics and elections",
           "items": [
+            {
+              "id": "np-four-ambassadors-appointed-20261217",
+              "date": "2026-12-17",
+              "title": "总统正式任命四名驻外大使并主持宣誓",
+              "titleEn": "President appoints and swears in four ambassadors",
+              "badge": "总统府公告 · 抵任与递交国书待核",
+              "badgeEn": "President’s Office announcements · arrival and credentials unverified",
+              "text": "尼泊尔总统府12月17日公告称，总统依宪法第282条第1款、根据内阁建议，正式任命 Chiran Jung Thapa 为驻美国大使、Sangam Shrestha 为驻韩国大使、Prapti Sherchan 为驻西班牙大使、Manchala Kumari Jha 为驻斯里兰卡大使。总统府另公告四人同日在总统面前宣誓。这四人与12月16日内阁另行推荐的九名驻外大使候选人属于不同人选；驻在国抵任及递交国书时间尚未核实。",
+              "textEn": "The President’s Office announced on 17 December that the President formally appointed Chiran Jung Thapa as ambassador to the United States, Sangam Shrestha to South Korea, Prapti Sherchan to Spain and Manchala Kumari Jha to Sri Lanka on the Cabinet’s recommendation under Article 282(1) of the Constitution. A separate presidential announcement says all four took the oath before the President that day. These appointees are distinct from the nine ambassadorial nominees recommended by the Cabinet on 16 December; arrival in the host countries and presentation of credentials have not been verified.",
+              "opportunity": "研判：四项正式任命及宣誓更新了外交人事进度；不能据此推断投资协议或 ICT 采购。跟踪使馆及驻在国官方公告，确认赴任、递交国书和后续经贸议程。",
+              "opportunityEn": "Analysis: these appointments and oaths update diplomatic staffing; they do not establish investment agreements or ICT procurement. Follow embassy and receiving-state announcements for arrival, presentation of credentials and subsequent economic and trade agendas.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "总统府：正式任命四名驻外大使（12月17日）",
+                  "labelEn": "President’s Office: appointment of four resident ambassadors (17 December)",
+                  "url": "https://president.gov.np/%e0%a4%86%e0%a4%b5%e0%a4%be%e0%a4%b8%e0%a5%80%e0%a4%af-%e0%a4%b0%e0%a4%be%e0%a4%9c%e0%a4%a6%e0%a5%82%e0%a4%a4-%e0%a4%aa%e0%a4%a6%e0%a4%ae%e0%a4%be-%e0%a4%a8%e0%a4%bf%e0%a4%af%e0%a5%81%e0%a4%95-5/"
+                },
+                {
+                  "label": "总统府：四名新任大使宣誓（12月17日）",
+                  "labelEn": "President’s Office: four ambassadors take oath (17 December)",
+                  "url": "https://president.gov.np/%e0%a4%a8%e0%a4%b5%e0%a4%a8%e0%a4%bf%e0%a4%af%e0%a5%81%e0%a4%95%e0%a5%8d%e0%a4%a4-%e0%a4%b0%e0%a4%be%e0%a4%9c%e0%a4%a6%e0%a5%82%e0%a4%a4%e0%a4%b9%e0%a4%b0%e0%a5%82%e0%a4%ac%e0%a4%be%e0%a4%9f-4/"
+                },
+                {
+                  "label": "Kathmandu Post：四名大使任命报道",
+                  "labelEn": "Kathmandu Post: appointments to four missions",
+                  "url": "https://kathmandupost.com/national/2026/12/17/president-appoints-ambassadors-to-four-countries"
+                }
+              ]
+            },
             {
               "id": "np-nine-ambassadors-nominated-20261216",
               "date": "2026-12-16",
@@ -423,11 +514,11 @@
     }
   },
   "stats": {
-    "news": 11,
+    "news": 14,
     "opportunities": 0,
     "telegram": 0,
     "countryCounts": {
-      "np": 11
+      "np": 14
     }
   }
 }
