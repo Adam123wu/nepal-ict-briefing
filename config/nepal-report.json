@@ -1,14 +1,16 @@
 {
   "issue": "W51-52",
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "windowStart": "2026-12-12",
   "windowEnd": "2026-12-25",
   "period": "2026年12月12日—12月25日 · 尼泊尔独立版",
   "periodEn": "12–25 December 2026 · Nepal edition",
   "sourceFile": "nepal-w51-52.html",
-  "status": "12月18日复核：新增网络安全监测现状与5G监管和运营商立场，具体项目及采购待核。",
-  "statusEn": "18 December review: added cybersecurity monitoring and 5G regulator/operator positions; specific projects and procurement remain unverified.",
+  "status": "12月19日复核：新增政务投诉平台 AI 试点及外长出访动态；采购和调查结论均待核。",
+  "statusEn": "Reviewed 19 December: added the government grievance AI pilot and foreign minister’s mission; procurement and inquiry findings remain unconfirmed.",
   "summary": [
+    "首相办公室称政务投诉平台 AI 整合试点已完成，全面运行有待条例获批。",
+    "四名尼泊尔维和人员遇袭身亡，外长出访并呼吁联合国主导独立调查；事件责任仍待核查。",
     "媒体梳理5G频谱及投资问题；460亿卢比为历史估算，不是新预算。",
     "网络安全中心负责人称约21个机构系统已接入监测，接入时间及效果待核。",
     "总统12月17日正式任命并主持四名驻美、韩、西班牙及斯里兰卡大使宣誓；赴任和递交国书时间待核。",
@@ -26,6 +28,8 @@
     "媒体称国家警戒中心调查基础设施部合同授予投诉，约60部员工手机被收取检查；调查结论和涉事合同尚未披露。"
   ],
   "summaryEn": [
+    "The Prime Minister’s Office says its AI-enabled grievance integration pilot is complete; full operation depends on approval of the regulations.",
+    "Four Nepali peacekeepers were killed; the foreign minister visited the region and called for a UN-led independent investigation, with responsibility still under inquiry.",
     "Media review unresolved 5G spectrum and investment issues; NPR 46 billion is a historical estimate, not a new budget.",
     "The cybersecurity centre chief says about 21 institutional systems are connected to monitoring; integration dates and performance await verification.",
     "On 17 December the President appointed and swore in ambassadors to the United States, South Korea, Spain and Sri Lanka; arrival and credentials remain unverified.",
@@ -151,6 +155,36 @@
           "categoryEn": "Ministry and regulator developments",
           "items": [
             {
+              "id": "np-hello-sarkar-ai-integration-plan-20261218",
+              "date": "2026-12-18",
+              "title": "首相办公室推进政务投诉平台整合与 AI 试点",
+              "titleEn": "Prime Minister’s Office advances grievance-platform integration and AI pilot",
+              "badge": "官员通报 · 条例草案未获批",
+              "badgeEn": "Official briefing · regulations remain in draft",
+              "text": "12月18日，TechPana 引述首相办公室发言人 Hem Raj Aryal 在例行发布会上的表态称，政府正整合 Hello Sarkar、Nagarik App 和投诉门户并引入 AI，相关试点测试已完成；全面运行仍取决于拟议《投诉管理和运营条例》获内阁通过。政府计划在系统全面实施后向投诉人提供一小时内的初步回复。People’s Review 同日报道称条例草案已送财政部及法律部征求意见；尼泊尔公共广播对发布会的报道亦确认 Hello Sarkar 正与统一投诉机制对接。上述均为政府表态和媒体报道，未取得试点评估、正式批准文件或全面上线证据；一小时是初步回复目标，不是所有投诉的解决时限。",
+              "textEn": "On 18 December, TechPana reported that Prime Minister’s Office spokesperson Hem Raj Aryal told a regular briefing that the government was integrating Hello Sarkar, the Nagarik App and the grievance portal with AI and that a pilot had been completed. He said full operation would depend on Cabinet approval of the proposed grievance-management regulations. The government plans an initial response within one hour once the integrated system is fully implemented. People’s Review reported that the draft was sent to the finance and law ministries for comments; Public Service Broadcasting also reported that Hello Sarkar was being aligned with an integrated grievance mechanism. These are official statements reported by media: the pilot evaluation, final approval and evidence of full launch were not obtained. One hour is an initial-response target, not a deadline for resolving every grievance.",
+              "opportunity": "研判：潜在客户为首相办公室及参与投诉处置的政府部门，系统整合、工单流转及多渠道服务可能形成后续需求，但目前处于试点与规则草案阶段。报道未披露采购范围、预算、采购编号或供应商，也未证实新的招标或授标。跟踪内阁决定、正式技术方案、既有系统责任分工和 Bolpatra 采购公告；关注数据保护、与现有平台互通及运营维护要求。",
+              "opportunityEn": "Analysis: potential customers include the Prime Minister’s Office and agencies handling grievances; system integration, case routing and multichannel services may create future needs. The initiative remains at the pilot and draft-regulation stage. The reports disclose no procurement scope, budget, tender identifier or vendor and do not establish a new tender or award. Follow Cabinet decisions, formal technical specifications, responsibility for existing systems and Bolpatra notices; assess data protection, interoperability and maintenance requirements.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "TechPana：首相办公室关于 AI 试点和整合的表态（12月18日）",
+                  "labelEn": "TechPana: PM Office briefing on AI pilot and integration (18 December)",
+                  "url": "https://techpana.com/en/hello-sarkar-nagarik-app-ai-integration/"
+                },
+                {
+                  "label": "People’s Review：条例草案及征求意见（12月18日）",
+                  "labelEn": "People’s Review: draft regulations and consultation (18 December)",
+                  "url": "https://peoplesreview.com.np/2026/12/18/hello-sarkar-to-be-developed-into-integrated-citizen-assistance-and-grievance-management-system/"
+                },
+                {
+                  "label": "尼泊尔公共广播：首相办公室每周进展（12月18日）",
+                  "labelEn": "Public Service Broadcasting: PM Office weekly progress (18 December)",
+                  "url": "https://radionepalonline.com/en/2026/12/18/440235.html"
+                }
+              ]
+            },
+            {
               "id": "np-ncsc-integrated-systems-statement-20261218",
               "date": "2026-12-18",
               "title": "网络安全中心负责人称约21个机构系统已接入监测",
@@ -246,6 +280,36 @@
           "category": "本国政治与大选进展及内幕",
           "categoryEn": "Politics and elections",
           "items": [
+            {
+              "id": "np-foreign-minister-peacekeeper-mission-20261219",
+              "date": "2026-12-19",
+              "title": "四名尼泊尔维和人员遇袭身亡：外长出访并呼吁联合国主导独立调查",
+              "titleEn": "Nepal’s foreign minister visits region and seeks UN-led inquiry after four peacekeepers killed",
+              "badge": "外交部公告与媒体后续 · 事件调查进行中",
+              "badgeEn": "Foreign Ministry statement and media follow-up · investigations ongoing",
+              "text": "尼泊尔外交部12月18日称，12月16日叙利亚南部联合国脱离接触观察员部队（UNDOF）据点遭炮击，四名尼泊尔维和人员死亡、11人受伤；外长 Shisir Khanal 率团赴叙利亚和以色列，拟会见官员并探望伤者。《加德满都邮报》19日报道代表团已出发。路透社19日报道，Khanal 在大马士革呼吁联合国主导独立调查；以军称炮弹误击并已展开调查，联合国维和部门称 UNDOF 已启动调查并将召集调查委员会。误击说法属于以方表态，事件经过及责任仍待调查。",
+              "textEn": "Nepal’s Foreign Ministry said on 18 December that artillery fire hit a United Nations Disengagement Observer Force (UNDOF) position in southern Syria on 16 December, killing four Nepali peacekeepers and injuring eleven. It said Foreign Minister Shisir Khanal was leading a delegation to Syria and Israel for meetings and visits with the injured. The Kathmandu Post reported on 19 December that the delegation had departed. Reuters reported on 19 December that Khanal, in Damascus, called for an independent UN-led investigation. Israel’s military said the shell had hit the position inadvertently and that it had begun an investigation; the UN peacekeeping department said UNDOF had started its own inquiry and a UN board of inquiry would be convened. The claim of an inadvertent strike is Israel’s account; the circumstances and responsibility remain under investigation.",
+              "opportunity": "研判：这是尼泊尔重大外交及人员安全事件。后续跟踪联合国调查进展、正式结论及尼泊尔外交部通报；现有信息没有披露相关 ICT 采购或商业项目。",
+              "opportunityEn": "Analysis: this is a major Nepal diplomatic and personnel-safety development. Track the UN investigation, its formal findings and Nepal Foreign Ministry updates; no related ICT procurement or commercial project has been disclosed.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "尼泊尔外交部：外长出访公告（12月18日）",
+                  "labelEn": "Nepal Foreign Ministry: foreign minister’s visit (18 December)",
+                  "url": "https://www.mofa.gov.np/content/1948/press-release-fm-visit-to-syria-and-israel/"
+                },
+                {
+                  "label": "Kathmandu Post：外长率团出发并寻求独立调查（12月19日）",
+                  "labelEn": "Kathmandu Post: delegation departs and seeks independent inquiry (19 December)",
+                  "url": "https://kathmandupost.com/national/2026/12/19/khanal-heads-to-syria-israel-to-seek-international-probe-into-killing-of-four-soldiers"
+                },
+                {
+                  "label": "路透社：尼泊尔与叙利亚呼吁联合国主导调查（12月19日）",
+                  "labelEn": "Reuters: Nepal and Syria seek UN-led inquiry (19 December)",
+                  "url": "https://www.devdiscourse.com/article/international/4023507-syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers"
+                }
+              ]
+            },
             {
               "id": "np-four-ambassadors-appointed-20261217",
               "date": "2026-12-17",
@@ -514,11 +578,11 @@
     }
   },
   "stats": {
-    "news": 14,
+    "news": 16,
     "opportunities": 0,
     "telegram": 0,
     "countryCounts": {
-      "np": 14
+      "np": 16
     }
   }
 }
