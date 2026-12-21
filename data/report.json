@@ -1,14 +1,16 @@
 {
   "issue": "W51-52",
-  "generated": "2026-12-19",
+  "generated": "2026-12-21",
   "windowStart": "2026-12-12",
   "windowEnd": "2026-12-25",
   "period": "2026年12月12日—12月25日 · 尼泊尔独立版",
   "periodEn": "12–25 December 2026 · Nepal edition",
   "sourceFile": "nepal-w51-52.html",
-  "status": "12月19日复核：新增政务投诉平台 AI 试点及外长出访动态；采购和调查结论均待核。",
-  "statusEn": "Reviewed 19 December: added the government grievance AI pilot and foreign minister’s mission; procurement and inquiry findings remain unconfirmed.",
+  "status": "12月21日复核：新增数字支付合作、马德什省信任投票与组阁进展，并更新维和外交事件。",
+  "statusEn": "Reviewed 21 December: added a digital payments partnership and Madhesh government-formation developments, and updated the peacekeeping diplomatic event.",
   "summary": [
+    "媒体报道 eSewa 与 Citizens Bank 合作开发虚拟信用卡，服务上线情况待核。",
+    "马德什省首席部长未通过信任投票；省长邀请省议员提出组阁申请，继任人选待定。",
     "首相办公室称政务投诉平台 AI 整合试点已完成，全面运行有待条例获批。",
     "四名尼泊尔维和人员遇袭身亡，外长出访并呼吁联合国主导独立调查；事件责任仍待核查。",
     "媒体梳理5G频谱及投资问题；460亿卢比为历史估算，不是新预算。",
@@ -28,6 +30,8 @@
     "媒体称国家警戒中心调查基础设施部合同授予投诉，约60部员工手机被收取检查；调查结论和涉事合同尚未披露。"
   ],
   "summaryEn": [
+    "Media report an eSewa–Citizens Bank virtual credit card partnership; service availability remains unverified.",
+    "Madhesh Province’s chief minister lost a confidence vote; the provincial chief invited government-formation claims, with a successor not yet confirmed.",
     "The Prime Minister’s Office says its AI-enabled grievance integration pilot is complete; full operation depends on approval of the regulations.",
     "Four Nepali peacekeepers were killed; the foreign minister visited the region and called for a UN-led independent investigation, with responsibility still under inquiry.",
     "Media review unresolved 5G spectrum and investment issues; NPR 46 billion is a historical estimate, not a new budget.",
@@ -281,14 +285,44 @@
           "categoryEn": "Politics and elections",
           "items": [
             {
+              "id": "np-madhesh-confidence-vote-20261220",
+              "date": "2026-12-20",
+              "title": "马德什省首席部长信任投票失败，省长启动组阁程序",
+              "titleEn": "Madhesh chief minister loses confidence vote as provincial chief opens government formation",
+              "badge": "省议会投票 · 后续组阁待核",
+              "badgeEn": "Provincial assembly vote · government formation pending",
+              "text": "12月20日，马德什省首席部长 Saroj Kumar Yadav 在省议会信任投票中未能获得多数支持。《加德满都邮报》报道27票赞成；尼泊尔公共广播报道另有67人弃权、无人反对，省议长称100人出席、94人参与投票。Khabarhub 12月21日引述省长办公室声明报道，省长已邀请省议员依据宪法第168条第5款提出组阁申请。不同报道对省议会总席数有不同口径，本文不采用未经核实的总席数；尚无经核实的新任首席部长。",
+              "textEn": "On 20 December Madhesh Province Chief Minister Saroj Kumar Yadav failed to secure a majority in a provincial assembly confidence vote. The Kathmandu Post reported 27 votes in favour; Nepal Public Service Broadcasting reported 67 abstentions and no votes against, with the Speaker saying 100 members were present and 94 participated. On 21 December Khabarhub cited the provincial chief’s office as saying the chief had invited assembly members to stake claims to form a government under Article 168(5) of the constitution. Reports differ on the total number of assembly seats, so that figure is omitted; a new chief minister has not been verified.",
+              "opportunity": "研判：组阁结果可能影响省级政策与项目决策的连续性，具体影响取决于后续政府安排；现有报道没有披露相关 ICT 招标、供应商或项目变更。跟踪省长办公室正式决定、省议会进程及受影响项目公告。",
+              "opportunityEn": "Analysis: government formation may affect continuity of provincial policy and project decisions, depending on the subsequent arrangements. The reports disclose no related ICT tenders, vendors or project changes. Monitor the provincial chief’s formal decisions, assembly proceedings and any notices concerning affected projects.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "Kathmandu Post：马德什省首席部长信任投票失败（12月20日）",
+                  "labelEn": "Kathmandu Post: Madhesh chief minister loses confidence vote (20 December)",
+                  "url": "https://kathmandupost.com/national/2026/12/20/madhesh-chief-minister-loses-confidence-vote-automatically-ousted"
+                },
+                {
+                  "label": "Khabarhub：省长邀请提出组阁申请（12月21日）",
+                  "labelEn": "Khabarhub: provincial chief invites government formation claims (21 December)",
+                  "url": "https://english.khabarhub.com/2026/21/580218/"
+                },
+                {
+                  "label": "Annapurna Express：省议会投票细节（12月20日）",
+                  "labelEn": "Annapurna Express: provincial assembly vote details (20 December)",
+                  "url": "https://theannapurnaexpress.com/story/69768/"
+                }
+              ]
+            },
+            {
               "id": "np-foreign-minister-peacekeeper-mission-20261219",
               "date": "2026-12-19",
               "title": "四名尼泊尔维和人员遇袭身亡：外长出访并呼吁联合国主导独立调查",
               "titleEn": "Nepal’s foreign minister visits region and seeks UN-led inquiry after four peacekeepers killed",
               "badge": "外交部公告与媒体后续 · 事件调查进行中",
               "badgeEn": "Foreign Ministry statement and media follow-up · investigations ongoing",
-              "text": "尼泊尔外交部12月18日称，12月16日叙利亚南部联合国脱离接触观察员部队（UNDOF）据点遭炮击，四名尼泊尔维和人员死亡、11人受伤；外长 Shisir Khanal 率团赴叙利亚和以色列，拟会见官员并探望伤者。《加德满都邮报》19日报道代表团已出发。路透社19日报道，Khanal 在大马士革呼吁联合国主导独立调查；以军称炮弹误击并已展开调查，联合国维和部门称 UNDOF 已启动调查并将召集调查委员会。误击说法属于以方表态，事件经过及责任仍待调查。",
-              "textEn": "Nepal’s Foreign Ministry said on 18 December that artillery fire hit a United Nations Disengagement Observer Force (UNDOF) position in southern Syria on 16 December, killing four Nepali peacekeepers and injuring eleven. It said Foreign Minister Shisir Khanal was leading a delegation to Syria and Israel for meetings and visits with the injured. The Kathmandu Post reported on 19 December that the delegation had departed. Reuters reported on 19 December that Khanal, in Damascus, called for an independent UN-led investigation. Israel’s military said the shell had hit the position inadvertently and that it had begun an investigation; the UN peacekeeping department said UNDOF had started its own inquiry and a UN board of inquiry would be convened. The claim of an inadvertent strike is Israel’s account; the circumstances and responsibility remain under investigation.",
+              "text": "尼泊尔外交部12月18日称，12月16日叙利亚南部联合国脱离接触观察员部队（UNDOF）据点遭炮击，四名尼泊尔维和人员死亡、11人受伤；外长 Shisir Khanal 率团赴叙利亚和以色列，拟会见官员并探望伤者。《加德满都邮报》19日报道代表团已出发。路透社19日报道，Khanal 在大马士革呼吁联合国主导独立调查；以军称炮弹误击并已展开调查，联合国维和部门称 UNDOF 已启动调查并将召集调查委员会。误击说法属于以方表态，事件经过及责任仍待调查。 《加德满都邮报》12月20日报道，Khanal 已于19日在大马士革会见叙利亚总统 Ahmad al-Sharaa；《喜马拉雅时报》报道叙方表示将配合联合国主导的调查。",
+              "textEn": "Nepal’s Foreign Ministry said on 18 December that artillery fire hit a United Nations Disengagement Observer Force (UNDOF) position in southern Syria on 16 December, killing four Nepali peacekeepers and injuring eleven. It said Foreign Minister Shisir Khanal was leading a delegation to Syria and Israel for meetings and visits with the injured. The Kathmandu Post reported on 19 December that the delegation had departed. Reuters reported on 19 December that Khanal, in Damascus, called for an independent UN-led investigation. Israel’s military said the shell had hit the position inadvertently and that it had begun an investigation; the UN peacekeeping department said UNDOF had started its own inquiry and a UN board of inquiry would be convened. The claim of an inadvertent strike is Israel’s account; the circumstances and responsibility remain under investigation. The Kathmandu Post reported on 20 December that Khanal met Syrian President Ahmad al-Sharaa in Damascus on 19 December; The Himalayan Times reported that Syria pledged cooperation with a UN-led inquiry.",
               "opportunity": "研判：这是尼泊尔重大外交及人员安全事件。后续跟踪联合国调查进展、正式结论及尼泊尔外交部通报；现有信息没有披露相关 ICT 采购或商业项目。",
               "opportunityEn": "Analysis: this is a major Nepal diplomatic and personnel-safety development. Track the UN investigation, its formal findings and Nepal Foreign Ministry updates; no related ICT procurement or commercial project has been disclosed.",
               "isCommercialOpportunity": false,
@@ -307,6 +341,16 @@
                   "label": "路透社：尼泊尔与叙利亚呼吁联合国主导调查（12月19日）",
                   "labelEn": "Reuters: Nepal and Syria seek UN-led inquiry (19 December)",
                   "url": "https://www.devdiscourse.com/article/international/4023507-syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers"
+                },
+                {
+                  "label": "Kathmandu Post：叙利亚总统会见尼泊尔外长（12月20日）",
+                  "labelEn": "Kathmandu Post: Syrian president meets Nepal’s foreign minister (20 December)",
+                  "url": "https://kathmandupost.com/national/2026/12/20/syrian-president-offers-condolences-over-deaths-of-nepali-peacekeepers"
+                },
+                {
+                  "label": "Himalayan Times：叙方承诺配合调查（12月20日）",
+                  "labelEn": "Himalayan Times: Syrian pledge to cooperate with inquiry (20 December)",
+                  "url": "https://thehimalayantimes.com/nepal/nepal-syria-call-for-un-led-probe-into-israeli-strike-that-killed-four-nepali-peacekeepers"
                 }
               ]
             },
@@ -479,6 +523,36 @@
           "categoryEn": "ISP and internet infrastructure investment",
           "items": [
             {
+              "id": "np-esewa-citizens-virtual-credit-card-agreement-20261216",
+              "date": "2026-12-16",
+              "title": "eSewa 与 Citizens Bank 签署虚拟信用卡合作协议",
+              "titleEn": "eSewa and Citizens Bank agree on virtual credit card service",
+              "badge": "媒体报道合作 · 上线状态待核",
+              "badgeEn": "Reported agreement · availability unverified",
+              "text": "据 Inner Circle Nepal 12月17日报道，eSewa 与 Citizens Bank International 于12月16日签署协议，计划向符合授信条件的用户通过 eSewa 应用提供虚拟信用卡。NepaliTelecom 12月20日进一步报道，eSewa负责技术、应用集成、数字开户及日常交易运营，银行提供授信；额度拟根据应用使用及交易记录评估，支持 Fonepay QR 商户付款。多家报道内容相近，可能来自同一企业公告，按一项事件计数。媒体对服务是否已上线表述不一，尚未取得双方正式公告或独立实测，利率、费用和用户数量均待核实。",
+              "textEn": "Inner Circle Nepal reported on 17 December that eSewa and Citizens Bank International signed an agreement on 16 December to provide virtual credit cards through the eSewa app to eligible users. NepaliTelecom reported on 20 December that eSewa would handle technology, app integration, digital onboarding and day-to-day transactions, while the bank would provide credit; limits would be assessed using app use and transaction history, with payments at merchants accepting Fonepay QR. Similar reports may draw on the same corporate announcement and are counted as one event. Media accounts differ on whether the service is live; no original announcement or independent test was obtained, and interest rates, fees and user uptake remain unverified.",
+              "opportunity": "研判：钱包平台与银行合作显示数字授信和支付服务正在融合，后续可关注身份核验、系统集成、风险评分及运维需求。现有报道未披露系统供应商、采购编号或预算，也不能证明新增 ICT 招标或实际客户增长。跟踪双方正式公告、真实上线情况、资费以及相关采购文件。",
+              "opportunityEn": "Analysis: the wallet–bank partnership illustrates the convergence of digital credit and payments; monitor possible requirements for identity verification, system integration, risk scoring and operations. The reports disclose no system vendor, procurement identifier or budget and do not establish a new ICT tender or actual customer growth. Follow official announcements, verified availability, pricing and any procurement documents.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "Inner Circle Nepal：签约报道（12月17日）",
+                  "labelEn": "Inner Circle Nepal: agreement reported (17 December)",
+                  "url": "https://icn.news/technology/citizens-bank-esewa-virtual-credit-card-partnership"
+                },
+                {
+                  "label": "NepaliTelecom：虚拟信用卡合作（12月20日）",
+                  "labelEn": "NepaliTelecom: virtual credit card partnership (20 December)",
+                  "url": "https://www.nepalitelecom.com/2026/12/esewa-to-introduce-virtual-credit-cards-in-partnership-with-citizens-bank.html"
+                },
+                {
+                  "label": "TechPana：合作及计划功能（12月19日）",
+                  "labelEn": "TechPana: agreement and planned features (19 December)",
+                  "url": "https://techpana.com/en/esewa-virtual-credit-card-launch/"
+                }
+              ]
+            },
+            {
               "id": "np-daraz-dgo-digital-subscription-partnership-20261216",
               "date": "2026-12-16",
               "title": "Daraz 与 DGO 合作，在电商平台销售流媒体订阅",
@@ -578,11 +652,11 @@
     }
   },
   "stats": {
-    "news": 16,
+    "news": 18,
     "opportunities": 0,
     "telegram": 0,
     "countryCounts": {
-      "np": 16
+      "np": 18
     }
   }
 }
