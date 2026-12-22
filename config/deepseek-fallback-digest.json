@@ -1,10 +1,66 @@
 {
-  "status": "clear",
-  "statusEn": "Cleared after editorial review",
-  "generatedAt": "2026-12-21T16:40:21Z",
-  "reviewDate": "2026-12-21",
-  "sourceCandidateGeneratedAt": "2026-12-21T00:13:41.392263+00:00",
-  "note": "三条兜底候选已核验；新增省级政治动态，外交后续并入既有事件，旅游讲话因无具体政策或项目而排除。",
-  "noteEn": "Three fallback candidates were reviewed: one provincial political development was added, the diplomatic follow-up merged into an existing event, and a tourism speech excluded for lack of a concrete policy or project.",
-  "items": []
+  "status": "pending_codex_review",
+  "statusEn": "Pending Codex review",
+  "generatedAt": "2026-12-22T02:35:07.061489+00:00",
+  "reviewDate": "2026-12-22",
+  "sourceCandidateGeneratedAt": "2026-12-22T02:34:43.004401+00:00",
+  "model": "deepseek-flash",
+  "note": "DeepSeek 已读取可访问的公开网页正文，生成中英文摘要和条件性影响分析。内容未经 Codex 人工式审校，日期由来源链接推定，不能视为独立事实核验；不计入已核验新闻或商机。",
+  "noteEn": "DeepSeek read accessible public webpage text and generated bilingual summaries and conditional analysis. This is not Codex editorial review or independent fact verification. Dates are inferred from source URLs; entries are excluded from reviewed-news and opportunity counts.",
+  "usage": {
+    "prompt_tokens": 19269,
+    "completion_tokens": 1094,
+    "total_tokens": 20363,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 18885
+  },
+  "items": [
+    {
+      "id": "1840701c75a5c20d868d",
+      "date": "2026-12-22",
+      "url": "https://nepalkhabar.com/politics/294453-2026-12-22-8-10-11",
+      "sourceId": "np-nepalkhabar",
+      "sourceName": "NepalKhabar",
+      "sourceTier": "T2",
+      "title": "外交部长会见以色列总统和国防部长，要求进行独立调查",
+      "titleEn": "Foreign minister meets Israeli president and defense minister, demands independent investigation",
+      "section": "政府与监管动态",
+      "sectionEn": "Government & regulation",
+      "status": "DeepSeek 正文分析 · 待 Codex 核验",
+      "statusEn": "DeepSeek article analysis · pending Codex review",
+      "summary": "据尼泊尔外交部通报，外交部长希希尔·卡纳尔在耶路撒冷分别会见以色列总统艾萨克·赫尔佐格和国防部长阿维格多·利伯曼，要求就联合国脱离接触观察员部队（UNDOF）任务中尼泊尔维和士兵遭袭事件进行独立、公正调查并追究肇事者责任。报道称，以方两人承认己方存在重大过失，表示调查正在进行，并承诺协助救治伤员、今后确保安全。该报道援引的是外交部说法，未见调查报告或处置进展的独立证据。",
+      "summaryEn": "According to Nepal's foreign ministry, Foreign Minister Shishir Khanal met separately in Jerusalem with Israeli President Isaac Herzog and Defense Minister Avigdor Lieberman, demanding an independent and impartial investigation into the attack on Nepali peacekeepers in the UN Disengagement Observer Force (UNDOF) mission and action against those responsible. The report says both Israeli officials acknowledged a major mistake on their side, said an investigation is underway, and pledged help treating the injured and ensuring security going forward. The report relies on the foreign ministry's account; no independent evidence of an investigative report or follow-up is presented.",
+      "analysis": "如果上述内容属实，此事对在尼泊尔国内的影响主要在于民众对海外维和人员安全保障与政府外交交涉能力的关切，而非直接的电信或ICT服务变化。下一步应核实尼泊尔外交部是否发表正式声明、以方是否公布调查结论或时间表，以及是否就赔偿、伤者救治与责任认定形成书面文件；目前证据仅为单一来源转述，缺少报道原文之外的独立确认。",
+      "analysisEn": "If the account is accurate, its domestic impact in Nepal would mainly concern public attention to the safety of peacekeepers abroad and the government's diplomatic capacity, rather than any direct change to telecom or ICT services. The next step is to verify whether the foreign ministry issued an official statement, whether Israel published any investigation findings or timeline, and whether written documents cover compensation, treatment of the injured and accountability; evidence so far is a single-source account without independent confirmation.",
+      "sourceSha256": "ee978ddc9ea807356dd58dd88d07d4cca423ab289b55faa2cb9819ef85450503",
+      "sourceTextChars": 2629,
+      "dateBasis": "URL-derived; event date requires review",
+      "evidenceId": "1840701c75a5c20d868d:0"
+    },
+    {
+      "id": "0b8a8089c4907c7574c1",
+      "date": "2026-12-21",
+      "url": "https://nepalkhabar.com/economy/294410-2026-12-21-16-57-18",
+      "sourceId": "np-nepalkhabar",
+      "sourceName": "NepalKhabar",
+      "sourceTier": "T2",
+      "title": "财政部长给机场海关改革下达一个月“最后期限”",
+      "titleEn": "Finance minister sets one-month 'ultimatum' for airport customs reform",
+      "section": "政府与监管动态",
+      "sectionEn": "Government & regulation",
+      "status": "DeepSeek 正文分析 · 待 Codex 核验",
+      "statusEn": "DeepSeek article analysis · pending Codex review",
+      "summary": "据尼泊尔新闻社报道，财政部长斯瓦尼姆·瓦格莱对特里布万国际机场海关进行突击检查，指示海关在四周内做出可见整改，并表示届时将再次视察；他称将不允许预算和人力短缺成为障碍，必要时可追加预算，并提到正与武装警察部队商讨南部边境运作新模式、拟增设数百个岗位。报道称，这些是部长提出的要求与承诺，尚无已落实改革的证据。",
+      "summaryEn": "NepalKhabar reported that Finance Minister Swarnim Wagle conducted an unannounced inspection of customs at Tribhuvan International Airport and directed officials to deliver visible improvements within four weeks, saying he would return to inspect; he pledged that budget and staffing shortages would not be a barrier, adding budget if needed, and said the government was discussing a new model with the Armed Police Force on the southern border involving several hundred new positions. The report frames these as the minister's directives and pledges, with no evidence of completed reform.",
+      "analysis": "若报道属实，这项要求可能影响经特里布万国际机场出入境的旅客与货物通关体验，包括随身电子设备等物品的查验效率，但目前只有部长的表态，未说明具体改革措施。该报道与ICT的直接关联有限，仅涉及海关对移动电话等旅客物品的处理。下一步应核实财政部或海关是否发布具体整改方案、时间表与人力安排，并查看四周后是否有公开的复查结果；现有证据为单一媒体报道的部长表态，缺少可验证的业绩数据。",
+      "analysisEn": "If accurate, the directive could affect passenger and cargo clearance experience at Tribhuvan International Airport, including inspection of personal electronic devices, but so far only the minister's statements are reported and no specific measures are described. The direct ICT link is limited to customs handling of passenger items such as mobile phones. The next step is to verify whether the finance ministry or customs published a concrete reform plan, timeline and staffing arrangement, and whether any public review followed the four-week deadline; current evidence is a single outlet's account of ministerial remarks without verifiable performance data.",
+      "sourceSha256": "8777aa5fd709bc6865c33608ab8906f692e06f9ed5fbdbd994b96f53bdc6df24",
+      "sourceTextChars": 4439,
+      "dateBasis": "URL-derived; event date requires review",
+      "evidenceId": "0b8a8089c4907c7574c1:1"
+    }
+  ]
 }
