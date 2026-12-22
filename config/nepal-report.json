@@ -1,14 +1,16 @@
 {
   "issue": "W51-52",
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "windowStart": "2026-12-12",
   "windowEnd": "2026-12-25",
   "period": "2026年12月12日—12月25日 · 尼泊尔独立版",
   "periodEn": "12–25 December 2026 · Nepal edition",
   "sourceFile": "nepal-w51-52.html",
-  "status": "12月21日复核：新增数字支付合作、马德什省信任投票与组阁进展，并更新维和外交事件。",
-  "statusEn": "Reviewed 21 December: added a digital payments partnership and Madhesh government-formation developments, and updated the peacekeeping diplomatic event.",
+  "status": "12月22日复核：新增 Ncell 故障监管决定和海关指示，更新维和外交进展。",
+  "statusEn": "Reviewed 22 December: added the Ncell outage regulatory decision and customs directive, and updated diplomatic developments.",
   "summary": [
+    "媒体引述 NTA 公布对 Ncell 既往服务中断的处罚及客户补偿决定。",
+    "财政部长要求机场海关四周内取得可见改善；具体方案及成效待核。",
     "媒体报道 eSewa 与 Citizens Bank 合作开发虚拟信用卡，服务上线情况待核。",
     "马德什省首席部长未通过信任投票；省长邀请省议员提出组阁申请，继任人选待定。",
     "首相办公室称政务投诉平台 AI 整合试点已完成，全面运行有待条例获批。",
@@ -30,6 +32,8 @@
     "媒体称国家警戒中心调查基础设施部合同授予投诉，约60部员工手机被收取检查；调查结论和涉事合同尚未披露。"
   ],
   "summaryEn": [
+    "Media report an NTA penalty and customer compensation decision over an earlier Ncell service outage.",
+    "The finance minister asked airport customs to show improvements within four weeks; measures and results remain unverified.",
     "Media report an eSewa–Citizens Bank virtual credit card partnership; service availability remains unverified.",
     "Madhesh Province’s chief minister lost a confidence vote; the provincial chief invited government-formation claims, with a successor not yet confirmed.",
     "The Prime Minister’s Office says its AI-enabled grievance integration pilot is complete; full operation depends on approval of the regulations.",
@@ -60,6 +64,31 @@
           "category": "本国运营商最新动态",
           "categoryEn": "Operator developments",
           "items": [
+            {
+              "id": "np-ncell-outage-penalty-decision-20261221",
+              "date": "2026-12-21",
+              "title": "NTA 公布 Ncell 历史故障处罚及受影响用户补偿决定",
+              "titleEn": "NTA announces Ncell penalty and customer compensation for earlier outage",
+              "badge": "媒体引述监管发布会 · 执行情况待核",
+              "badgeEn": "Media reports citing regulator briefing · implementation unverified",
+              "text": "TechPana 报道，尼泊尔电信管理局（NTA）负责人于12月21日记者会上公布决定：就 Ncell 此前一次服务中断罚款5万尼泊尔卢比，并要求受影响客户获得相当于中断时长的服务有效期补偿。TechPana 与 Ukeraa 均称，中断发生在尼历 2082 年 Magh 5 日 11:30–15:15，涉及互联网、充值及 Ncell 应用，持续3小时45分钟；这是此前故障，而非12月发生的新故障。Ukeraa 另称，监管方要求处理套餐有效期及剩余流量短信通知不一致。未取得监管原始决定书，罚款缴付及补偿执行情况尚未核实。",
+              "textEn": "TechPana reported that a Nepal Telecommunications Authority (NTA) official announced at a 21 December briefing a decision to fine Ncell NPR 50,000 over an earlier outage and compensate affected customers by extending service validity for a duration equal to the interruption. TechPana and Ukeraa report that internet, recharge and the Ncell app were interrupted on Magh 5, 2082 BS, from 11:30 to 15:15, a period of three hours and 45 minutes. This was an earlier outage, not a new December outage. Ukeraa also reports instructions to address inconsistent SMS notices about package validity and remaining data. The original regulatory decision was not obtained, and payment of the fine and delivery of compensation remain unverified.",
+              "opportunity": "研判：该决定涉及服务连续性、受影响用户补偿及套餐通知一致性；报道没有披露根因、设备厂家或新采购。可跟踪 NTA 决定原文、Ncell 对补偿范围与执行时点的公告，并核实短信、计费和服务恢复流程。",
+              "opportunityEn": "Analysis: the decision concerns service continuity, compensation and consistency of package notifications. The reports disclose no root cause, equipment manufacturer or new procurement. Follow the original NTA decision and Ncell statements on compensation scope and timing, and verify notification, billing and service-restoration procedures.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "TechPana：NTA 发布会与处罚决定（12月21日）",
+                  "labelEn": "TechPana: NTA briefing and penalty decision (21 December)",
+                  "url": "https://techpana.com/en/ncell-fined-network-outage/"
+                },
+                {
+                  "label": "Ukeraa：处罚与补偿报道（12月22日）",
+                  "labelEn": "Ukeraa: penalty and compensation report (22 December)",
+                  "url": "https://ukeraa.com/news/detail/183428/"
+                }
+              ]
+            },
             {
               "id": "np-5g-operator-regulatory-positions-20261218",
               "date": "2026-12-18",
@@ -158,6 +187,31 @@
           "category": "本国部委最新动态",
           "categoryEn": "Ministry and regulator developments",
           "items": [
+            {
+              "id": "np-airport-customs-four-week-reform-directive-20261221",
+              "date": "2026-12-21",
+              "title": "财政部长要求机场海关四周内提出可见改进",
+              "titleEn": "Finance minister seeks visible airport customs improvements within four weeks",
+              "badge": "部长指示 · 措施和结果待核",
+              "badgeEn": "Ministerial directive · measures and results pending",
+              "text": "据 B360 及 Himalayan Tribune 12月21日报道，财政部长 Swarnim Wagle 突击视察特里布万国际机场海关，要求官员列出改革事项与实施时间表，四周内取得可见改善，并表示届时将再次视察。他关注黄金走私问题及返乡务工人员所受对待，并承诺为改革提供必要人员和预算支持。这是部长提出的指示和承诺；具体方案、资金安排及实际成效尚未公布。报道含尼泊尔新闻社（RSS）内容，不能当作完全独立信源。",
+              "textEn": "B360 and Himalayan Tribune reported on 21 December that Finance Minister Swarnim Wagle made an unannounced visit to Tribhuvan International Airport customs and asked officials to list reforms and implementation timelines, show visible improvements within four weeks, and prepare for his return visit. He raised concerns about gold smuggling and the treatment of returning migrant workers, and pledged necessary staffing and budget support. These are directions and pledges; specific measures, funding arrangements and results have not been established. The reporting contains RSS material and should not be treated as fully independent corroboration.",
+              "opportunity": "研判：通关服务改革可能影响旅客和企业办事体验，但目前未公布可核实的新制度、采购或项目。跟踪财政部及海关正式方案、资源安排与四周后复查结果；不要将改善要求等同于已完成改革。",
+              "opportunityEn": "Analysis: customs-service reform could affect travellers and businesses, but no verifiable new regulation, procurement or project has been disclosed. Track formal ministry and customs plans, resource allocation and the follow-up inspection; do not equate the directive with completed reform.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "B360：财长要求机场海关四周内改善（12月21日）",
+                  "labelEn": "B360: finance minister seeks customs improvements within four weeks (21 December)",
+                  "url": "https://www.b360nepal.com/detail/30957/finance-minister-directs-tia-customs-office-to-implement-reforms-within-4-weeks"
+                },
+                {
+                  "label": "Himalayan Tribune：财长视察机场海关（12月21日）",
+                  "labelEn": "Himalayan Tribune: finance minister inspects airport customs (21 December)",
+                  "url": "https://himalayantribune.com/2026/12/21/finance-minister-dr-wagle-instructs-tia-customs-officials-for-reforms/"
+                }
+              ]
+            },
             {
               "id": "np-hello-sarkar-ai-integration-plan-20261218",
               "date": "2026-12-18",
@@ -321,8 +375,8 @@
               "titleEn": "Nepal’s foreign minister visits region and seeks UN-led inquiry after four peacekeepers killed",
               "badge": "外交部公告与媒体后续 · 事件调查进行中",
               "badgeEn": "Foreign Ministry statement and media follow-up · investigations ongoing",
-              "text": "尼泊尔外交部12月18日称，12月16日叙利亚南部联合国脱离接触观察员部队（UNDOF）据点遭炮击，四名尼泊尔维和人员死亡、11人受伤；外长 Shisir Khanal 率团赴叙利亚和以色列，拟会见官员并探望伤者。《加德满都邮报》19日报道代表团已出发。路透社19日报道，Khanal 在大马士革呼吁联合国主导独立调查；以军称炮弹误击并已展开调查，联合国维和部门称 UNDOF 已启动调查并将召集调查委员会。误击说法属于以方表态，事件经过及责任仍待调查。 《加德满都邮报》12月20日报道，Khanal 已于19日在大马士革会见叙利亚总统 Ahmad al-Sharaa；《喜马拉雅时报》报道叙方表示将配合联合国主导的调查。",
-              "textEn": "Nepal’s Foreign Ministry said on 18 December that artillery fire hit a United Nations Disengagement Observer Force (UNDOF) position in southern Syria on 16 December, killing four Nepali peacekeepers and injuring eleven. It said Foreign Minister Shisir Khanal was leading a delegation to Syria and Israel for meetings and visits with the injured. The Kathmandu Post reported on 19 December that the delegation had departed. Reuters reported on 19 December that Khanal, in Damascus, called for an independent UN-led investigation. Israel’s military said the shell had hit the position inadvertently and that it had begun an investigation; the UN peacekeeping department said UNDOF had started its own inquiry and a UN board of inquiry would be convened. The claim of an inadvertent strike is Israel’s account; the circumstances and responsibility remain under investigation. The Kathmandu Post reported on 20 December that Khanal met Syrian President Ahmad al-Sharaa in Damascus on 19 December; The Himalayan Times reported that Syria pledged cooperation with a UN-led inquiry.",
+              "text": "尼泊尔外交部12月18日称，12月16日叙利亚南部联合国脱离接触观察员部队（UNDOF）据点遭炮击，四名尼泊尔维和人员死亡、11人受伤；外长 Shisir Khanal 率团赴叙利亚和以色列，拟会见官员并探望伤者。《加德满都邮报》19日报道代表团已出发。路透社19日报道，Khanal 在大马士革呼吁联合国主导独立调查；以军称炮弹误击并已展开调查，联合国维和部门称 UNDOF 已启动调查并将召集调查委员会。误击说法属于以方表态，事件经过及责任仍待调查。 《加德满都邮报》12月20日报道，Khanal 已于19日在大马士革会见叙利亚总统 Ahmad al-Sharaa；《喜马拉雅时报》报道叙方表示将配合联合国主导的调查。 Ratopati 12月22日报道，Khanal 已完成出访返回尼泊尔；报道援引尼方说法称，他在耶路撒冷会见以色列总统 Isaac Herzog 与国防部长 Avigdor Lieberman，要求独立调查，以方表示正调查并拟同尼方分享信息。调查结论和责任尚未确认。",
+              "textEn": "Nepal’s Foreign Ministry said on 18 December that artillery fire hit a United Nations Disengagement Observer Force (UNDOF) position in southern Syria on 16 December, killing four Nepali peacekeepers and injuring eleven. It said Foreign Minister Shisir Khanal was leading a delegation to Syria and Israel for meetings and visits with the injured. The Kathmandu Post reported on 19 December that the delegation had departed. Reuters reported on 19 December that Khanal, in Damascus, called for an independent UN-led investigation. Israel’s military said the shell had hit the position inadvertently and that it had begun an investigation; the UN peacekeeping department said UNDOF had started its own inquiry and a UN board of inquiry would be convened. The claim of an inadvertent strike is Israel’s account; the circumstances and responsibility remain under investigation. The Kathmandu Post reported on 20 December that Khanal met Syrian President Ahmad al-Sharaa in Damascus on 19 December; The Himalayan Times reported that Syria pledged cooperation with a UN-led inquiry. Ratopati reported on 22 December that Khanal had returned to Nepal after his trip. Citing the Nepali account, it said he met Israeli President Isaac Herzog and Defence Minister Avigdor Lieberman in Jerusalem and sought an independent inquiry; the Israeli officials said an investigation was under way and information would be shared with Nepal. Its findings and responsibility remain unconfirmed.",
               "opportunity": "研判：这是尼泊尔重大外交及人员安全事件。后续跟踪联合国调查进展、正式结论及尼泊尔外交部通报；现有信息没有披露相关 ICT 采购或商业项目。",
               "opportunityEn": "Analysis: this is a major Nepal diplomatic and personnel-safety development. Track the UN investigation, its formal findings and Nepal Foreign Ministry updates; no related ICT procurement or commercial project has been disclosed.",
               "isCommercialOpportunity": false,
@@ -351,6 +405,11 @@
                   "label": "Himalayan Times：叙方承诺配合调查（12月20日）",
                   "labelEn": "Himalayan Times: Syrian pledge to cooperate with inquiry (20 December)",
                   "url": "https://thehimalayantimes.com/nepal/nepal-syria-call-for-un-led-probe-into-israeli-strike-that-killed-four-nepali-peacekeepers"
+                },
+                {
+                  "label": "Ratopati：外长出访后返国及调查呼吁（12月22日）",
+                  "labelEn": "Ratopati: minister returns and calls for an inquiry (22 December)",
+                  "url": "https://english.ratopati.com/story/91798/attack-on-peacekeepers-israel-admits-mistake-nepal-demands-impartial-un-investigation"
                 }
               ]
             },
@@ -652,11 +711,11 @@
     }
   },
   "stats": {
-    "news": 18,
+    "news": 20,
     "opportunities": 0,
     "telegram": 0,
     "countryCounts": {
-      "np": 18
+      "np": 20
     }
   }
 }
