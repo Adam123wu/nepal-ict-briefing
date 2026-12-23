@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-08",
+  "reviewedAt": "2026-12-23",
   "country": "尼泊尔",
   "note": "监控名单不等于本期新中标名单；核验日期不是项目发生日期。",
   "noteEn": "The watchlist is not a list of new awards. Review dates are not project dates.",
@@ -12,16 +12,18 @@
       "sourceIds": [
         "np-whale-cloud"
       ],
-      "relatedEventIds": [],
-      "status": "上期媒体线索 · 主体及资格待核，非授标",
-      "statusEn": "Previous-period media lead · identity and qualification unverified; not an award",
+      "relatedEventIds": [
+        "np-ntc-billing-technical-evaluation-reported-20261223"
+      ],
+      "status": "本期媒体引述 · 技术评估中，非授标",
+      "statusEn": "Current media report · technical evaluation, not award",
       "scope": "运营商业务与网络平台、云服务",
       "scopeEn": "Operator business/network platforms and cloud services",
-      "summary": "12月7日媒体称其申请Nepal Telecom计费系统招标，属上期历史观察；官方开标名单、完整法人名称及资格尚未核实，不能视为中标或签约。",
-      "summaryEn": "A 7 December media report said it applied for Nepal Telecom’s billing tender; this is a previous-period observation. The official opening list, full legal identity and qualification remain unverified; this is not an award or signed contract.",
-      "action": "跟踪官方开标名单、资格及评标结果、授标与合同公告，并核实投标法人。",
-      "actionEn": "Track the official opening list, qualifications, evaluation, award and contract notices, and verify the bidding legal entity.",
-      "evidenceUrl": "https://bizmandu.com/content/20261207153957.html"
+      "summary": "12月23日媒体引述 Nepal Telecom 发言人称计费项目正进行技术评估；此前媒体称该公司参与，但正式开标名单、投标法人及评审结果尚未核实。",
+      "summaryEn": "On 23 December media quoted Nepal Telecom’s spokesperson saying the billing tender was in technical evaluation. Earlier media named this company as a participant, but the official opening list, bidding entity and outcome remain unverified.",
+      "action": "核对官方开标名单、投标法人及资格、技术和财务评标结果、授标与合同公告。",
+      "actionEn": "Verify the official opening list, bidding entity and qualifications, technical and financial evaluation, award and contract notices.",
+      "evidenceUrl": "https://english.nepalnews.com/s/business/nepal-telecom-billing-procurement-faces-fresh-china-scrutiny/"
     },
     {
       "id": "asiainfo",
@@ -31,16 +33,18 @@
       "sourceIds": [
         "np-asiainfo"
       ],
-      "relatedEventIds": [],
-      "status": "上期媒体线索 · 主体及资格待核，非授标",
-      "statusEn": "Previous-period media lead · identity and qualification unverified; not an award",
+      "relatedEventIds": [
+        "np-ntc-billing-technical-evaluation-reported-20261223"
+      ],
+      "status": "本期媒体引述 · 技术评估中，非授标",
+      "statusEn": "Current media report · technical evaluation, not award",
       "scope": "BSS/OSS、CRM、计费与网络管理",
       "scopeEn": "BSS/OSS, CRM, billing and network management",
-      "summary": "12月7日媒体称其申请Nepal Telecom计费系统招标，属上期历史观察；官方开标名单、完整法人名称及资格尚未核实，不能视为中标或签约。",
-      "summaryEn": "A 7 December media report said it applied for Nepal Telecom’s billing tender; this is a previous-period observation. The official opening list, full legal identity and qualification remain unverified; this is not an award or signed contract.",
-      "action": "跟踪官方开标名单、资格及评标结果、授标与合同公告，并核实投标法人。",
-      "actionEn": "Track the official opening list, qualifications, evaluation, award and contract notices, and verify the bidding legal entity.",
-      "evidenceUrl": "https://bizmandu.com/content/20261207153957.html"
+      "summary": "12月23日媒体引述 Nepal Telecom 发言人称计费项目正进行技术评估；此前媒体称该公司参与，但正式开标名单、投标法人及评审结果尚未核实。",
+      "summaryEn": "On 23 December media quoted Nepal Telecom’s spokesperson saying the billing tender was in technical evaluation. Earlier media named this company as a participant, but the official opening list, bidding entity and outcome remain unverified.",
+      "action": "核对官方开标名单、投标法人及资格、技术和财务评标结果、授标与合同公告。",
+      "actionEn": "Verify the official opening list, bidding entity and qualifications, technical and financial evaluation, award and contract notices.",
+      "evidenceUrl": "https://english.nepalnews.com/s/business/nepal-telecom-billing-procurement-faces-fresh-china-scrutiny/"
     },
     {
       "id": "h3c",

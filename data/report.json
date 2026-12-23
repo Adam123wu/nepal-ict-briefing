@@ -1,14 +1,17 @@
 {
   "issue": "W51-52",
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "windowStart": "2026-12-12",
   "windowEnd": "2026-12-25",
   "period": "2026年12月12日—12月25日 · 尼泊尔独立版",
   "periodEn": "12–25 December 2026 · Nepal edition",
   "sourceFile": "nepal-w51-52.html",
-  "status": "12月22日复核：新增 Ncell 故障监管决定和海关指示，更新维和外交进展。",
-  "statusEn": "Reviewed 22 December: added the Ncell outage regulatory decision and customs directive, and updated diplomatic developments.",
+  "status": "12月23日复核：新增电信电子发票建议、计费评估报道、2G/4G澄清和洪灾安置决定，并更正外长返国日期。",
+  "statusEn": "Reviewed 23 December: added an e-invoicing proposal, reported billing evaluation, 2G/4G clarification and flood resettlement decision; corrected the foreign minister’s return date.",
   "summary": [
+    "NTA 拟建议电信电子发票接入税务监控系统，尚待正式决定。",
+    "Nepal Telecom 计费采购据报道处于技术评估；2G/4G 项目发布第五号澄清，均未证实授标。",
+    "内阁批准启动洪灾安置用地程序，土地征收和安置尚未完成。",
     "媒体引述 NTA 公布对 Ncell 既往服务中断的处罚及客户补偿决定。",
     "财政部长要求机场海关四周内取得可见改善；具体方案及成效待核。",
     "媒体报道 eSewa 与 Citizens Bank 合作开发虚拟信用卡，服务上线情况待核。",
@@ -32,6 +35,9 @@
     "媒体称国家警戒中心调查基础设施部合同授予投诉，约60部员工手机被收取检查；调查结论和涉事合同尚未披露。"
   ],
   "summaryEn": [
+    "The NTA proposes linking telecom e-invoicing to tax monitoring; a formal decision remains pending.",
+    "Nepal Telecom billing proposals are reportedly in technical evaluation; a fifth clarification was issued for the existing 2G/4G tender. Neither establishes an award.",
+    "The Cabinet approved starting flood-resettlement land procedures; acquisition and resettlement remain incomplete.",
     "Media report an NTA penalty and customer compensation decision over an earlier Ncell service outage.",
     "The finance minister asked airport customs to show improvements within four weeks; measures and results remain unverified.",
     "Media report an eSewa–Citizens Bank virtual credit card partnership; service availability remains unverified.",
@@ -64,6 +70,36 @@
           "category": "本国运营商最新动态",
           "categoryEn": "Operator developments",
           "items": [
+            {
+              "id": "np-ntc-2g-4g-swap-clarification-5-20261222",
+              "date": "2026-12-22",
+              "title": "Nepal Telecom 发布 2G/4G 替换扩容项目第五号招标澄清",
+              "titleEn": "Nepal Telecom issues fifth clarification for 2G/4G swap and expansion tender",
+              "badge": "运营商署名文件转载 · 招标澄清",
+              "badgeEn": "Reproduced operator-signed document · tender clarification",
+              "text": "招标信息平台 Notice Park 收录的 Nepal Telecom 署名文件显示，运营商于12月22日就现有 NT 2G/4G 替换及扩容项目发布第五号澄清，回应潜在投标人提问；采购编号为 NDCL/CTO/ICB/04/083-84，范围包括供货、交付、安装与调试。本次直接查阅了转载 PDF 的运营商抬头首页；尚未取得运营商官网该澄清的原始链接，也未据此确认最新截标时间、投标人、评标结果或授标。它不是新项目或合同签署公告。",
+              "textEn": "A Nepal Telecom-signed document reproduced by tender platform Notice Park states that the operator issued Clarification No. 5 on 22 December in response to prospective bidders' questions about its existing NT 2G/4G Swap and Expansion Project, IFB NDCL/CTO/ICB/04/083-84, covering supply, delivery, installation and commissioning. The reproduced PDF's operator-letterhead first page was inspected directly; an operator-hosted original link was not obtained. The latest deadline, bidders, evaluation results and award are not established by this review. This is neither a new project nor a contract-signing announcement.",
+              "opportunity": "研判：客户为 Nepal Telecom，项目处于已有招标的澄清阶段；应核对澄清全部条款及后续更正、最新截止时间、官方开标和评标公告。此文件首页不披露项目预算、参标厂商或授标结果，不能推定竞对已参与或中标。",
+              "opportunityEn": "Analysis: Nepal Telecom is the procuring customer and this existing tender is at the clarification stage. Review the full clarification and subsequent amendments, the latest deadline and official bid-opening and evaluation notices. The first page does not disclose the project budget, bidders or award; competitor participation and selection cannot be inferred.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "Notice Park：Nepal Telecom 第五号澄清 PDF（12月22日）",
+                  "labelEn": "Notice Park: reproduced Nepal Telecom Clarification No. 5 PDF (22 December)",
+                  "url": "https://api.noticepark.com.np/media/notice_media/9f9997d9-ec1a-4e00-83db-08ae929baa2d.pdf"
+                },
+                {
+                  "label": "Notice Park：澄清公告页面",
+                  "labelEn": "Notice Park: clarification notice page",
+                  "url": "https://noticepark.com.np/notices/7cdc902f-aa4a-48cc-aa53-57c504e20699/clarification-notice-5th-2026-12-22"
+                },
+                {
+                  "label": "Nepal Telecom：第四号澄清（12月9日，既有项目背景）",
+                  "labelEn": "Nepal Telecom: Clarification No. 4 (9 December, background)",
+                  "url": "https://cms.ntc.net.np/storage/media/XMD7voQTq7Ugjp8mLwtHeJqhJUVRdXX3qhzqzlcn.pdf"
+                }
+              ]
+            },
             {
               "id": "np-ncell-outage-penalty-decision-20261221",
               "date": "2026-12-21",
@@ -187,6 +223,31 @@
           "category": "本国部委最新动态",
           "categoryEn": "Ministry and regulator developments",
           "items": [
+            {
+              "id": "np-nta-telecom-ebilling-recommendation-20261221",
+              "date": "2026-12-21",
+              "title": "NTA 拟建议电信服务商电子发票接入税务监控系统",
+              "titleEn": "NTA proposes electronic invoicing link to tax monitoring for telecom providers",
+              "badge": "监管建议 · 尚非新增强制规定",
+              "badgeEn": "Regulatory recommendation · not a new mandatory rule",
+              "text": "TechPana 和 NepaliTelecom 于12月22日报道，尼泊尔电信管理局（NTA）发言人 Min Prasad Aryal 在12月21日例行发布会上称，监管方决定建议通过通信部向财政部提出要求：持牌电信服务商采用电子发票，并将计费系统与税务局中央计费监控系统（CBMS）对接。NTA 希望提高交易及税收透明度。两篇报道可能同源于同一发布会，不能当作独立事实核验；尚未取得 NTA 建议原文或有关部委的正式决定。报道明确这是建议，不能认定电信服务商已经适用新的强制要求、实施时间或技术规范。",
+              "textEn": "TechPana and NepaliTelecom reported on 22 December that Nepal Telecommunications Authority spokesperson Min Prasad Aryal told a regular briefing on 21 December that the regulator had decided to recommend, through the communications ministry to the finance ministry, electronic invoicing for licensed telecom service providers and integration of their billing systems with the Inland Revenue Department's Central Billing Monitoring System (CBMS). The NTA said it aimed to improve transaction and revenue transparency. Both reports may derive from the same briefing and are not independent corroboration. The original NTA recommendation and a formal ministry decision were not obtained. This remains a recommendation; no new mandatory requirement for telecom providers, commencement date or technical specification has been established.",
+              "opportunity": "研判：如果建议获正式采纳，运营商和互联网服务商可能需要核查账单系统与税务平台的接口、数据准确性及运营支持，但具体范围、成本和责任分工尚未公布。跟踪财政部、通信部及税务局的正式决定、适用对象、上线时间和技术标准，核对是否已有系统改造采购；目前没有可确认的新招标或供应商。",
+              "opportunityEn": "Analysis: if the recommendation is formally adopted, telecom and internet providers may need to examine billing-to-tax-platform interfaces, data accuracy and operational support, but the scope, cost and allocation of responsibilities are undisclosed. Follow formal decisions by the finance and communications ministries and tax authority, applicability, commencement and technical standards, and check any procurement for system changes; no new tender or vendor is confirmed.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "TechPana：NTA 电子发票建议（12月22日）",
+                  "labelEn": "TechPana: NTA electronic-invoicing recommendation (22 December)",
+                  "url": "https://techpana.com/en/mandatory-ebilling-telecom-internet-providers/"
+                },
+                {
+                  "label": "NepaliTelecom：建议接入税务监控系统（12月22日）",
+                  "labelEn": "NepaliTelecom: recommendation to integrate with tax monitoring (22 December)",
+                  "url": "https://www.nepalitelecom.com/2026/12/nta-mandatory-e-billing-telecom-operators-nepal.html"
+                }
+              ]
+            },
             {
               "id": "np-airport-customs-four-week-reform-directive-20261221",
               "date": "2026-12-21",
@@ -339,6 +400,31 @@
           "categoryEn": "Politics and elections",
           "items": [
             {
+              "id": "np-bhotekoshi-flood-resettlement-cabinet-20261222",
+              "date": "2026-12-22",
+              "title": "内阁批准为博特科西洪灾受灾家庭推进永久安置用地",
+              "titleEn": "Cabinet approves land-use and acquisition process for Bhotekoshi flood resettlement",
+              "badge": "内阁决定 · 征地与安置程序待完成",
+              "badgeEn": "Cabinet decision · acquisition and resettlement remain pending",
+              "text": "《加德满都邮报》报道，尼泊尔内阁12月22日批准使用政府及尼泊尔电力局（NEA）名下土地，为拉苏瓦及周边地区博特科西洪灾中符合条件的受灾家庭建设永久住房，并推进配套经济、社会和文化基础设施。农业、森林与环境部及内政部将启动经委员会识别的林地使用程序；内阁还批准依土地征收法启动对委员会识别的私人土地的征收程序。批准启动程序不代表私人土地已征收、住房已建成或居民已完成安置。OnlineKhabar 12月23日引述努瓦科特地区行政负责人称，永久安置可能至少需要一年至一年半；这是官员估计，并非政府保证的完工日期。",
+              "textEn": "The Kathmandu Post reported that Nepal’s Cabinet on 22 December approved the use of government and Nepal Electricity Authority (NEA) land to build permanent housing and supporting economic, social and cultural infrastructure for eligible households displaced by the Bhotekoshi floods in Rasuwa and neighbouring areas. The agriculture, forests and environment ministry and the home ministry will begin procedures for identified forest land; the Cabinet also approved initiating acquisition procedures for committee-identified private land under the Land Acquisition Act. Approval to initiate a process does not mean private land has been acquired, housing completed or families resettled. OnlineKhabar on 23 December quoted Nuwakot’s chief district officer estimating that permanent resettlement could take at least one to one-and-a-half years; this is an official’s estimate, not a guaranteed government completion date.",
+              "opportunity": "研判：这是灾后住房与公共基础设施的政策安排。各地选址、预算、实施主体及时间表仍需核验，当前报道没有披露具体 ICT 招标、厂商或项目金额。跟踪主管部门正式文件、土地程序、安置地点安全评估以及相关公共采购公告，不将潜在通信需求写成已确定订单。",
+              "opportunityEn": "Analysis: this is a post-disaster housing and public-infrastructure decision. Locations, budgets, implementing bodies and schedules need verification; the reports disclose no specific ICT tender, vendor or project value. Follow formal ministry documents, land procedures, site-safety assessments and public procurement notices without treating potential connectivity needs as confirmed orders.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "Kathmandu Post：内阁批准安置用地程序（12月22日）",
+                  "labelEn": "Kathmandu Post: Cabinet approves resettlement land procedures (22 December)",
+                  "url": "https://kathmandupost.com/national/2026/12/22/cabinet-approves-use-of-government-and-nea-land-to-resettle-flood-displaced-families"
+                },
+                {
+                  "label": "OnlineKhabar：地方负责人评估安置周期（12月23日）",
+                  "labelEn": "OnlineKhabar: district official estimates resettlement timeline (23 December)",
+                  "url": "https://english.onlinekhabar.com/nuwakot-cdo-says-permanent-resettlement-of-flood-victims-could-take-up-to-18-months.html"
+                }
+              ]
+            },
+            {
               "id": "np-madhesh-confidence-vote-20261220",
               "date": "2026-12-20",
               "title": "马德什省首席部长信任投票失败，省长启动组阁程序",
@@ -375,8 +461,8 @@
               "titleEn": "Nepal’s foreign minister visits region and seeks UN-led inquiry after four peacekeepers killed",
               "badge": "外交部公告与媒体后续 · 事件调查进行中",
               "badgeEn": "Foreign Ministry statement and media follow-up · investigations ongoing",
-              "text": "尼泊尔外交部12月18日称，12月16日叙利亚南部联合国脱离接触观察员部队（UNDOF）据点遭炮击，四名尼泊尔维和人员死亡、11人受伤；外长 Shisir Khanal 率团赴叙利亚和以色列，拟会见官员并探望伤者。《加德满都邮报》19日报道代表团已出发。路透社19日报道，Khanal 在大马士革呼吁联合国主导独立调查；以军称炮弹误击并已展开调查，联合国维和部门称 UNDOF 已启动调查并将召集调查委员会。误击说法属于以方表态，事件经过及责任仍待调查。 《加德满都邮报》12月20日报道，Khanal 已于19日在大马士革会见叙利亚总统 Ahmad al-Sharaa；《喜马拉雅时报》报道叙方表示将配合联合国主导的调查。 Ratopati 12月22日报道，Khanal 已完成出访返回尼泊尔；报道援引尼方说法称，他在耶路撒冷会见以色列总统 Isaac Herzog 与国防部长 Avigdor Lieberman，要求独立调查，以方表示正调查并拟同尼方分享信息。调查结论和责任尚未确认。",
-              "textEn": "Nepal’s Foreign Ministry said on 18 December that artillery fire hit a United Nations Disengagement Observer Force (UNDOF) position in southern Syria on 16 December, killing four Nepali peacekeepers and injuring eleven. It said Foreign Minister Shisir Khanal was leading a delegation to Syria and Israel for meetings and visits with the injured. The Kathmandu Post reported on 19 December that the delegation had departed. Reuters reported on 19 December that Khanal, in Damascus, called for an independent UN-led investigation. Israel’s military said the shell had hit the position inadvertently and that it had begun an investigation; the UN peacekeeping department said UNDOF had started its own inquiry and a UN board of inquiry would be convened. The claim of an inadvertent strike is Israel’s account; the circumstances and responsibility remain under investigation. The Kathmandu Post reported on 20 December that Khanal met Syrian President Ahmad al-Sharaa in Damascus on 19 December; The Himalayan Times reported that Syria pledged cooperation with a UN-led inquiry. Ratopati reported on 22 December that Khanal had returned to Nepal after his trip. Citing the Nepali account, it said he met Israeli President Isaac Herzog and Defence Minister Avigdor Lieberman in Jerusalem and sought an independent inquiry; the Israeli officials said an investigation was under way and information would be shared with Nepal. Its findings and responsibility remain unconfirmed.",
+              "text": "尼泊尔外交部12月18日称，12月16日叙利亚南部联合国脱离接触观察员部队（UNDOF）据点遭炮击，四名尼泊尔维和人员死亡、11人受伤；外长 Shisir Khanal 率团赴叙利亚和以色列，拟会见官员并探望伤者。《加德满都邮报》19日报道代表团已出发。路透社19日报道，Khanal 在大马士革呼吁联合国主导独立调查；以军称炮弹误击并已展开调查，联合国维和部门称 UNDOF 已启动调查并将召集调查委员会。误击说法属于以方表态，事件经过及责任仍待调查。 《加德满都邮报》12月20日报道，Khanal 已于19日在大马士革会见叙利亚总统 Ahmad al-Sharaa；《喜马拉雅时报》报道叙方表示将配合联合国主导的调查。 《加德满都邮报》12月23日报道，Khanal 当天返回尼泊尔后表示，出访期间会见以色列总统和国防、外交部长并呼吁公正调查；据他所述，以色列副外长同意赴尼通报调查结果，他还探望了在海法接受治疗的两名伤员。调查结论及责任仍待确认。",
+              "textEn": "Nepal’s Foreign Ministry said on 18 December that artillery fire hit a United Nations Disengagement Observer Force (UNDOF) position in southern Syria on 16 December, killing four Nepali peacekeepers and injuring eleven. It said Foreign Minister Shisir Khanal was leading a delegation to Syria and Israel for meetings and visits with the injured. The Kathmandu Post reported on 19 December that the delegation had departed. Reuters reported on 19 December that Khanal, in Damascus, called for an independent UN-led investigation. Israel’s military said the shell had hit the position inadvertently and that it had begun an investigation; the UN peacekeeping department said UNDOF had started its own inquiry and a UN board of inquiry would be convened. The claim of an inadvertent strike is Israel’s account; the circumstances and responsibility remain under investigation. The Kathmandu Post reported on 20 December that Khanal met Syrian President Ahmad al-Sharaa in Damascus on 19 December; The Himalayan Times reported that Syria pledged cooperation with a UN-led inquiry. The Kathmandu Post reported on 23 December that Khanal returned to Nepal that day and said he had met Israel’s president, defence and foreign ministers and sought an impartial inquiry. According to Khanal, Israel’s deputy foreign minister agreed to visit Nepal to brief the government on the investigation’s findings; he also visited two injured peacekeepers undergoing treatment in Haifa. The findings and responsibility remain unconfirmed.",
               "opportunity": "研判：这是尼泊尔重大外交及人员安全事件。后续跟踪联合国调查进展、正式结论及尼泊尔外交部通报；现有信息没有披露相关 ICT 采购或商业项目。",
               "opportunityEn": "Analysis: this is a major Nepal diplomatic and personnel-safety development. Track the UN investigation, its formal findings and Nepal Foreign Ministry updates; no related ICT procurement or commercial project has been disclosed.",
               "isCommercialOpportunity": false,
@@ -410,6 +496,11 @@
                   "label": "Ratopati：外长出访后返国及调查呼吁（12月22日）",
                   "labelEn": "Ratopati: minister returns and calls for an inquiry (22 December)",
                   "url": "https://english.ratopati.com/story/91798/attack-on-peacekeepers-israel-admits-mistake-nepal-demands-impartial-un-investigation"
+                },
+                {
+                  "label": "Kathmandu Post：外长返国介绍调查及伤员探访（12月23日）",
+                  "labelEn": "Kathmandu Post: minister returns and reports on inquiry and visit to injured (23 December)",
+                  "url": "https://kathmandupost.com/national/2026/12/23/israel-admits-fault-in-attack-that-killed-four-nepali-peacekeepers-minister-says"
                 }
               ]
             },
@@ -668,7 +759,43 @@
         {
           "category": "ICT 竞争对手最新动态",
           "categoryEn": "ICT equipment vendors and competitors",
-          "items": [],
+          "items": [
+            {
+              "id": "np-ntc-billing-technical-evaluation-reported-20261223",
+              "date": "2026-12-23",
+              "title": "媒体引述 Nepal Telecom：新计费系统方案正进行技术评估",
+              "titleEn": "Nepal Telecom billing proposals are in technical evaluation, spokesperson says in media report",
+              "badge": "发言人媒体采访 · 投标主体和评标结果待核",
+              "badgeEn": "Spokesperson quoted in media · bidder identities and evaluation outcome unverified",
+              "text": "Nepal News 12月23日引述 Nepal Telecom 发言人 Kamal Lamichhane 称，新计费系统采购的技术评估正在进行，评审委员会将依据技术规范、条件和法律提出建议。该报道称 AsiaInfo Linkage Technologies 与 Whale Cloud Technology Company 在12月7日截止前提交方案；NepaliTelecom 12月8日也曾报道两家公司参与，属于既有线索，不是12月23日的新投标。Nepal Telecom 官方招标书确认本项目编号 NDCL/CTO/ICB/02/083-84，采购虚拟化平台上的融合实时计费和客户支持系统；官方延期通知列出计划于12月7日截标。尚未取得正式开标名单、完整投标法人文件或评审结果，不能据此认定任何公司已通过资格审查、进入价格开标、获得授标或签约。",
+              "textEn": "On 23 December Nepal News quoted Nepal Telecom spokesperson Kamal Lamichhane as saying that technical evaluation of proposals for its new billing system was under way and that the evaluation committee would make a recommendation after reviewing the specifications, criteria and law. The article reported that AsiaInfo Linkage Technologies and Whale Cloud Technology Company submitted proposals before the 7 December deadline; NepaliTelecom had also reported the two names on 8 December. Those are earlier participation leads, not new bids on 23 December. Nepal Telecom's tender document confirms IFB NDCL/CTO/ICB/02/083-84 for a convergent real-time billing and customer-support system on a virtualised platform; its extension notice lists a planned 7 December submission deadline. The official bid-opening list, full bidding entities and evaluation outcome were not obtained. No bidder is thereby established as qualified, price-opened, awarded or contracted.",
+              "opportunity": "研判：采购客户为 Nepal Telecom，拟采购融合实时计费和客户支持系统；本期新增信息是媒体引述发言人称技术评估进行中，非正式评审结果。跟踪官方开标记录、投标法人和资格认定、技术与财务评标、授标及签约公告；关注迁移、系统互通和服务连续性要求。报道所述公司尚不可等同于确定的参标法人或中标厂家，采购金额和交付时间未从原始文件核实。",
+              "opportunityEn": "Analysis: Nepal Telecom is the procuring customer for a convergent real-time billing and customer-support system. The current-period development is a media quotation of the spokesperson saying technical evaluation is ongoing, not a formal evaluation outcome. Track the official opening record, bidding entities, qualification, technical and financial evaluations, award and contract notices; review migration, interoperability and service-continuity requirements. The reported company names are not independently verified bidding entities or winners, and procurement value and delivery dates were not verified from original documents.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "Nepal News：发言人谈技术评估（12月23日）",
+                  "labelEn": "Nepal News: spokesperson on technical evaluation (23 December)",
+                  "url": "https://english.nepalnews.com/s/business/nepal-telecom-billing-procurement-faces-fresh-china-scrutiny/"
+                },
+                {
+                  "label": "NepaliTelecom：两家公司参与的此前报道（12月8日）",
+                  "labelEn": "NepaliTelecom: earlier report on two applicants (8 December)",
+                  "url": "https://www.nepalitelecom.com/2026/12/nepal-telecoms-new-billing-system-2026-contract-attracts-two-applicants.html"
+                },
+                {
+                  "label": "Nepal Telecom：原始招标书（9月23日，项目背景）",
+                  "labelEn": "Nepal Telecom: original tender document (23 September, background)",
+                  "url": "https://cms.ntc.net.np/storage/media/RRNnJXHVse5846Rbs7p7kQmoMZk7s3CM3LH1fsd4.pdf"
+                },
+                {
+                  "label": "Nepal Telecom：截标延期公告（此前发布）",
+                  "labelEn": "Nepal Telecom: earlier bid-deadline extension notice",
+                  "url": "https://cms.ntc.net.np/storage/media/i0OCpWZ9z7Pg50OznKy2hf3sSKZzCyMQTWhrvUwq.pdf"
+                }
+              ]
+            }
+          ],
           "displayCategory": "竞争格局与设备商动态",
           "displayCategoryEn": "Competition & equipment vendors"
         },
@@ -711,11 +838,11 @@
     }
   },
   "stats": {
-    "news": 20,
+    "news": 24,
     "opportunities": 0,
     "telegram": 0,
     "countryCounts": {
-      "np": 20
+      "np": 24
     }
   }
 }
