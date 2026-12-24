@@ -1,6 +1,11 @@
 name: DeepSeek reviewed-news analysis
 on:
   workflow_dispatch:
+    inputs:
+      item_ids:
+        description: 'Optional comma-separated reviewed news IDs (blank analyzes the full issue)'
+        required: false
+        type: string
 permissions:
   contents: read
 concurrency:
@@ -13,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.sha }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -21,6 +26,7 @@ jobs:
       - name: Analyze Codex-reviewed public news
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          REVIEWED_ITEM_IDS: ${{ inputs.item_ids }}
         run: python scripts/analyze_nepal_deepseek.py
       - uses: actions/upload-artifact@v4
         with:

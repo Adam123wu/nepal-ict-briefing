@@ -25,12 +25,34 @@ not create ICT sales opportunities. Chinese and English must convey the same cla
 No Arabic narrative. This is an analysis draft requiring Codex editorial verification.'''
 
 
-def packet(report):
+def parse_item_ids(value):
+    """Parse an optional comma-separated list; never silently drop an empty ID."""
+    if value is None:
+        return None
+    ids = [ident.strip() for ident in value.split(',')]
+    if not all(ids):
+        raise ValueError('Selected item IDs must not be empty')
+    if len(set(ids)) != len(ids):
+        raise ValueError('Duplicate selected item IDs')
+    return ids
+
+
+def packet(report, item_ids=None):
     items = [i for s in report['countries']['np']['sections'] for i in s['items']]
-    if not items or len(items) > 50:
-        raise ValueError('Expected 1–50 reviewed news items')
     if len({i['id'] for i in items}) != len(items):
         raise ValueError('Duplicate news IDs')
+    if item_ids is not None:
+        if not item_ids or any(not isinstance(ident, str) or not ident.strip() for ident in item_ids):
+            raise ValueError('Selected item IDs must not be empty')
+        if len(set(item_ids)) != len(item_ids):
+            raise ValueError('Duplicate selected item IDs')
+        selected = set(item_ids)
+        if selected - {i['id'] for i in items}:
+            raise ValueError('Unknown selected item IDs')
+        # Preserve report order so the same selection always yields the same input hash.
+        items = [i for i in items if i['id'] in selected]
+    if not items or len(items) > 50:
+        raise ValueError('Expected 1–50 reviewed news items')
     # Explicit allowlist: no local credentials, unrelated files or private messages.
     fields = ('id', 'date', 'title', 'titleEn', 'text', 'textEn', 'links')
     return {'issue': report['issue'], 'items': [{k: i[k] for k in fields if k in i} for i in items]}
@@ -62,8 +84,12 @@ def validate(result, source):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--dry-run', action='store_true')
+    parser.add_argument('--item-ids', default=None,
+                        help='Comma-separated reviewed news IDs; omitted analyzes the full issue')
     args = parser.parse_args()
-    source = packet(json.loads((ROOT / 'config/nepal-report.json').read_text()))
+    # Empty workflow input means omitted; an explicitly supplied CLI empty value fails validation.
+    selection = args.item_ids if args.item_ids is not None else (os.environ.get('REVIEWED_ITEM_IDS') or None)
+    source = packet(json.loads((ROOT / 'config/nepal-report.json').read_text()), parse_item_ids(selection))
     encoded = json.dumps(source, ensure_ascii=False)
     if len(encoded.encode()) > 180000:
         raise ValueError('Input exceeds per-run size limit')
