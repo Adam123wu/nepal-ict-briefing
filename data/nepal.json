@@ -44,15 +44,17 @@
   },
   "report": {
     "issue": "W51-52",
-    "generated": "2026-12-23",
+    "generated": "2026-12-24",
     "windowStart": "2026-12-12",
     "windowEnd": "2026-12-25",
     "period": "2026年12月12日—12月25日 · 尼泊尔独立版",
     "periodEn": "12–25 December 2026 · Nepal edition",
     "sourceFile": "nepal-w51-52.html",
-    "status": "12月23日复核：新增电信电子发票建议、计费评估报道、2G/4G澄清和洪灾安置决定，并更正外长返国日期。",
-    "statusEn": "Reviewed 23 December: added an e-invoicing proposal, reported billing evaluation, 2G/4G clarification and flood resettlement decision; corrected the foreign minister’s return date.",
+    "status": "12月24日复核：新增移动网络质量及备电要求、运营商覆盖与套餐动态，更新维和外交后续。",
+    "statusEn": "Reviewed 24 December: added mobile quality and backup-power instructions, operator coverage and bundle developments, and diplomatic follow-up.",
     "summary": [
+      "媒体引述 NTA 称 Nepal Telecom 既有 800 MHz 频谱临时使用获延长；原始决定待核。",
+      "NTA 要求移动运营商保障停电备电并提交质量整改计划；Nepal Telecom 覆盖进展和 Ncell 娱乐套餐已更新。",
       "NTA 拟建议电信电子发票接入税务监控系统，尚待正式决定。",
       "Nepal Telecom 计费采购据报道处于技术评估；2G/4G 项目发布第五号澄清，均未证实授标。",
       "内阁批准启动洪灾安置用地程序，土地征收和安置尚未完成。",
@@ -79,6 +81,8 @@
       "媒体称国家警戒中心调查基础设施部合同授予投诉，约60部员工手机被收取检查；调查结论和涉事合同尚未披露。"
     ],
     "summaryEn": [
+      "Media quote the NTA on an extension of Nepal Telecom’s existing temporary 800 MHz spectrum use; the original decision remains pending.",
+      "The NTA requires mobile operators to secure backup power and submit quality action plans; Nepal Telecom coverage and an Ncell entertainment bundle were updated.",
       "The NTA proposes linking telecom e-invoicing to tax monitoring; a formal decision remains pending.",
       "Nepal Telecom billing proposals are reportedly in technical evaluation; a fifth clarification was issued for the existing 2G/4G tender. Neither establishes an award.",
       "The Cabinet approved starting flood-resettlement land procedures; acquisition and resettlement remain incomplete.",
@@ -114,6 +118,86 @@
             "category": "本国运营商最新动态",
             "categoryEn": "Operator developments",
             "items": [
+              {
+                "id": "np-nta-ntc-800-mhz-temporary-extension-20261222",
+                "date": "2026-12-22",
+                "title": "媒体引述 NTA：Nepal Telecom 临时使用额外 800 MHz 频谱获延期",
+                "titleEn": "Media quote NTA on extension of Nepal Telecom’s temporary 800 MHz spectrum use",
+                "badge": "监管表态转述 · 原始决定待核",
+                "badgeEn": "Reported regulator statement · original decision pending",
+                "text": "TechPana 12月22日引述尼泊尔电信管理局（NTA）发言人称，在相关频谱竞拍没有申请后，监管机构决定允许 Nepal Telecom 继续临时使用 800 MHz 频段额外 2×5 MHz 频谱，至尼历 2083 年 Chaitra 月末，以维持服务连续性与质量。NepaliTelecom 12月24日报道该频谱用于支持既有4G网络。该频谱此前已临时使用，此次报道不等于新的5G频谱分配或永久授予；未取得 NTA 原始决定，具体决定日期、条款及到期后安排仍待核。",
+                "textEn": "On 22 December TechPana quoted the Nepal Telecommunications Authority (NTA) spokesperson saying that after an auction attracted no applications, the regulator decided to allow Nepal Telecom to continue temporarily using an additional 2×5 MHz in the 800 MHz band until the end of Chaitra 2083 BS to maintain service continuity and quality. NepaliTelecom reported on 24 December that the spectrum supports the existing 4G network. The spectrum was already in temporary use; these reports do not establish a new 5G allocation or a permanent award. The original NTA decision was not obtained, and its exact decision date, terms and post-expiry arrangements remain to be verified.",
+                "opportunity": "研判：低频资源连续性可能影响 Nepal Telecom 现有4G覆盖和容量规划，但报道没有披露新设备采购或厂商中标。跟踪 NTA 决定原文、频谱使用条款、费用、到期后竞拍安排和运营商网络计划，不推定新5G部署。",
+                "opportunityEn": "Analysis: continuity of low-band spectrum may affect Nepal Telecom’s existing 4G coverage and capacity planning, but the reports disclose no new equipment procurement or vendor award. Follow the original NTA decision, spectrum terms and fees, post-expiry auction arrangements and operator network plans; do not infer a new 5G deployment.",
+                "isCommercialOpportunity": false,
+                "links": [
+                  {
+                    "label": "TechPana：NTA 发言人谈临时频谱延期（12月22日）",
+                    "labelEn": "TechPana: NTA spokesperson on temporary spectrum extension (22 December)",
+                    "url": "https://techpana.com/en/telecom-temporary-frequency-auction/"
+                  },
+                  {
+                    "label": "NepaliTelecom：800 MHz 临时使用安排（12月24日）",
+                    "labelEn": "NepaliTelecom: temporary 800 MHz arrangement (24 December)",
+                    "url": "https://www.nepalitelecom.com/2026/12/nepal-telecom-gets-extension-for-additional-800-mhz-spectrum-until-chaitra.html"
+                  }
+                ]
+              },
+              {
+                "id": "np-ntc-koshi-4g-base-stations-20261223",
+                "date": "2026-12-23",
+                "title": "Nepal Telecom 报告科希省多个地区新增 4G 基站覆盖",
+                "titleEn": "Nepal Telecom reports new 4G site coverage in Koshi Province",
+                "badge": "媒体引述运营商 · 站点时间与质量待核",
+                "badgeEn": "Media citing operator · individual site dates and quality unverified",
+                "text": "TechPana 12月23日引述 Nepal Telecom 报道，运营商在科希省 Jhapa、Sunsari 和 Udayapur 的部分乡镇启用新基站扩展4G覆盖。报道明确 Jhapa 的 Sitapuri Chowk 基站于12月23日投入商业服务，并列出 Jhapa-2、Barju 及 Setikhola 等站点覆盖的其他区域；其他站点精确启用日期未逐一注明。NepaliTelecom 同期报道覆盖扩展。尚未取得运营商原始通告或独立测速，不能据此确认各站均于23日启用、实际覆盖质量、设备品牌或新授标。",
+                "textEn": "TechPana reported on 23 December, citing Nepal Telecom, that new base stations expanded 4G coverage in parts of Jhapa, Sunsari and Udayapur districts in Koshi Province. It specifically says Jhapa’s Sitapuri Chowk site entered commercial service on 23 December and describes coverage around Jhapa-2, Barju and Setikhola; individual activation dates for the other sites are not specified. NepaliTelecom also reported the expansion. The original operator notice and independent performance tests were not obtained, so simultaneous launch on 23 December, actual service quality, equipment brands and new awards are not established.",
+                "opportunity": "研判：县镇覆盖扩展可能带动站点供电、传输及运维需求，但报道未披露设备商、合同或新采购。跟踪运营商原始站点公告、覆盖验收、站点回传与供电安排以及正式采购文件。",
+                "opportunityEn": "Analysis: rural coverage expansion may involve site power, backhaul and operations, but the reports disclose no equipment vendor, contract or new procurement. Track the operator’s original site announcements, coverage acceptance, backhaul and power arrangements, and formal procurement documents.",
+                "isCommercialOpportunity": false,
+                "links": [
+                  {
+                    "label": "TechPana：科希省4G覆盖扩展（12月23日）",
+                    "labelEn": "TechPana: Koshi Province 4G expansion (23 December)",
+                    "url": "https://techpana.com/en/telecom-expands-4g-service/"
+                  },
+                  {
+                    "label": "NepaliTelecom：站点覆盖（12月23日）",
+                    "labelEn": "NepaliTelecom: site coverage (23 December)",
+                    "url": "https://www.nepalitelecom.com/2026/12/nepal-telecom-4g-expansion-jhapa-sunsari-udayapur.html"
+                  }
+                ]
+              },
+              {
+                "id": "np-ncell-jiohotstar-dgo-bundle-20261223",
+                "date": "2026-12-23",
+                "title": "Ncell 推出 399 卢比含税流量与 DGO 娱乐套餐",
+                "titleEn": "Ncell launches NPR 399 tax-inclusive data and DGO entertainment bundle",
+                "badge": "运营商套餐 · 用户规模未披露",
+                "badgeEn": "Operator package · uptake undisclosed",
+                "text": "NepaliTelecom 于12月23日报道 Ncell 推出 JioHotstar Pack，运营商官网列出价格为399尼泊尔卢比（含税）、有效期30天，包含5GB通用流量，以及通过 DGO 应用观看 JioHotstar 娱乐节目及 OSR 尼泊尔电影。Ncell 官网称体育内容不在套餐内，可在最多3台设备登录但同一时间仅1台播放；套餐为一次性订阅，不自动续订。TechPana 报道服务仅限尼泊尔境内使用。运营商产品页未标发布日期，报道可证实该产品至迟于12月23日已被报道；用户规模、交易金额、系统供应商及技术采购未披露。",
+                "textEn": "NepaliTelecom reported on 23 December that Ncell had launched the JioHotstar Pack. The operator’s product page lists a price of NPR 399 inclusive of tax for 30 days, including 5GB of general data and access via the DGO app to JioHotstar entertainment and OSR Nepali films. Ncell says sports are excluded, customers may log in on up to three devices but stream on one at a time, and the one-time subscription does not automatically renew. TechPana reports the service is restricted to Nepal. The product page is undated; reporting establishes that the product was public by 23 December. Uptake, deal value, system vendors and technical procurement were not disclosed.",
+                "opportunity": "研判：套餐体现运营商将连接与视频内容捆绑的商业策略；可跟踪定价条款、内容伙伴、用户使用及续购表现，并对比其他运营商可验证的套餐。现有资料不证明网络设备或系统采购、用户增长或合同金额。",
+                "opportunityEn": "Analysis: the bundle illustrates an operator strategy combining connectivity and video content. Track pricing, content partners, usage and repurchase, and compare other operators’ verifiable offers. Available information does not establish network-equipment or system procurement, user growth or contract value.",
+                "isCommercialOpportunity": false,
+                "links": [
+                  {
+                    "label": "Ncell：JioHotstar 套餐与条款",
+                    "labelEn": "Ncell: JioHotstar bundle and terms",
+                    "url": "https://www.ncell.com.np/en/individual/offers/jio-hotstar"
+                  },
+                  {
+                    "label": "NepaliTelecom：套餐发布报道（12月23日）",
+                    "labelEn": "NepaliTelecom: bundle announcement report (23 December)",
+                    "url": "https://www.nepalitelecom.com/2026/12/ncell-rs-399-jiohotstar-pack-nepal.html"
+                  },
+                  {
+                    "label": "TechPana：套餐内容及地域限制（12月24日）",
+                    "labelEn": "TechPana: package and geographic restriction (24 December)",
+                    "url": "https://techpana.com/en/ncell-new-pack-data-jiohotstar/"
+                  }
+                ]
+              },
               {
                 "id": "np-ntc-2g-4g-swap-clarification-5-20261222",
                 "date": "2026-12-22",
@@ -267,6 +351,66 @@
             "category": "本国部委最新动态",
             "categoryEn": "Ministry and regulator developments",
             "items": [
+              {
+                "id": "np-nta-mobile-quality-eight-directives-20261223",
+                "date": "2026-12-23",
+                "title": "NTA 要求运营商改善移动网络质量与基站停电备电",
+                "titleEn": "NTA directs operators to improve mobile network quality and tower backup power",
+                "badge": "监管官方通知 · 实施成效待核",
+                "badgeEn": "Official regulatory notice · implementation unverified",
+                "text": "NepaliTelecom 于12月23日报道，尼泊尔电信管理局（NTA）向移动服务商提出八项服务质量要求，包括优化核心网及无线接入网、处理无线拥塞、确保断电时 BTS/eNodeB 可依靠电池和备用电源运行、提供实时 KPI 仪表盘供监管方查看，以及七天内提交限时整改行动计划。本次已直接查看 NTA 官网原始公告及报道转载图片；尚未核实运营商是否提交计划或完成整改。通知不是设备订单或授标公告。",
+                "textEn": "NepaliTelecom reported on 23 December that the Nepal Telecommunications Authority (NTA) issued eight mobile-service quality instructions, including core and radio access network optimisation, congestion management, battery and backup power for BTS/eNodeB sites during outages, real-time KPI dashboards accessible to the regulator, and submission of a time-bound action plan within seven days. The NTA-hosted original notice and its reproduced image were inspected directly. Whether operators submitted plans or completed remediation remains unverified. The notice is not an equipment order or award.",
+                "opportunity": "研判：网络供电保障、可观测性和容量优化可能形成运营商后续工作，但原通知未披露采购范围、预算或厂家。优先获取运营商行动计划，跟踪备电现状、KPI 指标、明确时限和正式采购公告；不推断当前已有订单。",
+                "opportunityEn": "Analysis: network power resilience, observability and capacity optimisation could require follow-up work by operators, but the notice discloses no procurement scope, budget or vendor. Obtain operator action plans, and track existing backup capacity, KPIs, specific deadlines and formal procurement notices without assuming a current order.",
+                "isCommercialOpportunity": false,
+                "links": [
+                  {
+                    "label": "NTA：移动服务质量官方通知（12月23日）",
+                    "labelEn": "NTA: official mobile-service quality notice (23 December)",
+                    "url": "https://nta.gov.np/uploads/contents/Press%20Release%20Poush%208,%202083.pdf"
+                  },
+                  {
+                    "label": "NepaliTelecom：NTA 八项网络质量要求（12月23日）",
+                    "labelEn": "NepaliTelecom: NTA eight network-quality instructions (23 December)",
+                    "url": "https://www.nepalitelecom.com/2026/12/nta-issues-8-directives-to-improve-mobile-network-quality-ensure-tower-backup-power.html"
+                  },
+                  {
+                    "label": "报道转载的 NTA 尼文通知图片",
+                    "labelEn": "Reproduced NTA notice image",
+                    "url": "https://www.nepalitelecom.com/wp-content/uploads/2026/12/NTA-improve-mobile-network-notice-for-telcos-725x1024.jpg"
+                  }
+                ]
+              },
+              {
+                "id": "np-minister-ntc-nationwide-service-target-20261224",
+                "date": "2026-12-24",
+                "title": "通信部长要求 Nepal Telecom 一年内改善全国网络覆盖与质量",
+                "titleEn": "Communications minister asks Nepal Telecom to improve nationwide coverage and quality within a year",
+                "badge": "部长指示 · 行动计划待公布",
+                "badgeEn": "Ministerial instruction · action plan pending",
+                "text": "Bizmandu 和 Metakhabar 报道，12月24日通信部长 Bikram Timilsina 在 Nepal Telecom 苏尔凯特省级机构活动上要求该运营商在一年内扩大可靠电话和互联网服务覆盖、改善现有区域质量，并制定明确工作计划；部长表示政府将提供必要的政策、法律等支持。Radio Nepal 同日报道，部长此行还将考察包括 Rakam Karnali–Mangalsen 地下光纤在内的既有电信项目，关注 Karnali 连接问题。上述内容为部长要求和计划，未披露正式实施计划、资金或采购文件，不能据此断言全国覆盖达成、既有项目竣工或设备已授标。",
+                "textEn": "Bizmandu and Metakhabar reported that on 24 December Communications Minister Bikram Timilsina told a Nepal Telecom provincial event in Surkhet to expand reliable telephone and internet coverage and improve service quality within one year, and to prepare a clear action plan. He said the government would provide necessary policy and legal support. Radio Nepal reported the minister was in the area to inspect existing telecom works, including the Rakam Karnali–Mangalsen underground optical-fibre project, and discuss connectivity in Karnali. These are ministerial instructions and plans; no formal implementation plan, funding or tender documents were disclosed. Nationwide coverage, project completion and an equipment award are not established.",
+                "opportunity": "研判：边远地区覆盖、传输可靠性和运维质量属于政策关注方向，但现阶段不能认定新增预算或采购。跟踪 Nepal Telecom 正式行动计划、投资和采购文件、项目进度及服务质量测量；如有招标再核查技术范围、预算、厂家与投标状态。",
+                "opportunityEn": "Analysis: rural coverage, transport reliability and service operations are policy priorities, but a new budget or procurement is not established. Track Nepal Telecom’s formal action plan, investment and procurement documents, project progress and service-quality measurements; verify technical scope, budget, manufacturers and bidding stage if a tender appears.",
+                "isCommercialOpportunity": false,
+                "links": [
+                  {
+                    "label": "Bizmandu：部长要求一年内改善服务（12月24日）",
+                    "labelEn": "Bizmandu: minister seeks service improvements within one year (24 December)",
+                    "url": "https://bizmandu.com/content/20261224154505.html"
+                  },
+                  {
+                    "label": "Metakhabar：苏尔凯特活动报道（12月24日）",
+                    "labelEn": "Metakhabar: Surkhet event (24 December)",
+                    "url": "https://english.metakhabar.com/news/27948/"
+                  },
+                  {
+                    "label": "Radio Nepal：Karnali 电信项目考察（12月24日）",
+                    "labelEn": "Radio Nepal: Karnali telecom project visit (24 December)",
+                    "url": "https://radionepalonline.com/en/2026/12/24/440499.html"
+                  }
+                ]
+              },
               {
                 "id": "np-nta-telecom-ebilling-recommendation-20261221",
                 "date": "2026-12-21",
@@ -505,8 +649,8 @@
                 "titleEn": "Nepal’s foreign minister visits region and seeks UN-led inquiry after four peacekeepers killed",
                 "badge": "外交部公告与媒体后续 · 事件调查进行中",
                 "badgeEn": "Foreign Ministry statement and media follow-up · investigations ongoing",
-                "text": "尼泊尔外交部12月18日称，12月16日叙利亚南部联合国脱离接触观察员部队（UNDOF）据点遭炮击，四名尼泊尔维和人员死亡、11人受伤；外长 Shisir Khanal 率团赴叙利亚和以色列，拟会见官员并探望伤者。《加德满都邮报》19日报道代表团已出发。路透社19日报道，Khanal 在大马士革呼吁联合国主导独立调查；以军称炮弹误击并已展开调查，联合国维和部门称 UNDOF 已启动调查并将召集调查委员会。误击说法属于以方表态，事件经过及责任仍待调查。 《加德满都邮报》12月20日报道，Khanal 已于19日在大马士革会见叙利亚总统 Ahmad al-Sharaa；《喜马拉雅时报》报道叙方表示将配合联合国主导的调查。 《加德满都邮报》12月23日报道，Khanal 当天返回尼泊尔后表示，出访期间会见以色列总统和国防、外交部长并呼吁公正调查；据他所述，以色列副外长同意赴尼通报调查结果，他还探望了在海法接受治疗的两名伤员。调查结论及责任仍待确认。",
-                "textEn": "Nepal’s Foreign Ministry said on 18 December that artillery fire hit a United Nations Disengagement Observer Force (UNDOF) position in southern Syria on 16 December, killing four Nepali peacekeepers and injuring eleven. It said Foreign Minister Shisir Khanal was leading a delegation to Syria and Israel for meetings and visits with the injured. The Kathmandu Post reported on 19 December that the delegation had departed. Reuters reported on 19 December that Khanal, in Damascus, called for an independent UN-led investigation. Israel’s military said the shell had hit the position inadvertently and that it had begun an investigation; the UN peacekeeping department said UNDOF had started its own inquiry and a UN board of inquiry would be convened. The claim of an inadvertent strike is Israel’s account; the circumstances and responsibility remain under investigation. The Kathmandu Post reported on 20 December that Khanal met Syrian President Ahmad al-Sharaa in Damascus on 19 December; The Himalayan Times reported that Syria pledged cooperation with a UN-led inquiry. The Kathmandu Post reported on 23 December that Khanal returned to Nepal that day and said he had met Israel’s president, defence and foreign ministers and sought an impartial inquiry. According to Khanal, Israel’s deputy foreign minister agreed to visit Nepal to brief the government on the investigation’s findings; he also visited two injured peacekeepers undergoing treatment in Haifa. The findings and responsibility remain unconfirmed.",
+                "text": "尼泊尔外交部12月18日称，12月16日叙利亚南部联合国脱离接触观察员部队（UNDOF）据点遭炮击，四名尼泊尔维和人员死亡、11人受伤；外长 Shisir Khanal 率团赴叙利亚和以色列，拟会见官员并探望伤者。《加德满都邮报》19日报道代表团已出发。路透社19日报道，Khanal 在大马士革呼吁联合国主导独立调查；以军称炮弹误击并已展开调查，联合国维和部门称 UNDOF 已启动调查并将召集调查委员会。误击说法属于以方表态，事件经过及责任仍待调查。 《加德满都邮报》12月20日报道，Khanal 已于19日在大马士革会见叙利亚总统 Ahmad al-Sharaa；《喜马拉雅时报》报道叙方表示将配合联合国主导的调查。 《加德满都邮报》12月23日报道，Khanal 当天返回尼泊尔后表示，出访期间会见以色列总统和国防、外交部长并呼吁公正调查；据他所述，以色列副外长同意赴尼通报调查结果，他还探望了在海法接受治疗的两名伤员。调查结论及责任仍待确认。 半岛电视台与路透社报道，四名遇难维和人员的遗体于12月23日运抵加德满都。",
+                "textEn": "Nepal’s Foreign Ministry said on 18 December that artillery fire hit a United Nations Disengagement Observer Force (UNDOF) position in southern Syria on 16 December, killing four Nepali peacekeepers and injuring eleven. It said Foreign Minister Shisir Khanal was leading a delegation to Syria and Israel for meetings and visits with the injured. The Kathmandu Post reported on 19 December that the delegation had departed. Reuters reported on 19 December that Khanal, in Damascus, called for an independent UN-led investigation. Israel’s military said the shell had hit the position inadvertently and that it had begun an investigation; the UN peacekeeping department said UNDOF had started its own inquiry and a UN board of inquiry would be convened. The claim of an inadvertent strike is Israel’s account; the circumstances and responsibility remain under investigation. The Kathmandu Post reported on 20 December that Khanal met Syrian President Ahmad al-Sharaa in Damascus on 19 December; The Himalayan Times reported that Syria pledged cooperation with a UN-led inquiry. The Kathmandu Post reported on 23 December that Khanal returned to Nepal that day and said he had met Israel’s president, defence and foreign ministers and sought an impartial inquiry. According to Khanal, Israel’s deputy foreign minister agreed to visit Nepal to brief the government on the investigation’s findings; he also visited two injured peacekeepers undergoing treatment in Haifa. The findings and responsibility remain unconfirmed. Al Jazeera and Reuters reported that the bodies of the four peacekeepers arrived in Kathmandu on 23 December.",
                 "opportunity": "研判：这是尼泊尔重大外交及人员安全事件。后续跟踪联合国调查进展、正式结论及尼泊尔外交部通报；现有信息没有披露相关 ICT 采购或商业项目。",
                 "opportunityEn": "Analysis: this is a major Nepal diplomatic and personnel-safety development. Track the UN investigation, its formal findings and Nepal Foreign Ministry updates; no related ICT procurement or commercial project has been disclosed.",
                 "isCommercialOpportunity": false,
@@ -537,14 +681,19 @@
                     "url": "https://thehimalayantimes.com/nepal/nepal-syria-call-for-un-led-probe-into-israeli-strike-that-killed-four-nepali-peacekeepers"
                   },
                   {
-                    "label": "Ratopati：外长出访后返国及调查呼吁（12月22日）",
-                    "labelEn": "Ratopati: minister returns and calls for an inquiry (22 December)",
+                    "label": "Ratopati：外长出访与调查呼吁报道（12月22日）",
+                    "labelEn": "Ratopati: report on minister’s visit and inquiry call (22 December)",
                     "url": "https://english.ratopati.com/story/91798/attack-on-peacekeepers-israel-admits-mistake-nepal-demands-impartial-un-investigation"
                   },
                   {
                     "label": "Kathmandu Post：外长返国介绍调查及伤员探访（12月23日）",
                     "labelEn": "Kathmandu Post: minister returns and reports on inquiry and visit to injured (23 December)",
                     "url": "https://kathmandupost.com/national/2026/12/23/israel-admits-fault-in-attack-that-killed-four-nepali-peacekeepers-minister-says"
+                  },
+                  {
+                    "label": "半岛电视台与路透社：遇难维和人员遗体运抵尼泊尔（12月23日）",
+                    "labelEn": "Al Jazeera and Reuters: bodies of peacekeepers returned to Nepal (23 December)",
+                    "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria"
                   }
                 ]
               },
@@ -882,26 +1031,28 @@
       }
     },
     "stats": {
-      "news": 24,
+      "news": 29,
       "opportunities": 0,
       "telegram": 0,
       "countryCounts": {
-        "np": 24
+        "np": 29
       }
     }
   },
   "issues": [
     {
       "issue": "W51-52",
-      "generated": "2026-12-23",
+      "generated": "2026-12-24",
       "windowStart": "2026-12-12",
       "windowEnd": "2026-12-25",
       "period": "2026年12月12日—12月25日 · 尼泊尔独立版",
       "periodEn": "12–25 December 2026 · Nepal edition",
       "sourceFile": "nepal-w51-52.html",
-      "status": "12月23日复核：新增电信电子发票建议、计费评估报道、2G/4G澄清和洪灾安置决定，并更正外长返国日期。",
-      "statusEn": "Reviewed 23 December: added an e-invoicing proposal, reported billing evaluation, 2G/4G clarification and flood resettlement decision; corrected the foreign minister’s return date.",
+      "status": "12月24日复核：新增移动网络质量及备电要求、运营商覆盖与套餐动态，更新维和外交后续。",
+      "statusEn": "Reviewed 24 December: added mobile quality and backup-power instructions, operator coverage and bundle developments, and diplomatic follow-up.",
       "summary": [
+        "媒体引述 NTA 称 Nepal Telecom 既有 800 MHz 频谱临时使用获延长；原始决定待核。",
+        "NTA 要求移动运营商保障停电备电并提交质量整改计划；Nepal Telecom 覆盖进展和 Ncell 娱乐套餐已更新。",
         "NTA 拟建议电信电子发票接入税务监控系统，尚待正式决定。",
         "Nepal Telecom 计费采购据报道处于技术评估；2G/4G 项目发布第五号澄清，均未证实授标。",
         "内阁批准启动洪灾安置用地程序，土地征收和安置尚未完成。",
@@ -928,6 +1079,8 @@
         "媒体称国家警戒中心调查基础设施部合同授予投诉，约60部员工手机被收取检查；调查结论和涉事合同尚未披露。"
       ],
       "summaryEn": [
+        "Media quote the NTA on an extension of Nepal Telecom’s existing temporary 800 MHz spectrum use; the original decision remains pending.",
+        "The NTA requires mobile operators to secure backup power and submit quality action plans; Nepal Telecom coverage and an Ncell entertainment bundle were updated.",
         "The NTA proposes linking telecom e-invoicing to tax monitoring; a formal decision remains pending.",
         "Nepal Telecom billing proposals are reportedly in technical evaluation; a fifth clarification was issued for the existing 2G/4G tender. Neither establishes an award.",
         "The Cabinet approved starting flood-resettlement land procedures; acquisition and resettlement remain incomplete.",
@@ -963,6 +1116,86 @@
               "category": "本国运营商最新动态",
               "categoryEn": "Operator developments",
               "items": [
+                {
+                  "id": "np-nta-ntc-800-mhz-temporary-extension-20261222",
+                  "date": "2026-12-22",
+                  "title": "媒体引述 NTA：Nepal Telecom 临时使用额外 800 MHz 频谱获延期",
+                  "titleEn": "Media quote NTA on extension of Nepal Telecom’s temporary 800 MHz spectrum use",
+                  "badge": "监管表态转述 · 原始决定待核",
+                  "badgeEn": "Reported regulator statement · original decision pending",
+                  "text": "TechPana 12月22日引述尼泊尔电信管理局（NTA）发言人称，在相关频谱竞拍没有申请后，监管机构决定允许 Nepal Telecom 继续临时使用 800 MHz 频段额外 2×5 MHz 频谱，至尼历 2083 年 Chaitra 月末，以维持服务连续性与质量。NepaliTelecom 12月24日报道该频谱用于支持既有4G网络。该频谱此前已临时使用，此次报道不等于新的5G频谱分配或永久授予；未取得 NTA 原始决定，具体决定日期、条款及到期后安排仍待核。",
+                  "textEn": "On 22 December TechPana quoted the Nepal Telecommunications Authority (NTA) spokesperson saying that after an auction attracted no applications, the regulator decided to allow Nepal Telecom to continue temporarily using an additional 2×5 MHz in the 800 MHz band until the end of Chaitra 2083 BS to maintain service continuity and quality. NepaliTelecom reported on 24 December that the spectrum supports the existing 4G network. The spectrum was already in temporary use; these reports do not establish a new 5G allocation or a permanent award. The original NTA decision was not obtained, and its exact decision date, terms and post-expiry arrangements remain to be verified.",
+                  "opportunity": "研判：低频资源连续性可能影响 Nepal Telecom 现有4G覆盖和容量规划，但报道没有披露新设备采购或厂商中标。跟踪 NTA 决定原文、频谱使用条款、费用、到期后竞拍安排和运营商网络计划，不推定新5G部署。",
+                  "opportunityEn": "Analysis: continuity of low-band spectrum may affect Nepal Telecom’s existing 4G coverage and capacity planning, but the reports disclose no new equipment procurement or vendor award. Follow the original NTA decision, spectrum terms and fees, post-expiry auction arrangements and operator network plans; do not infer a new 5G deployment.",
+                  "isCommercialOpportunity": false,
+                  "links": [
+                    {
+                      "label": "TechPana：NTA 发言人谈临时频谱延期（12月22日）",
+                      "labelEn": "TechPana: NTA spokesperson on temporary spectrum extension (22 December)",
+                      "url": "https://techpana.com/en/telecom-temporary-frequency-auction/"
+                    },
+                    {
+                      "label": "NepaliTelecom：800 MHz 临时使用安排（12月24日）",
+                      "labelEn": "NepaliTelecom: temporary 800 MHz arrangement (24 December)",
+                      "url": "https://www.nepalitelecom.com/2026/12/nepal-telecom-gets-extension-for-additional-800-mhz-spectrum-until-chaitra.html"
+                    }
+                  ]
+                },
+                {
+                  "id": "np-ntc-koshi-4g-base-stations-20261223",
+                  "date": "2026-12-23",
+                  "title": "Nepal Telecom 报告科希省多个地区新增 4G 基站覆盖",
+                  "titleEn": "Nepal Telecom reports new 4G site coverage in Koshi Province",
+                  "badge": "媒体引述运营商 · 站点时间与质量待核",
+                  "badgeEn": "Media citing operator · individual site dates and quality unverified",
+                  "text": "TechPana 12月23日引述 Nepal Telecom 报道，运营商在科希省 Jhapa、Sunsari 和 Udayapur 的部分乡镇启用新基站扩展4G覆盖。报道明确 Jhapa 的 Sitapuri Chowk 基站于12月23日投入商业服务，并列出 Jhapa-2、Barju 及 Setikhola 等站点覆盖的其他区域；其他站点精确启用日期未逐一注明。NepaliTelecom 同期报道覆盖扩展。尚未取得运营商原始通告或独立测速，不能据此确认各站均于23日启用、实际覆盖质量、设备品牌或新授标。",
+                  "textEn": "TechPana reported on 23 December, citing Nepal Telecom, that new base stations expanded 4G coverage in parts of Jhapa, Sunsari and Udayapur districts in Koshi Province. It specifically says Jhapa’s Sitapuri Chowk site entered commercial service on 23 December and describes coverage around Jhapa-2, Barju and Setikhola; individual activation dates for the other sites are not specified. NepaliTelecom also reported the expansion. The original operator notice and independent performance tests were not obtained, so simultaneous launch on 23 December, actual service quality, equipment brands and new awards are not established.",
+                  "opportunity": "研判：县镇覆盖扩展可能带动站点供电、传输及运维需求，但报道未披露设备商、合同或新采购。跟踪运营商原始站点公告、覆盖验收、站点回传与供电安排以及正式采购文件。",
+                  "opportunityEn": "Analysis: rural coverage expansion may involve site power, backhaul and operations, but the reports disclose no equipment vendor, contract or new procurement. Track the operator’s original site announcements, coverage acceptance, backhaul and power arrangements, and formal procurement documents.",
+                  "isCommercialOpportunity": false,
+                  "links": [
+                    {
+                      "label": "TechPana：科希省4G覆盖扩展（12月23日）",
+                      "labelEn": "TechPana: Koshi Province 4G expansion (23 December)",
+                      "url": "https://techpana.com/en/telecom-expands-4g-service/"
+                    },
+                    {
+                      "label": "NepaliTelecom：站点覆盖（12月23日）",
+                      "labelEn": "NepaliTelecom: site coverage (23 December)",
+                      "url": "https://www.nepalitelecom.com/2026/12/nepal-telecom-4g-expansion-jhapa-sunsari-udayapur.html"
+                    }
+                  ]
+                },
+                {
+                  "id": "np-ncell-jiohotstar-dgo-bundle-20261223",
+                  "date": "2026-12-23",
+                  "title": "Ncell 推出 399 卢比含税流量与 DGO 娱乐套餐",
+                  "titleEn": "Ncell launches NPR 399 tax-inclusive data and DGO entertainment bundle",
+                  "badge": "运营商套餐 · 用户规模未披露",
+                  "badgeEn": "Operator package · uptake undisclosed",
+                  "text": "NepaliTelecom 于12月23日报道 Ncell 推出 JioHotstar Pack，运营商官网列出价格为399尼泊尔卢比（含税）、有效期30天，包含5GB通用流量，以及通过 DGO 应用观看 JioHotstar 娱乐节目及 OSR 尼泊尔电影。Ncell 官网称体育内容不在套餐内，可在最多3台设备登录但同一时间仅1台播放；套餐为一次性订阅，不自动续订。TechPana 报道服务仅限尼泊尔境内使用。运营商产品页未标发布日期，报道可证实该产品至迟于12月23日已被报道；用户规模、交易金额、系统供应商及技术采购未披露。",
+                  "textEn": "NepaliTelecom reported on 23 December that Ncell had launched the JioHotstar Pack. The operator’s product page lists a price of NPR 399 inclusive of tax for 30 days, including 5GB of general data and access via the DGO app to JioHotstar entertainment and OSR Nepali films. Ncell says sports are excluded, customers may log in on up to three devices but stream on one at a time, and the one-time subscription does not automatically renew. TechPana reports the service is restricted to Nepal. The product page is undated; reporting establishes that the product was public by 23 December. Uptake, deal value, system vendors and technical procurement were not disclosed.",
+                  "opportunity": "研判：套餐体现运营商将连接与视频内容捆绑的商业策略；可跟踪定价条款、内容伙伴、用户使用及续购表现，并对比其他运营商可验证的套餐。现有资料不证明网络设备或系统采购、用户增长或合同金额。",
+                  "opportunityEn": "Analysis: the bundle illustrates an operator strategy combining connectivity and video content. Track pricing, content partners, usage and repurchase, and compare other operators’ verifiable offers. Available information does not establish network-equipment or system procurement, user growth or contract value.",
+                  "isCommercialOpportunity": false,
+                  "links": [
+                    {
+                      "label": "Ncell：JioHotstar 套餐与条款",
+                      "labelEn": "Ncell: JioHotstar bundle and terms",
+                      "url": "https://www.ncell.com.np/en/individual/offers/jio-hotstar"
+                    },
+                    {
+                      "label": "NepaliTelecom：套餐发布报道（12月23日）",
+                      "labelEn": "NepaliTelecom: bundle announcement report (23 December)",
+                      "url": "https://www.nepalitelecom.com/2026/12/ncell-rs-399-jiohotstar-pack-nepal.html"
+                    },
+                    {
+                      "label": "TechPana：套餐内容及地域限制（12月24日）",
+                      "labelEn": "TechPana: package and geographic restriction (24 December)",
+                      "url": "https://techpana.com/en/ncell-new-pack-data-jiohotstar/"
+                    }
+                  ]
+                },
                 {
                   "id": "np-ntc-2g-4g-swap-clarification-5-20261222",
                   "date": "2026-12-22",
@@ -1116,6 +1349,66 @@
               "category": "本国部委最新动态",
               "categoryEn": "Ministry and regulator developments",
               "items": [
+                {
+                  "id": "np-nta-mobile-quality-eight-directives-20261223",
+                  "date": "2026-12-23",
+                  "title": "NTA 要求运营商改善移动网络质量与基站停电备电",
+                  "titleEn": "NTA directs operators to improve mobile network quality and tower backup power",
+                  "badge": "监管官方通知 · 实施成效待核",
+                  "badgeEn": "Official regulatory notice · implementation unverified",
+                  "text": "NepaliTelecom 于12月23日报道，尼泊尔电信管理局（NTA）向移动服务商提出八项服务质量要求，包括优化核心网及无线接入网、处理无线拥塞、确保断电时 BTS/eNodeB 可依靠电池和备用电源运行、提供实时 KPI 仪表盘供监管方查看，以及七天内提交限时整改行动计划。本次已直接查看 NTA 官网原始公告及报道转载图片；尚未核实运营商是否提交计划或完成整改。通知不是设备订单或授标公告。",
+                  "textEn": "NepaliTelecom reported on 23 December that the Nepal Telecommunications Authority (NTA) issued eight mobile-service quality instructions, including core and radio access network optimisation, congestion management, battery and backup power for BTS/eNodeB sites during outages, real-time KPI dashboards accessible to the regulator, and submission of a time-bound action plan within seven days. The NTA-hosted original notice and its reproduced image were inspected directly. Whether operators submitted plans or completed remediation remains unverified. The notice is not an equipment order or award.",
+                  "opportunity": "研判：网络供电保障、可观测性和容量优化可能形成运营商后续工作，但原通知未披露采购范围、预算或厂家。优先获取运营商行动计划，跟踪备电现状、KPI 指标、明确时限和正式采购公告；不推断当前已有订单。",
+                  "opportunityEn": "Analysis: network power resilience, observability and capacity optimisation could require follow-up work by operators, but the notice discloses no procurement scope, budget or vendor. Obtain operator action plans, and track existing backup capacity, KPIs, specific deadlines and formal procurement notices without assuming a current order.",
+                  "isCommercialOpportunity": false,
+                  "links": [
+                    {
+                      "label": "NTA：移动服务质量官方通知（12月23日）",
+                      "labelEn": "NTA: official mobile-service quality notice (23 December)",
+                      "url": "https://nta.gov.np/uploads/contents/Press%20Release%20Poush%208,%202083.pdf"
+                    },
+                    {
+                      "label": "NepaliTelecom：NTA 八项网络质量要求（12月23日）",
+                      "labelEn": "NepaliTelecom: NTA eight network-quality instructions (23 December)",
+                      "url": "https://www.nepalitelecom.com/2026/12/nta-issues-8-directives-to-improve-mobile-network-quality-ensure-tower-backup-power.html"
+                    },
+                    {
+                      "label": "报道转载的 NTA 尼文通知图片",
+                      "labelEn": "Reproduced NTA notice image",
+                      "url": "https://www.nepalitelecom.com/wp-content/uploads/2026/12/NTA-improve-mobile-network-notice-for-telcos-725x1024.jpg"
+                    }
+                  ]
+                },
+                {
+                  "id": "np-minister-ntc-nationwide-service-target-20261224",
+                  "date": "2026-12-24",
+                  "title": "通信部长要求 Nepal Telecom 一年内改善全国网络覆盖与质量",
+                  "titleEn": "Communications minister asks Nepal Telecom to improve nationwide coverage and quality within a year",
+                  "badge": "部长指示 · 行动计划待公布",
+                  "badgeEn": "Ministerial instruction · action plan pending",
+                  "text": "Bizmandu 和 Metakhabar 报道，12月24日通信部长 Bikram Timilsina 在 Nepal Telecom 苏尔凯特省级机构活动上要求该运营商在一年内扩大可靠电话和互联网服务覆盖、改善现有区域质量，并制定明确工作计划；部长表示政府将提供必要的政策、法律等支持。Radio Nepal 同日报道，部长此行还将考察包括 Rakam Karnali–Mangalsen 地下光纤在内的既有电信项目，关注 Karnali 连接问题。上述内容为部长要求和计划，未披露正式实施计划、资金或采购文件，不能据此断言全国覆盖达成、既有项目竣工或设备已授标。",
+                  "textEn": "Bizmandu and Metakhabar reported that on 24 December Communications Minister Bikram Timilsina told a Nepal Telecom provincial event in Surkhet to expand reliable telephone and internet coverage and improve service quality within one year, and to prepare a clear action plan. He said the government would provide necessary policy and legal support. Radio Nepal reported the minister was in the area to inspect existing telecom works, including the Rakam Karnali–Mangalsen underground optical-fibre project, and discuss connectivity in Karnali. These are ministerial instructions and plans; no formal implementation plan, funding or tender documents were disclosed. Nationwide coverage, project completion and an equipment award are not established.",
+                  "opportunity": "研判：边远地区覆盖、传输可靠性和运维质量属于政策关注方向，但现阶段不能认定新增预算或采购。跟踪 Nepal Telecom 正式行动计划、投资和采购文件、项目进度及服务质量测量；如有招标再核查技术范围、预算、厂家与投标状态。",
+                  "opportunityEn": "Analysis: rural coverage, transport reliability and service operations are policy priorities, but a new budget or procurement is not established. Track Nepal Telecom’s formal action plan, investment and procurement documents, project progress and service-quality measurements; verify technical scope, budget, manufacturers and bidding stage if a tender appears.",
+                  "isCommercialOpportunity": false,
+                  "links": [
+                    {
+                      "label": "Bizmandu：部长要求一年内改善服务（12月24日）",
+                      "labelEn": "Bizmandu: minister seeks service improvements within one year (24 December)",
+                      "url": "https://bizmandu.com/content/20261224154505.html"
+                    },
+                    {
+                      "label": "Metakhabar：苏尔凯特活动报道（12月24日）",
+                      "labelEn": "Metakhabar: Surkhet event (24 December)",
+                      "url": "https://english.metakhabar.com/news/27948/"
+                    },
+                    {
+                      "label": "Radio Nepal：Karnali 电信项目考察（12月24日）",
+                      "labelEn": "Radio Nepal: Karnali telecom project visit (24 December)",
+                      "url": "https://radionepalonline.com/en/2026/12/24/440499.html"
+                    }
+                  ]
+                },
                 {
                   "id": "np-nta-telecom-ebilling-recommendation-20261221",
                   "date": "2026-12-21",
@@ -1354,8 +1647,8 @@
                   "titleEn": "Nepal’s foreign minister visits region and seeks UN-led inquiry after four peacekeepers killed",
                   "badge": "外交部公告与媒体后续 · 事件调查进行中",
                   "badgeEn": "Foreign Ministry statement and media follow-up · investigations ongoing",
-                  "text": "尼泊尔外交部12月18日称，12月16日叙利亚南部联合国脱离接触观察员部队（UNDOF）据点遭炮击，四名尼泊尔维和人员死亡、11人受伤；外长 Shisir Khanal 率团赴叙利亚和以色列，拟会见官员并探望伤者。《加德满都邮报》19日报道代表团已出发。路透社19日报道，Khanal 在大马士革呼吁联合国主导独立调查；以军称炮弹误击并已展开调查，联合国维和部门称 UNDOF 已启动调查并将召集调查委员会。误击说法属于以方表态，事件经过及责任仍待调查。 《加德满都邮报》12月20日报道，Khanal 已于19日在大马士革会见叙利亚总统 Ahmad al-Sharaa；《喜马拉雅时报》报道叙方表示将配合联合国主导的调查。 《加德满都邮报》12月23日报道，Khanal 当天返回尼泊尔后表示，出访期间会见以色列总统和国防、外交部长并呼吁公正调查；据他所述，以色列副外长同意赴尼通报调查结果，他还探望了在海法接受治疗的两名伤员。调查结论及责任仍待确认。",
-                  "textEn": "Nepal’s Foreign Ministry said on 18 December that artillery fire hit a United Nations Disengagement Observer Force (UNDOF) position in southern Syria on 16 December, killing four Nepali peacekeepers and injuring eleven. It said Foreign Minister Shisir Khanal was leading a delegation to Syria and Israel for meetings and visits with the injured. The Kathmandu Post reported on 19 December that the delegation had departed. Reuters reported on 19 December that Khanal, in Damascus, called for an independent UN-led investigation. Israel’s military said the shell had hit the position inadvertently and that it had begun an investigation; the UN peacekeeping department said UNDOF had started its own inquiry and a UN board of inquiry would be convened. The claim of an inadvertent strike is Israel’s account; the circumstances and responsibility remain under investigation. The Kathmandu Post reported on 20 December that Khanal met Syrian President Ahmad al-Sharaa in Damascus on 19 December; The Himalayan Times reported that Syria pledged cooperation with a UN-led inquiry. The Kathmandu Post reported on 23 December that Khanal returned to Nepal that day and said he had met Israel’s president, defence and foreign ministers and sought an impartial inquiry. According to Khanal, Israel’s deputy foreign minister agreed to visit Nepal to brief the government on the investigation’s findings; he also visited two injured peacekeepers undergoing treatment in Haifa. The findings and responsibility remain unconfirmed.",
+                  "text": "尼泊尔外交部12月18日称，12月16日叙利亚南部联合国脱离接触观察员部队（UNDOF）据点遭炮击，四名尼泊尔维和人员死亡、11人受伤；外长 Shisir Khanal 率团赴叙利亚和以色列，拟会见官员并探望伤者。《加德满都邮报》19日报道代表团已出发。路透社19日报道，Khanal 在大马士革呼吁联合国主导独立调查；以军称炮弹误击并已展开调查，联合国维和部门称 UNDOF 已启动调查并将召集调查委员会。误击说法属于以方表态，事件经过及责任仍待调查。 《加德满都邮报》12月20日报道，Khanal 已于19日在大马士革会见叙利亚总统 Ahmad al-Sharaa；《喜马拉雅时报》报道叙方表示将配合联合国主导的调查。 《加德满都邮报》12月23日报道，Khanal 当天返回尼泊尔后表示，出访期间会见以色列总统和国防、外交部长并呼吁公正调查；据他所述，以色列副外长同意赴尼通报调查结果，他还探望了在海法接受治疗的两名伤员。调查结论及责任仍待确认。 半岛电视台与路透社报道，四名遇难维和人员的遗体于12月23日运抵加德满都。",
+                  "textEn": "Nepal’s Foreign Ministry said on 18 December that artillery fire hit a United Nations Disengagement Observer Force (UNDOF) position in southern Syria on 16 December, killing four Nepali peacekeepers and injuring eleven. It said Foreign Minister Shisir Khanal was leading a delegation to Syria and Israel for meetings and visits with the injured. The Kathmandu Post reported on 19 December that the delegation had departed. Reuters reported on 19 December that Khanal, in Damascus, called for an independent UN-led investigation. Israel’s military said the shell had hit the position inadvertently and that it had begun an investigation; the UN peacekeeping department said UNDOF had started its own inquiry and a UN board of inquiry would be convened. The claim of an inadvertent strike is Israel’s account; the circumstances and responsibility remain under investigation. The Kathmandu Post reported on 20 December that Khanal met Syrian President Ahmad al-Sharaa in Damascus on 19 December; The Himalayan Times reported that Syria pledged cooperation with a UN-led inquiry. The Kathmandu Post reported on 23 December that Khanal returned to Nepal that day and said he had met Israel’s president, defence and foreign ministers and sought an impartial inquiry. According to Khanal, Israel’s deputy foreign minister agreed to visit Nepal to brief the government on the investigation’s findings; he also visited two injured peacekeepers undergoing treatment in Haifa. The findings and responsibility remain unconfirmed. Al Jazeera and Reuters reported that the bodies of the four peacekeepers arrived in Kathmandu on 23 December.",
                   "opportunity": "研判：这是尼泊尔重大外交及人员安全事件。后续跟踪联合国调查进展、正式结论及尼泊尔外交部通报；现有信息没有披露相关 ICT 采购或商业项目。",
                   "opportunityEn": "Analysis: this is a major Nepal diplomatic and personnel-safety development. Track the UN investigation, its formal findings and Nepal Foreign Ministry updates; no related ICT procurement or commercial project has been disclosed.",
                   "isCommercialOpportunity": false,
@@ -1386,14 +1679,19 @@
                       "url": "https://thehimalayantimes.com/nepal/nepal-syria-call-for-un-led-probe-into-israeli-strike-that-killed-four-nepali-peacekeepers"
                     },
                     {
-                      "label": "Ratopati：外长出访后返国及调查呼吁（12月22日）",
-                      "labelEn": "Ratopati: minister returns and calls for an inquiry (22 December)",
+                      "label": "Ratopati：外长出访与调查呼吁报道（12月22日）",
+                      "labelEn": "Ratopati: report on minister’s visit and inquiry call (22 December)",
                       "url": "https://english.ratopati.com/story/91798/attack-on-peacekeepers-israel-admits-mistake-nepal-demands-impartial-un-investigation"
                     },
                     {
                       "label": "Kathmandu Post：外长返国介绍调查及伤员探访（12月23日）",
                       "labelEn": "Kathmandu Post: minister returns and reports on inquiry and visit to injured (23 December)",
                       "url": "https://kathmandupost.com/national/2026/12/23/israel-admits-fault-in-attack-that-killed-four-nepali-peacekeepers-minister-says"
+                    },
+                    {
+                      "label": "半岛电视台与路透社：遇难维和人员遗体运抵尼泊尔（12月23日）",
+                      "labelEn": "Al Jazeera and Reuters: bodies of peacekeepers returned to Nepal (23 December)",
+                      "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria"
                     }
                   ]
                 },
@@ -1731,11 +2029,11 @@
         }
       },
       "stats": {
-        "news": 24,
+        "news": 29,
         "opportunities": 0,
         "telegram": 0,
         "countryCounts": {
-          "np": 24
+          "np": 29
         }
       },
       "current": true
@@ -8311,12 +8609,12 @@
     ],
     "status": {
       "version": 1,
-      "lastCheckedAt": "2026-12-23T13:02:07+05:45",
+      "lastCheckedAt": "2026-12-24T13:12:37+05:45",
       "topics": {
         "ntc-realtime-billing-tender": {
           "reportItemId": "np-ntc-crtb-tender-20260923",
           "fingerprint": "913208cbed153a09e73c2c1adce7e714b04a756ec5c43f16cea92070480bbaf4",
-          "lastCheckedAt": "2026-12-23T13:02:07+05:45",
+          "lastCheckedAt": "2026-12-24T13:12:37+05:45",
           "lastChangeAt": "2026-10-20T11:48:26+05:45",
           "evidenceUrls": []
         }
