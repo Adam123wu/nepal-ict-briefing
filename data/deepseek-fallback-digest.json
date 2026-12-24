@@ -1,92 +1,10 @@
 {
-  "status": "pending_codex_review",
-  "statusEn": "Pending Codex review",
-  "generatedAt": "2026-12-24T01:11:34.529369+00:00",
+  "status": "clear",
+  "statusEn": "Cleared after editorial review",
+  "generatedAt": "2026-12-24T18:44:14Z",
   "reviewDate": "2026-12-24",
   "sourceCandidateGeneratedAt": "2026-12-24T01:11:12.793138+00:00",
-  "model": "deepseek-flash",
-  "note": "DeepSeek 已读取可访问的公开网页正文，生成中英文摘要和条件性影响分析。内容未经 Codex 人工式审校，日期由来源链接推定，不能视为独立事实核验；不计入已核验新闻或商机。",
-  "noteEn": "DeepSeek read accessible public webpage text and generated bilingual summaries and conditional analysis. This is not Codex editorial review or independent fact verification. Dates are inferred from source URLs; entries are excluded from reviewed-news and opportunity counts.",
-  "usage": {
-    "prompt_tokens": 5176,
-    "completion_tokens": 2082,
-    "total_tokens": 7258,
-    "prompt_tokens_details": {
-      "cached_tokens": 384
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "safety_tokens": 0
-    },
-    "prompt_cache_hit_tokens": 384,
-    "prompt_cache_miss_tokens": 4792
-  },
-  "items": [
-    {
-      "id": "04178415890bf32db7e0",
-      "date": "2026-12-23",
-      "url": "https://radionepalonline.com/en/2026/12/23/440419.html",
-      "sourceId": "np-radio-nepal",
-      "sourceName": "Radio Nepal public broadcaster",
-      "sourceTier": "T1",
-      "title": "卫生部将直播实习医生津贴争议的会谈",
-      "titleEn": "Health Ministry to livestream talks on intern doctors’ allowance dispute",
-      "section": "政府与监管动态",
-      "sectionEn": "Government & regulation",
-      "status": "DeepSeek 正文分析 · 待 Codex 核验",
-      "statusEn": "DeepSeek article analysis · pending Codex review",
-      "summary": "据Radio Nepal报道，某部委宣布将召开虚拟会议，与利益相关方讨论MBBS和BDS实习医生的津贴争议，并计划下午2点在部内直播，以确保透明并防止误解。报道称，上周部长已与实习医生非正式会面并承诺努力解决诉求，在公众批评及对会面存在不同解读后，该部决定直播正式会谈。已邀请医学教育委员会、尼泊尔医学委员会、尼泊尔医学协会、大学、健康科学学院、私立医学院及实习学生代表，并为无法到场者安排线上参与。发言人称参与者可联系该部通过WhatsApp获取Zoom链接。",
-      "summaryEn": "Radio Nepal reports that a ministry announced it would convene a virtual meeting with stakeholders over the stipend dispute involving MBBS and BDS intern doctors, with the 2 p.m. session to be livestreamed to ensure transparency and prevent misinterpretation. The report says the minister met intern doctors informally the previous week and assured them of every effort to address their demands; following public criticism and differing interpretations of that meeting, the ministry opted to broadcast the formal talks. Representatives of the Medical Education Commission, Nepal Medical Council, Nepal Medical Association, universities, health science academies, private medical colleges and intern students were invited, with online participation arranged for those unable to attend. A spokesperson said participants could get the Zoom link by contacting the ministry via WhatsApp.",
-      "analysis": "若按报道所述举行直播，该会议的透明度将高于此前非正式会面，但仍属安排阶段，会议能否达成津贴方案尚不确定。对相关医学院学生而言，直接关注点是实习津贴争议能否进入可核查的正式协商程序。下一步应核实该部当日的会议记录、直播存档及是否发布书面决定。证据缺口在于报道未说明津贴金额、资金来源或部委名称，亦未提供会议后的官方结论。",
-      "analysisEn": "If the livestreamed session proceeds as reported, transparency would exceed that of the earlier informal meeting, but this remains an announced arrangement and whether a stipend solution will emerge is uncertain. For medical students affected, the immediate point to watch is whether the dispute enters a verifiable formal consultation process. A concrete next verification step is to check the ministry's meeting record, livestream archive and any written decision issued that day. The evidence gap is that the report gives no stipend amount, funding source or ministry name, and offers no post-meeting official conclusion.",
-      "sourceSha256": "0c559e18a45565d133085ea6c88c4c361d94304a75a86c469ae1745655b22a05",
-      "sourceTextChars": 1102,
-      "dateBasis": "URL-derived; event date requires review",
-      "evidenceId": "04178415890bf32db7e0:0"
-    },
-    {
-      "id": "d0ce35f13341a7e4bef0",
-      "date": "2026-12-23",
-      "url": "https://radionepalonline.com/en/2026/12/23/440438.html",
-      "sourceId": "np-radio-nepal",
-      "sourceName": "Radio Nepal public broadcaster",
-      "sourceTier": "T1",
-      "title": "外长卡纳尔结束区域访问回国，要求调查维和人员死亡事件",
-      "titleEn": "Minister Khanal returns home after regional mission, demands probe into peacekeeper deaths",
-      "section": "国家政策与外交人事要闻",
-      "sectionEn": "National policy & diplomatic appointments",
-      "status": "DeepSeek 正文分析 · 待 Codex 核验",
-      "statusEn": "DeepSeek article analysis · pending Codex review",
-      "summary": "据Radio Nepal报道，外交部长希希尔·卡纳尔在完成对叙利亚、约旦和以色列的访问后于今晨回国。此前12月16日，联合国脱离接触观察员部队（UNDOF）第12营地在赫尔蒙山附近遭炮击，造成四名尼泊尔维和人员死亡、11人受伤。报道称，卡纳尔在回国后发布的新闻稿中表示，12月18日至22日的行程包括现场视察、探望受伤士兵以及就公正调查、问责和联合国人员安全保障举行高层会谈。他在大马士革与叙利亚总统及外长会面，在安曼与约旦副首相兼外长会面，在耶路撒冷与以色列总统、代理总理兼国防部长及外长会面，并探望了海法医院的受伤维和人员。他重申尼方重视相关保证，同时坚持要求可信调查、问责和防止未来袭击。",
-      "summaryEn": "Radio Nepal reports that Foreign Minister Shisir Khanal returned home this morning after completing a mission to Syria, Jordan and Israel. The trip followed the Dec. 16 artillery strike on the United Nations Disengagement Observer Force (UNDOF) Camp No. 12 near Mount Hermon that the report says killed four Nepali peacekeepers and injured 11 others. In a press note issued on arrival, Khanal said the Dec. 18–22 trip included site inspections, hospital visits with injured troops and high-level talks focused on an impartial investigation, accountability and safeguards for UN personnel. He met Syrian officials in Damascus, Jordan's deputy prime minister and foreign minister in Amman, and Israeli officials in Jerusalem, and visited injured peacekeepers at a hospital in Haifa. He reiterated that Nepal takes the assurances seriously while insisting on a credible investigation and prevention of future attacks.",
-      "analysis": "若报道准确，此次高层外交将尼方对维和人员伤亡的关切转化为要求公正调查与问责的公开立场，但调查本身仍处承诺与进行阶段，尚无结论。对尼泊尔公众而言，直接关注点是问责进展、伤者救治及后续保障安排。下一步应核实尼泊尔外交部是否发布正式声明、访问会谈纪要及联合国方面的调查进展通报。证据缺口在于报道未说明调查时间表，也未提供赔偿或安全安排的细节，相关承诺需以多方文件交叉验证。",
-      "analysisEn": "If the report is accurate, this high-level diplomacy converted Nepal's concern over the peacekeeper casualties into a public demand for an impartial investigation and accountability, but the inquiry itself remains at the stage of pledges and ongoing work, with no conclusion. For the Nepali public, the immediate points to watch are progress on accountability, treatment of the injured and subsequent safeguard arrangements. A concrete next verification step is to check whether Nepal's foreign ministry issues a formal statement, review meeting records and UN updates on the investigation. The evidence gap is that the report names no investigation timeline and gives no details on compensation or security arrangements, so the pledges need cross-checking against documents from multiple parties.",
-      "sourceSha256": "51684466543065fdc322c18bf0efaaa2c5bcab44587a110b4885074b4d3d7bff",
-      "sourceTextChars": 1648,
-      "dateBasis": "URL-derived; event date requires review",
-      "evidenceId": "d0ce35f13341a7e4bef0:0"
-    },
-    {
-      "id": "9dd05e9730c260c4f5da",
-      "date": "2026-12-22",
-      "url": "https://radionepalonline.com/en/2026/12/22/440396.html",
-      "sourceId": "np-radio-nepal",
-      "sourceName": "Radio Nepal public broadcaster",
-      "sourceTier": "T1",
-      "title": "以色列外长承诺透明调查，将与卡纳尔会谈后派特使携报告访尼",
-      "titleEn": "Israeli Foreign Minister pledges transparent probe, to send envoy with report to Nepal- in talks with Minister Khanal",
-      "section": "国家政策与外交人事要闻",
-      "sectionEn": "National policy & diplomatic appointments",
-      "status": "DeepSeek 正文分析 · 待 Codex 核验",
-      "statusEn": "DeepSeek article analysis · pending Codex review",
-      "summary": "据Radio Nepal报道，外交部长希希尔·卡纳尔与以色列外长亚伊尔·拉皮德在特拉维夫举行会谈，讨论12月16日针对在叙利亚南部联合国脱离接触观察员部队（UNDOF）第12营地服役的尼泊尔维和人员的袭击。报道称，卡纳尔对造成四名尼泊尔维和人员死亡、11人受伤的事件表达严重关切，强调需要公正可信的调查以查清事实、问责并防止再发生。拉皮德承认以方存在严重错误，确认调查正在进行，承诺完全透明，并表示将派副外长德沃拉·沙里菲安·巴查尔携完整调查报告访尼、不隐瞒细节，同时承诺支持伤者医疗救治。报道还称，卡纳尔此前已在耶路撒冷与以色列总统和国防部长分别会谈。",
-      "summaryEn": "Radio Nepal reports that Foreign Minister Shisir Khanal and Israeli Foreign Minister Yair Lapid held talks in Tel Aviv on the Dec. 16 attack on Nepali peacekeepers at United Nations Disengagement Observer Force (UNDOF) Camp No. 12 in southern Syria. The report says Khanal voiced serious concern over the incident, which it says killed four Nepali peacekeepers and injured 11 others, stressing the need for an impartial and credible investigation to establish facts, ensure accountability and prevent recurrence. Lapid acknowledged a serious error on Israel's part, confirmed an investigation is underway, pledged full transparency, and said Deputy Foreign Minister Devora Sharifian Bachar would come to Nepal with the complete investigation report without concealing details; he also pledged support for medical treatment of the injured. The report adds that Khanal had earlier held separate talks in Jerusalem with Israel's president and defense minister.",
-      "analysis": "若报道准确，以方外长公开承认错误并承诺派特使送交报告，使尼方问责诉求获得较具体的后续安排，但调查仍在进行，报告内容与交付时间尚未确定。对尼泊尔公众而言，直接关注点是调查结论的透明度、伤者医疗支持及维和人员安全保障是否落实。下一步应核实尼泊尔外交部是否确认特使到访安排，并比对以方与联合国公布的调查文件。证据缺口在于报道未说明调查完成期限、报告是否公开，也未给出医疗支持的具体安排，单一外交表态不足以验证承诺兑现。",
-      "analysisEn": "If the report is accurate, the Israeli foreign minister's public acknowledgment of error and pledge to send an envoy with a report give Nepal's accountability demand a more concrete follow-up arrangement, but the investigation is ongoing and neither the report's content nor its delivery timing is fixed. For the Nepali public, the immediate points to watch are the transparency of the findings, medical support for the injured and implementation of peacekeeper safeguards. A concrete next verification step is to confirm with Nepal's foreign ministry whether the envoy visit is scheduled and to compare Israeli and UN investigation documents. The evidence gap is that the report names no completion deadline and does not say whether the report will be public or detail the medical support, so a single diplomatic statement cannot verify delivery.",
-      "sourceSha256": "d7f425d3148687205789ce58a86d99e2eb8d8ae9bb48aafc125e7e33980c9948",
-      "sourceTextChars": 1519,
-      "dateBasis": "URL-derived; event date requires review",
-      "evidenceId": "9dd05e9730c260c4f5da:0"
-    }
-  ]
+  "note": "三条兜底候选已核验：两条与现有外交事件重复，一条医疗沟通会议信息与专题关联不足。",
+  "noteEn": "Three fallback candidates reviewed: two duplicated an existing diplomatic event; one medical meeting lacked sufficient relevance.",
+  "items": []
 }
