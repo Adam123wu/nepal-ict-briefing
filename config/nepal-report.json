@@ -1,14 +1,17 @@
 {
   "issue": "W51-52",
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "windowStart": "2026-12-12",
   "windowEnd": "2026-12-25",
   "period": "2026年12月12日—12月25日 · 尼泊尔独立版",
   "periodEn": "12–25 December 2026 · Nepal edition",
   "sourceFile": "nepal-w51-52.html",
-  "status": "12月24日复核：新增移动网络质量及备电要求、运营商覆盖与套餐动态，更新维和外交后续。",
-  "statusEn": "Reviewed 24 December: added mobile quality and backup-power instructions, operator coverage and bundle developments, and diplomatic follow-up.",
+  "status": "12月25日复核：新增电杆线缆整治报道及尼印总理通话，更新马德什组阁与洪灾安置进展。",
+  "statusEn": "Reviewed 25 December: added a pole-cable notice report and Nepal–India leaders’ call, and updated Madhesh government formation and flood resettlement.",
   "summary": [
+    "首相办公室称拟议 AI 数据中心尚未批准选址，容量仍是目标、相关评估待完成。",
+    "媒体称电力局要求电信和互联网服务商限期整理电杆线路；公告原件与具体截止日待核。",
+    "尼印总理12月24日通话，讨论推进此前双边协议；具体执行进度待核。",
     "媒体引述 NTA 称 Nepal Telecom 既有 800 MHz 频谱临时使用获延长；原始决定待核。",
     "NTA 要求移动运营商保障停电备电并提交质量整改计划；Nepal Telecom 覆盖进展和 Ncell 娱乐套餐已更新。",
     "NTA 拟建议电信电子发票接入税务监控系统，尚待正式决定。",
@@ -17,7 +20,7 @@
     "媒体引述 NTA 公布对 Ncell 既往服务中断的处罚及客户补偿决定。",
     "财政部长要求机场海关四周内取得可见改善；具体方案及成效待核。",
     "媒体报道 eSewa 与 Citizens Bank 合作开发虚拟信用卡，服务上线情况待核。",
-    "马德什省首席部长未通过信任投票；省长邀请省议员提出组阁申请，继任人选待定。",
+    "马德什省首席部长失去信任投票后于12月24日再获任命，并于25日宣誓。",
     "首相办公室称政务投诉平台 AI 整合试点已完成，全面运行有待条例获批。",
     "四名尼泊尔维和人员遇袭身亡，外长出访并呼吁联合国主导独立调查；事件责任仍待核查。",
     "媒体梳理5G频谱及投资问题；460亿卢比为历史估算，不是新预算。",
@@ -37,6 +40,9 @@
     "媒体称国家警戒中心调查基础设施部合同授予投诉，约60部员工手机被收取检查；调查结论和涉事合同尚未披露。"
   ],
   "summaryEn": [
+    "The Prime Minister’s Office says no site is approved for the proposed AI data centre; capacity is a target and assessments remain pending.",
+    "Media report an electricity-authority deadline to organize telecom and internet cables; the original notice and precise deadline remain unverified.",
+    "Nepal’s and India’s prime ministers discussed implementation of earlier bilateral agreements on 24 December; specific progress remains to be verified.",
     "Media quote the NTA on an extension of Nepal Telecom’s existing temporary 800 MHz spectrum use; the original decision remains pending.",
     "The NTA requires mobile operators to secure backup power and submit quality action plans; Nepal Telecom coverage and an Ncell entertainment bundle were updated.",
     "The NTA proposes linking telecom e-invoicing to tax monitoring; a formal decision remains pending.",
@@ -45,7 +51,7 @@
     "Media report an NTA penalty and customer compensation decision over an earlier Ncell service outage.",
     "The finance minister asked airport customs to show improvements within four weeks; measures and results remain unverified.",
     "Media report an eSewa–Citizens Bank virtual credit card partnership; service availability remains unverified.",
-    "Madhesh Province’s chief minister lost a confidence vote; the provincial chief invited government-formation claims, with a successor not yet confirmed.",
+    "Madhesh’s chief minister was reappointed on 24 December after losing a confidence vote and was sworn in on 25 December.",
     "The Prime Minister’s Office says its AI-enabled grievance integration pilot is complete; full operation depends on approval of the regulations.",
     "Four Nepali peacekeepers were killed; the foreign minister visited the region and called for a UN-led independent investigation, with responsibility still under inquiry.",
     "Media review unresolved 5G spectrum and investment issues; NPR 46 billion is a historical estimate, not a new budget.",
@@ -308,6 +314,36 @@
           "categoryEn": "Ministry and regulator developments",
           "items": [
             {
+              "id": "np-nea-pole-cable-30-day-notice-20261224",
+              "date": "2026-12-24",
+              "title": "电力局要求电信及互联网服务商限期整理电杆线路",
+              "titleEn": "Electricity authority asks telecom and internet providers to organize pole cables",
+              "badge": "媒体引述电力局通知 · 原始文件与执行待核",
+              "badgeEn": "Media reports citing NEA notice · original document and implementation unverified",
+              "text": "《共和报》和 Ratopati 于12月25日报道，尼泊尔电力局（NEA）配电与客户服务部门要求电信、有线电视和互联网服务商，在通知发布后30天内整理其电杆上不规范的线缆与设备，并向相关配电中心反馈；存在迫切安全风险的设施须立即处理。报道列举清除废弃线路、标记归属和保持电力设施安全间距等要求。媒体称未按期处理时 NEA 警告可能依相关法律自行移除设施，服务商可能承担相应损失。两家报道均引述同一公告，不能视为独立确认；Republica 将公告日期写为12月24日，另一媒体转述口径有差异。尚未取得公告原件及30天起算细则，不能据此确定具体截止日期，也未核实已发生拆除或通信中断。",
+              "textEn": "On 25 December Republica and Ratopati reported that the Nepal Electricity Authority (NEA) Distribution and Customer Service Directorate had asked telecom, cable TV and internet service providers to organize improperly installed cables and equipment on its poles within 30 days of the notice and inform their distribution centres; immediately dangerous installations require prompt action. Reported measures include removing unused cables, labelling ownership and maintaining safety clearances from electrical infrastructure. The reports say the NEA warned it could remove non-compliant installations under applicable law, with providers potentially responsible for resulting losses. Both accounts cite the same notice and are not independent confirmation. Republica dates the notice to 24 December, while another media account differs. The original notice and counting rules were not obtained, so no precise deadline, actual removal or service interruption is established.",
+              "opportunity": "研判：电杆线路整治可能影响 ISP 和运营商的现场运维及服务连续性，具体规模、费用与供应商尚未披露。优先获取 NEA 公告原件、适用范围和30天计时口径，向配电中心及服务商核实整改计划、网络影响和必要安全措施；只有出现正式采购时才评估商机。",
+              "opportunityEn": "Analysis: pole-cable remediation could affect ISP and operator field operations and service continuity, but scale, costs and vendors are undisclosed. Obtain the NEA notice, its applicability and the 30-day calculation; check remediation plans, network effects and safety arrangements with distribution centres and providers. Assess a commercial opportunity only if formal procurement is disclosed.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "Republica：电杆线缆30天整改报道（12月25日）",
+                  "labelEn": "Republica: 30-day pole-cable notice reported (25 December)",
+                  "url": "https://myrepublica.nagariknetwork.com/news/nea-gives-service-providers-30-days-to-manage-overhead-cables-warns-of-remo-99-18.html"
+                },
+                {
+                  "label": "Ratopati：电力局通知报道（12月25日）",
+                  "labelEn": "Ratopati: electricity authority notice reported (25 December)",
+                  "url": "https://english.ratopati.com/story/92126/electricity-authority-directs-to-manage-untidy-wires-on-electric-poles-within-30-days"
+                },
+                {
+                  "label": "Nepal News：经济要闻对通知日期的不同报道（12月25日）",
+                  "labelEn": "Nepal News: economic briefing reports a different notice date (25 December)",
+                  "url": "https://english.nepalnews.com/s/business/nepal-news-evening-economic-brief-december-25-2026/"
+                }
+              ]
+            },
+            {
               "id": "np-nta-mobile-quality-eight-directives-20261223",
               "date": "2026-12-23",
               "title": "NTA 要求运营商改善移动网络质量与基站停电备电",
@@ -511,6 +547,36 @@
           "categoryEn": "Key-account opportunities",
           "items": [
             {
+              "id": "np-pmo-ai-datacentre-no-site-approved-20261222",
+              "date": "2026-12-22",
+              "title": "首相办公室称拟议 AI 数据中心尚未批准选址",
+              "titleEn": "Prime Minister’s Office says no site approved for proposed AI data centre",
+              "badge": "政府表态转述 · 项目处前期",
+              "badgeEn": "Reported government statement · proposal at early stage",
+              "text": "据 OnlineKhabar 及尼泊尔公共广播12月22日报道，首相办公室澄清拟议的人工智能数据中心仍处前期，政府尚未批准任何特定选址，相关讨论限于探索地点及程序。公共广播称项目方提出未来五年逐步扩大至50兆瓦的目标；这只是拟议目标，不等于已批准建设或投资到位。政府表示方案需按公私合作和投资程序评估，并在选址前完成环境与社会影响等必要程序。《加德满都邮报》报道，基础设施峰会曾展示涉及 Manang 和 Rolwaling 的项目构想，但首相办公室随后强调未批准选址。上述政府表态主要由媒体转述，尚未独立取得相关审批或合同文件；不能据此确认已选址、授标或实际投资。",
+              "textEn": "OnlineKhabar and Nepal Public Service Broadcasting reported on 22 December that the Prime Minister’s Office clarified that a proposed AI data centre remains at an early stage and no specific site has been approved; discussions are limited to possible locations and procedures. Public Service Broadcasting said the proponent targeted gradual expansion to 50 MW over five years, a proposal rather than approved construction or committed investment. The government said the proposal must be assessed through public-private partnership and investment procedures, with environmental and social impact assessments and other required steps before site approval. The Kathmandu Post reported that infrastructure summit materials had showcased a concept involving Manang and Rolwaling, while the Prime Minister’s Office subsequently stressed that no location had been approved. These government statements are principally media-reported; approval and contract documents were not independently obtained, so a selected site, award or actual investment is not established.",
+              "opportunity": "研判：拟议算力基础设施可能涉及数据中心、电力、冷却和传输等需求，但项目仍处前期，投资规模、采购方式、实施主体和供应商均未核实。跟踪主管部门正式评估、环境及社会影响程序、选址决定和采购公告，不将峰会推介或容量目标等同于合同。",
+              "opportunityEn": "Analysis: proposed computing infrastructure may involve data-centre, power, cooling and connectivity needs, but the project remains preliminary and investment scale, procurement method, implementing entity and vendors are unverified. Follow formal government evaluation, environmental and social assessment, site decisions and procurement notices; do not treat summit promotion or a capacity target as a contract.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "OnlineKhabar：首相办公室澄清尚未批准选址（12月22日）",
+                  "labelEn": "OnlineKhabar: PM Office says no site approved (22 December)",
+                  "url": "https://english.onlinekhabar.com/govt-denies-ai-data-centre-manang-mustang.html"
+                },
+                {
+                  "label": "尼泊尔公共广播：项目仍处前期（12月22日）",
+                  "labelEn": "Public Service Broadcasting: project remains preliminary (22 December)",
+                  "url": "https://radionepalonline.com/en/2026/12/22/440402.html"
+                },
+                {
+                  "label": "Kathmandu Post：峰会推介与未批准选址的背景（12月22日）",
+                  "labelEn": "Kathmandu Post: summit showcase and no approved site (22 December)",
+                  "url": "https://kathmandupost.com/national/2026/12/22/government-showcased-manang-and-rolwaling-for-ai-data-centres-now-it-says-no-site-has-been-approved"
+                }
+              ]
+            },
+            {
               "id": "np-integrated-emergency-helpline-minister-20261212",
               "date": "2026-12-12",
               "title": "内政部长称拟升级 100 紧急热线，软硬件采购准备完成",
@@ -544,14 +610,39 @@
           "categoryEn": "Politics and elections",
           "items": [
             {
+              "id": "np-nepal-india-prime-ministers-call-20261224",
+              "date": "2026-12-24",
+              "title": "尼印总理通话，讨论落实此前双边协议",
+              "titleEn": "Nepal and India prime ministers discuss implementation of bilateral agreements by phone",
+              "badge": "双方通话 · 具体落实情况待核",
+              "badgeEn": "Leaders’ call · implementation details pending",
+              "text": "《加德满都邮报》报道，尼泊尔总理 Balendra Shah 与印度总理 Narendra Modi 于12月24日通话，回顾并讨论落实 Shah 11月访印期间达成的双边协议。报道引述尼方助手称，Modi 邀请 Shah 参加古吉拉特邦峰会，Shah 则邀请 Modi 访尼；报道亦提到双方将继续就协议执行进行讨论。两项邀请不等于行程已确定；通话报道没有披露本次新增 ICT 合同、采购或具体项目落地结果。",
+              "textEn": "The Kathmandu Post reported that Nepal’s Prime Minister Balendra Shah and India’s Prime Minister Narendra Modi spoke by phone on 24 December, reviewing and discussing implementation of bilateral agreements reached during Shah’s November state visit to India. Citing an aide, the paper reported that Modi invited Shah to a Gujarat summit and Shah invited Modi to Nepal; the parties would continue discussing implementation. Invitations do not establish finalized travel dates, and the call report does not disclose a new ICT contract, procurement or specific project completion.",
+              "opportunity": "研判：双方持续沟通可能影响跨境合作议程，但现阶段不能从通话推断新增资金、合同或 ICT 项目。跟踪两国政府正式通报、协议执行清单及具体采购公告，并核查邀请是否转化为确定行程。",
+              "opportunityEn": "Analysis: continuing dialogue may affect the cross-border cooperation agenda, but the call does not establish new funding, contracts or ICT projects. Monitor official statements, implementation records and specific procurement notices, and verify whether the invitations become confirmed travel arrangements.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "Kathmandu Post：尼印总理通话（12月24日）",
+                  "labelEn": "Kathmandu Post: Nepal and India leaders’ phone call (24 December)",
+                  "url": "https://kathmandupost.com/national/2026/12/24/shah-modi-discuss-nepal-india-ties-in-telephone-conversation"
+                },
+                {
+                  "label": "Ratopati：通话后双边协议执行报道（12月25日）",
+                  "labelEn": "Ratopati: report on bilateral agreements after leaders’ call (25 December)",
+                  "url": "https://english.ratopati.com/story/92087/balen-modi-phone-conversation-will-lead-to-agreements-being-implemented"
+                }
+              ]
+            },
+            {
               "id": "np-bhotekoshi-flood-resettlement-cabinet-20261222",
               "date": "2026-12-22",
               "title": "内阁批准为博特科西洪灾受灾家庭推进永久安置用地",
               "titleEn": "Cabinet approves land-use and acquisition process for Bhotekoshi flood resettlement",
               "badge": "内阁决定 · 征地与安置程序待完成",
               "badgeEn": "Cabinet decision · acquisition and resettlement remain pending",
-              "text": "《加德满都邮报》报道，尼泊尔内阁12月22日批准使用政府及尼泊尔电力局（NEA）名下土地，为拉苏瓦及周边地区博特科西洪灾中符合条件的受灾家庭建设永久住房，并推进配套经济、社会和文化基础设施。农业、森林与环境部及内政部将启动经委员会识别的林地使用程序；内阁还批准依土地征收法启动对委员会识别的私人土地的征收程序。批准启动程序不代表私人土地已征收、住房已建成或居民已完成安置。OnlineKhabar 12月23日引述努瓦科特地区行政负责人称，永久安置可能至少需要一年至一年半；这是官员估计，并非政府保证的完工日期。",
-              "textEn": "The Kathmandu Post reported that Nepal’s Cabinet on 22 December approved the use of government and Nepal Electricity Authority (NEA) land to build permanent housing and supporting economic, social and cultural infrastructure for eligible households displaced by the Bhotekoshi floods in Rasuwa and neighbouring areas. The agriculture, forests and environment ministry and the home ministry will begin procedures for identified forest land; the Cabinet also approved initiating acquisition procedures for committee-identified private land under the Land Acquisition Act. Approval to initiate a process does not mean private land has been acquired, housing completed or families resettled. OnlineKhabar on 23 December quoted Nuwakot’s chief district officer estimating that permanent resettlement could take at least one to one-and-a-half years; this is an official’s estimate, not a guaranteed government completion date.",
+              "text": "《加德满都邮报》报道，尼泊尔内阁12月22日批准使用政府及尼泊尔电力局（NEA）名下土地，为拉苏瓦及周边地区博特科西洪灾中符合条件的受灾家庭建设永久住房，并推进配套经济、社会和文化基础设施。农业、森林与环境部及内政部将启动经委员会识别的林地使用程序；内阁还批准依土地征收法启动对委员会识别的私人土地的征收程序。批准启动程序不代表私人土地已征收、住房已建成或居民已完成安置。OnlineKhabar 12月23日引述努瓦科特地区行政负责人称，永久安置可能至少需要一年至一年半；这是官员估计，并非政府保证的完工日期。 OnlineKhabar 12月24日报道，内政部长要求相关部门编制综合社区规划，涵盖学校、医疗、道路、供水、供电及就业，并要求准备救助重建特别法草案；这属于规划与起草要求，不代表法案已获通过或建设已完成。",
+              "textEn": "The Kathmandu Post reported that Nepal’s Cabinet on 22 December approved the use of government and Nepal Electricity Authority (NEA) land to build permanent housing and supporting economic, social and cultural infrastructure for eligible households displaced by the Bhotekoshi floods in Rasuwa and neighbouring areas. The agriculture, forests and environment ministry and the home ministry will begin procedures for identified forest land; the Cabinet also approved initiating acquisition procedures for committee-identified private land under the Land Acquisition Act. Approval to initiate a process does not mean private land has been acquired, housing completed or families resettled. OnlineKhabar on 23 December quoted Nuwakot’s chief district officer estimating that permanent resettlement could take at least one to one-and-a-half years; this is an official’s estimate, not a guaranteed government completion date. OnlineKhabar reported on 24 December that the home minister directed agencies to prepare an integrated township plan covering schools, healthcare, roads, water, electricity and employment, and a draft special relief and reconstruction law. These are planning and drafting instructions, not evidence that legislation has passed or construction has been completed.",
               "opportunity": "研判：这是灾后住房与公共基础设施的政策安排。各地选址、预算、实施主体及时间表仍需核验，当前报道没有披露具体 ICT 招标、厂商或项目金额。跟踪主管部门正式文件、土地程序、安置地点安全评估以及相关公共采购公告，不将潜在通信需求写成已确定订单。",
               "opportunityEn": "Analysis: this is a post-disaster housing and public-infrastructure decision. Locations, budgets, implementing bodies and schedules need verification; the reports disclose no specific ICT tender, vendor or project value. Follow formal ministry documents, land procedures, site-safety assessments and public procurement notices without treating potential connectivity needs as confirmed orders.",
               "isCommercialOpportunity": false,
@@ -565,18 +656,23 @@
                   "label": "OnlineKhabar：地方负责人评估安置周期（12月23日）",
                   "labelEn": "OnlineKhabar: district official estimates resettlement timeline (23 December)",
                   "url": "https://english.onlinekhabar.com/nuwakot-cdo-says-permanent-resettlement-of-flood-victims-could-take-up-to-18-months.html"
+                },
+                {
+                  "label": "OnlineKhabar：内政部长要求编制综合安置方案（12月24日）",
+                  "labelEn": "OnlineKhabar: home minister seeks integrated resettlement plan (24 December)",
+                  "url": "https://english.onlinekhabar.com/integrated-township-plan-bhotekoshi.html"
                 }
               ]
             },
             {
               "id": "np-madhesh-confidence-vote-20261220",
               "date": "2026-12-20",
-              "title": "马德什省首席部长信任投票失败，省长启动组阁程序",
-              "titleEn": "Madhesh chief minister loses confidence vote as provincial chief opens government formation",
-              "badge": "省议会投票 · 后续组阁待核",
-              "badgeEn": "Provincial assembly vote · government formation pending",
-              "text": "12月20日，马德什省首席部长 Saroj Kumar Yadav 在省议会信任投票中未能获得多数支持。《加德满都邮报》报道27票赞成；尼泊尔公共广播报道另有67人弃权、无人反对，省议长称100人出席、94人参与投票。Khabarhub 12月21日引述省长办公室声明报道，省长已邀请省议员依据宪法第168条第5款提出组阁申请。不同报道对省议会总席数有不同口径，本文不采用未经核实的总席数；尚无经核实的新任首席部长。",
-              "textEn": "On 20 December Madhesh Province Chief Minister Saroj Kumar Yadav failed to secure a majority in a provincial assembly confidence vote. The Kathmandu Post reported 27 votes in favour; Nepal Public Service Broadcasting reported 67 abstentions and no votes against, with the Speaker saying 100 members were present and 94 participated. On 21 December Khabarhub cited the provincial chief’s office as saying the chief had invited assembly members to stake claims to form a government under Article 168(5) of the constitution. Reports differ on the total number of assembly seats, so that figure is omitted; a new chief minister has not been verified.",
+              "title": "马德什省首席部长信任投票失利后重新获任并宣誓",
+              "titleEn": "Madhesh chief minister reappointed and sworn in after losing confidence vote",
+              "badge": "信任投票及组阁后续",
+              "badgeEn": "Confidence vote and government-formation follow-up",
+              "text": "12月20日，马德什省首席部长 Saroj Kumar Yadav 在省议会信任投票中未能获得多数支持。《加德满都邮报》报道27票赞成；尼泊尔公共广播报道另有67人弃权、无人反对，省议长称100人出席、94人参与投票。Khabarhub 12月21日引述省长办公室声明报道，省长已邀请省议员依据宪法第168条第5款提出组阁申请。《加德满都邮报》12月24日报道，Yadav 在获得76名省议员支持后由省长依第168条第5款再次任命；OnlineKhabar 报道，他于12月25日宣誓就职。报道对省议会总席数口径不一，本文不采用该数字。",
+              "textEn": "On 20 December Madhesh Province Chief Minister Saroj Kumar Yadav failed to secure a majority in a provincial assembly confidence vote. The Kathmandu Post reported 27 votes in favour; Nepal Public Service Broadcasting reported 67 abstentions and no votes against, with the Speaker saying 100 members were present and 94 participated. On 21 December Khabarhub cited the provincial chief’s office as saying the chief had invited assembly members to stake claims to form a government under Article 168(5) of the constitution. The Kathmandu Post reported on 24 December that the province chief reappointed Yadav under Article 168(5) after he presented support from 76 provincial lawmakers; OnlineKhabar reported that he was sworn in on 25 December. Reports differ on the assembly’s total number of seats, so that figure is omitted.",
               "opportunity": "研判：组阁结果可能影响省级政策与项目决策的连续性，具体影响取决于后续政府安排；现有报道没有披露相关 ICT 招标、供应商或项目变更。跟踪省长办公室正式决定、省议会进程及受影响项目公告。 新政府形成后再核查省级预算和采购日程，不预设项目延迟。",
               "opportunityEn": "Analysis: government formation may affect continuity of provincial policy and project decisions, depending on the subsequent arrangements. The reports disclose no related ICT tenders, vendors or project changes. Monitor the provincial chief’s formal decisions, assembly proceedings and any notices concerning affected projects. Once a government forms, check its provincial budget and procurement calendar without assuming project delays.",
               "isCommercialOpportunity": false,
@@ -595,6 +691,16 @@
                   "label": "Annapurna Express：省议会投票细节（12月20日）",
                   "labelEn": "Annapurna Express: provincial assembly vote details (20 December)",
                   "url": "https://theannapurnaexpress.com/story/69768/"
+                },
+                {
+                  "label": "Kathmandu Post：Yadav 获重新任命（12月24日）",
+                  "labelEn": "Kathmandu Post: Yadav reappointed (24 December)",
+                  "url": "https://kathmandupost.com/national/2026/12/24/saroj-kumar-yadav-appointed-madhesh-chief-minister-with-support-of-76-lawmakers"
+                },
+                {
+                  "label": "OnlineKhabar：首席部长宣誓（12月25日）",
+                  "labelEn": "OnlineKhabar: chief minister sworn in (25 December)",
+                  "url": "https://english.onlinekhabar.com/saroj-kumar-yadav-sworn-in-as-madhesh-chief-minister.html"
                 }
               ]
             },
@@ -987,11 +1093,11 @@
     }
   },
   "stats": {
-    "news": 29,
+    "news": 32,
     "opportunities": 0,
     "telegram": 0,
     "countryCounts": {
-      "np": 29
+      "np": 32
     }
   }
 }
