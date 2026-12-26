@@ -81,8 +81,8 @@
                 "badgeEn": "Inauguration reported · wider construction continues",
                 "text": "尼泊尔公共广播12月26日报道，通信部长当天为由 Nepal Telecom 通过农村电信发展基金实施的 Rakam Karnali–Mangalsen 地埋光纤项目主持启用仪式。报道指项目服务 Karnali 和 Sudurpashchim 两省，形成可供备用路由使用的光纤环网，并称传输网络能力从10 Gbps提升至100 Gbps；报道同时称，目标建设及扩展的2,140公里光纤中已完成1,559公里，其余工作仍在推进。Kantipur 同日报道该项目启用。上述建设和能力数据为媒体报道及项目方表述，未取得完整验收、覆盖和实测文件；启用仪式不能等同于整个规划网络全部竣工。",
                 "textEn": "Nepal Public Service Broadcasting reported that on 26 December the communications minister inaugurated the Rakam Karnali–Mangalsen underground fibre project, implemented by Nepal Telecom through the Rural Telecommunications Development Fund. It reported that the project serves Karnali and Sudurpashchim provinces, provides a fibre ring intended for alternative routes, and upgrades transmission-network capacity from 10 Gbps to 100 Gbps. The report also said 1,559 km of a targeted 2,140 km of fibre had been completed, with remaining work continuing. Kantipur also reported the inauguration. The construction and capacity figures are media-reported project claims; full acceptance, coverage and independent performance records were not obtained. An inauguration does not mean the entire planned network is complete.",
-                "opportunity": "研判：区域骨干路由和冗余建设与运营商传输、运维和互联相关；现有报道未披露项目设备厂家、合同金额或新授标。跟踪 Nepal Telecom 原始验收、已建和剩余路段清单、开放接入条件及后续正式采购；以实际验收和网络测试核实链路能力与故障切换表现。",
-                "opportunityEn": "Analysis: regional backbone routes and redundancy are relevant to operator transmission, operations and interconnection. The available reports disclose no equipment manufacturer, contract value or new award. Follow Nepal Telecom’s acceptance records, completed and remaining route lists, open-access terms and later formal procurement; verify link capacity and failover performance with acceptance documents and network tests.",
+                "opportunity": "研判：区域骨干路由和冗余建设与运营商传输、运维和互联相关；现有报道未披露项目设备厂家、合同金额或新授标。跟踪 Nepal Telecom 原始验收、已建和剩余路段清单、开放接入条件及后续正式采购；以实际验收和网络测试核实链路能力与故障切换表现。 对照分段验收和环网倒换测试，不能把启用仪式当作全部线路验收。",
+                "opportunityEn": "Analysis: regional backbone routes and redundancy are relevant to operator transmission, operations and interconnection. The available reports disclose no equipment manufacturer, contract value or new award. Follow Nepal Telecom’s acceptance records, completed and remaining route lists, open-access terms and later formal procurement; verify link capacity and failover performance with acceptance documents and network tests. Compare segment acceptance and ring-failover tests; the inauguration is not acceptance of the whole route.",
                 "isCommercialOpportunity": false,
                 "links": [
                   {
@@ -160,8 +160,8 @@
                 "badgeEn": "Fonepay executive quoted in media · testing and public launch unconfirmed",
                 "text": "Kendrabindu 于12月26日引述 Fonepay 首席运营官 Paras Kunwar 称，尼泊尔用户赴印度商户扫码付款的技术准备正推进，目标约为2027年1月1日，但具体正式开放日期尚未确定；印度侧技术认证完成后计划先进行封闭小范围测试。OnlineKhabar 12月25日引述另一位未具名 Fonepay 官员称1月1日开始测试，公众开放可能要到1月底。两篇报道对测试启动时间的确定性表述不同，尚未取得 Fonepay、印度国家支付公司或监管机构的正式上线公告；不能认定测试已开始或公众可使用。",
                 "textEn": "On 26 December Kendrabindu quoted Fonepay chief operating officer Paras Kunwar saying technical preparations for Nepali users to pay Indian merchants by QR code were progressing, with an approximate 1 January 2027 target but no confirmed public launch date. Indian-side technical certification is expected before limited closed-group testing. On 25 December OnlineKhabar quoted an unnamed Fonepay official as saying testing would start on 1 January and public availability might take until the end of January. The reports express different degrees of certainty about the test date; no formal launch announcement from Fonepay, the Indian payment network or regulators was obtained. Neither testing nor public availability is confirmed.",
-                "opportunity": "研判：若实际推出，跨境支付可能涉及银行应用、支付网络互通和运营支持；当前尚无已确认系统采购、授标或商用时间。跟踪印度侧认证、测试范围、正式上线公告、参与银行、费率和交易限额，切勿把计划试点视为已经商用。",
-                "opportunityEn": "Analysis: if implemented, cross-border payments could involve banking apps, payment-network interoperability and operational support; no system procurement, award or commercial launch date is established. Monitor Indian-side certification, test scope, formal launch announcements, participating banks, fees and transaction limits; do not describe a planned pilot as live service.",
+                "opportunity": "研判：若实际推出，跨境支付可能涉及银行应用、支付网络互通和运营支持；当前尚无已确认系统采购、授标或商用时间。跟踪印度侧认证、测试范围、正式上线公告、参与银行、费率和交易限额，切勿把计划试点视为已经商用。 核对具名高管与其他报道对测试日期的不同表述。",
+                "opportunityEn": "Analysis: if implemented, cross-border payments could involve banking apps, payment-network interoperability and operational support; no system procurement, award or commercial launch date is established. Monitor Indian-side certification, test scope, formal launch announcements, participating banks, fees and transaction limits; do not describe a planned pilot as live service. Reconcile the named executive’s timeline with the different degree of certainty in other reporting.",
                 "isCommercialOpportunity": false,
                 "links": [
                   {
@@ -274,8 +274,8 @@
                   "badgeEn": "Inauguration reported · wider construction continues",
                   "text": "尼泊尔公共广播12月26日报道，通信部长当天为由 Nepal Telecom 通过农村电信发展基金实施的 Rakam Karnali–Mangalsen 地埋光纤项目主持启用仪式。报道指项目服务 Karnali 和 Sudurpashchim 两省，形成可供备用路由使用的光纤环网，并称传输网络能力从10 Gbps提升至100 Gbps；报道同时称，目标建设及扩展的2,140公里光纤中已完成1,559公里，其余工作仍在推进。Kantipur 同日报道该项目启用。上述建设和能力数据为媒体报道及项目方表述，未取得完整验收、覆盖和实测文件；启用仪式不能等同于整个规划网络全部竣工。",
                   "textEn": "Nepal Public Service Broadcasting reported that on 26 December the communications minister inaugurated the Rakam Karnali–Mangalsen underground fibre project, implemented by Nepal Telecom through the Rural Telecommunications Development Fund. It reported that the project serves Karnali and Sudurpashchim provinces, provides a fibre ring intended for alternative routes, and upgrades transmission-network capacity from 10 Gbps to 100 Gbps. The report also said 1,559 km of a targeted 2,140 km of fibre had been completed, with remaining work continuing. Kantipur also reported the inauguration. The construction and capacity figures are media-reported project claims; full acceptance, coverage and independent performance records were not obtained. An inauguration does not mean the entire planned network is complete.",
-                  "opportunity": "研判：区域骨干路由和冗余建设与运营商传输、运维和互联相关；现有报道未披露项目设备厂家、合同金额或新授标。跟踪 Nepal Telecom 原始验收、已建和剩余路段清单、开放接入条件及后续正式采购；以实际验收和网络测试核实链路能力与故障切换表现。",
-                  "opportunityEn": "Analysis: regional backbone routes and redundancy are relevant to operator transmission, operations and interconnection. The available reports disclose no equipment manufacturer, contract value or new award. Follow Nepal Telecom’s acceptance records, completed and remaining route lists, open-access terms and later formal procurement; verify link capacity and failover performance with acceptance documents and network tests.",
+                  "opportunity": "研判：区域骨干路由和冗余建设与运营商传输、运维和互联相关；现有报道未披露项目设备厂家、合同金额或新授标。跟踪 Nepal Telecom 原始验收、已建和剩余路段清单、开放接入条件及后续正式采购；以实际验收和网络测试核实链路能力与故障切换表现。 对照分段验收和环网倒换测试，不能把启用仪式当作全部线路验收。",
+                  "opportunityEn": "Analysis: regional backbone routes and redundancy are relevant to operator transmission, operations and interconnection. The available reports disclose no equipment manufacturer, contract value or new award. Follow Nepal Telecom’s acceptance records, completed and remaining route lists, open-access terms and later formal procurement; verify link capacity and failover performance with acceptance documents and network tests. Compare segment acceptance and ring-failover tests; the inauguration is not acceptance of the whole route.",
                   "isCommercialOpportunity": false,
                   "links": [
                     {
@@ -353,8 +353,8 @@
                   "badgeEn": "Fonepay executive quoted in media · testing and public launch unconfirmed",
                   "text": "Kendrabindu 于12月26日引述 Fonepay 首席运营官 Paras Kunwar 称，尼泊尔用户赴印度商户扫码付款的技术准备正推进，目标约为2027年1月1日，但具体正式开放日期尚未确定；印度侧技术认证完成后计划先进行封闭小范围测试。OnlineKhabar 12月25日引述另一位未具名 Fonepay 官员称1月1日开始测试，公众开放可能要到1月底。两篇报道对测试启动时间的确定性表述不同，尚未取得 Fonepay、印度国家支付公司或监管机构的正式上线公告；不能认定测试已开始或公众可使用。",
                   "textEn": "On 26 December Kendrabindu quoted Fonepay chief operating officer Paras Kunwar saying technical preparations for Nepali users to pay Indian merchants by QR code were progressing, with an approximate 1 January 2027 target but no confirmed public launch date. Indian-side technical certification is expected before limited closed-group testing. On 25 December OnlineKhabar quoted an unnamed Fonepay official as saying testing would start on 1 January and public availability might take until the end of January. The reports express different degrees of certainty about the test date; no formal launch announcement from Fonepay, the Indian payment network or regulators was obtained. Neither testing nor public availability is confirmed.",
-                  "opportunity": "研判：若实际推出，跨境支付可能涉及银行应用、支付网络互通和运营支持；当前尚无已确认系统采购、授标或商用时间。跟踪印度侧认证、测试范围、正式上线公告、参与银行、费率和交易限额，切勿把计划试点视为已经商用。",
-                  "opportunityEn": "Analysis: if implemented, cross-border payments could involve banking apps, payment-network interoperability and operational support; no system procurement, award or commercial launch date is established. Monitor Indian-side certification, test scope, formal launch announcements, participating banks, fees and transaction limits; do not describe a planned pilot as live service.",
+                  "opportunity": "研判：若实际推出，跨境支付可能涉及银行应用、支付网络互通和运营支持；当前尚无已确认系统采购、授标或商用时间。跟踪印度侧认证、测试范围、正式上线公告、参与银行、费率和交易限额，切勿把计划试点视为已经商用。 核对具名高管与其他报道对测试日期的不同表述。",
+                  "opportunityEn": "Analysis: if implemented, cross-border payments could involve banking apps, payment-network interoperability and operational support; no system procurement, award or commercial launch date is established. Monitor Indian-side certification, test scope, formal launch announcements, participating banks, fees and transaction limits; do not describe a planned pilot as live service. Reconcile the named executive’s timeline with the different degree of certainty in other reporting.",
                   "isCommercialOpportunity": false,
                   "links": [
                     {
@@ -7901,89 +7901,29 @@
     "coverageGapEn": "No Nepal Telegram channels verified through official websites yet."
   },
   "editorial": {
-    "lastCodexReviewDate": "2026-12-25",
-    "lastCodexReviewAt": "2026-12-25T18:37:43Z",
-    "lastCodexCommit": "ee47d93b6a0542c1855ad092b2030c798557da37",
-    "lastCandidateGeneratedAt": "2026-12-25T01:05:34.396719+00:00",
+    "lastCodexReviewDate": "2026-12-26",
+    "lastCodexReviewAt": "2026-12-26T18:40:49Z",
+    "lastCodexCommit": "2e90519e0f33ec3491c3784e7da20da42aaeed64",
+    "lastCandidateGeneratedAt": "2026-12-26T00:55:50.223061+00:00",
     "lastFallbackDate": "2026-12-26",
     "lastFallbackAt": "2026-12-26T00:56:09.406489+00:00",
-    "fallbackStatus": "pending_codex_review",
-    "fallbackStatusEn": "Pending Codex review",
-    "note": "DeepSeek 自动正文分析更新 2 条；Codex 正式审校日期保持不变。",
-    "noteEn": "DeepSeek refreshed 2 automatic article analyses; the Codex review date is unchanged.",
+    "fallbackStatus": "not-needed",
+    "fallbackStatusEn": "Not needed",
+    "note": "12月26日完成上期封存核查、新期原文核验及三条新闻的中英文分析复核。",
+    "noteEn": "Verified prior-issue sealing, reviewed new-period sources and completed bilingual analysis of three developments on 26 December.",
     "lastTargetedReviewDate": "2026-09-30",
     "lastTargetedReviewAt": "2026-09-30T18:10:58Z",
     "targetedReviewScope": "Four requested operator topics: fibre and 4G merged into one NTA release; one attributed Ncell tax disclosure; one prior-period tourism partnership excluded from current counts. Original NTA tables checked; underlying Ncell tax statement remains unavailable. Not an exhaustive daily review."
   },
   "fallback": {
-    "status": "pending_codex_review",
-    "statusEn": "Pending Codex review",
-    "generatedAt": "2026-12-26T00:56:09.406489+00:00",
+    "status": "clear",
+    "statusEn": "Cleared after editorial review",
+    "generatedAt": "2026-12-26T18:40:49Z",
     "reviewDate": "2026-12-26",
     "sourceCandidateGeneratedAt": "2026-12-26T00:55:50.223061+00:00",
-    "model": "deepseek-flash",
-    "note": "DeepSeek 已读取可访问的公开网页正文，生成中英文摘要和条件性影响分析。内容未经 Codex 人工式审校，日期由来源链接推定，不能视为独立事实核验；不计入已核验新闻或商机。",
-    "noteEn": "DeepSeek read accessible public webpage text and generated bilingual summaries and conditional analysis. This is not Codex editorial review or independent fact verification. Dates are inferred from source URLs; entries are excluded from reviewed-news and opportunity counts.",
-    "usage": {
-      "prompt_tokens": 5096,
-      "completion_tokens": 1267,
-      "total_tokens": 6363,
-      "prompt_tokens_details": {
-        "cached_tokens": 384
-      },
-      "completion_tokens_details": {
-        "reasoning_tokens": 0,
-        "safety_tokens": 0
-      },
-      "prompt_cache_hit_tokens": 384,
-      "prompt_cache_miss_tokens": 4712
-    },
-    "items": [
-      {
-        "id": "9d9aed11490bfc4aa0d5",
-        "date": "2026-12-24",
-        "url": "https://radionepalonline.com/en/2026/12/24/440510.html",
-        "sourceId": "np-radio-nepal",
-        "sourceName": "Radio Nepal public broadcaster",
-        "sourceTier": "T1",
-        "title": "贾纳塔社权党领导人亚达夫第三次被任命为马德什省首席部长",
-        "titleEn": "JSP leader Yadav appointed Chief Minister of Madhes Province for third time",
-        "section": "政府与监管动态",
-        "sectionEn": "Government & regulation",
-        "status": "DeepSeek 正文分析 · 待 Codex 核验",
-        "statusEn": "DeepSeek article analysis · pending Codex review",
-        "summary": "据 Radio Nepal 报道，贾纳塔社权党（Janata Samajbadi Party）领导人萨罗杰·库马尔·亚达夫被省长苏伦德拉·拉布·卡尔纳任命为马德什省首席部长。省政府办公室表示，此次任命依据尼泊尔宪法第168条第5款作出，亚达夫提交了获得省议会多数议员签名的首席部长主张。报道称，省长办公室曾于12月20日召集省议会议员提出首席部长人选主张，截至当日16时。报道指出，这是亚达夫第三次出任马德什省首席部长。以上均为该台报道内容，尚待其他来源核实。",
-        "summaryEn": "Radio Nepal reports that Janata Samajbadi Party leader Saroj Kumar Yadav was appointed Chief Minister of Madhesh Province by Province Chief Dr Surendra Labh Karna. The Office of the Province Chief said the appointment followed Article 168(5) of the Constitution of Nepal, after Yadav submitted a claim bearing signatures of a majority of Provincial Assembly members. The report says the province chief's office had summoned assembly members to stake a claim, with a deadline of 4:00 pm. It notes this is the third time Yadav has become the province's chief minister. These are the broadcaster's claims and remain to be cross-checked with other sources.",
-        "analysis": "若报道属实，此次任命将再次改变马德什省政府的领导班子，可能影响该省涉及电信、数字政务与地方投资环境的政策连续性，但报道未提及任何具体政策或ICT事项。下一步应核对省议会表决记录、正式任命公告及后续信任投票结果，并确认各政党支持名单。当前证据缺口包括投票细节、议员人数与支持来源，以及新政府在通信与数字化方面的议程。影响仍属条件性判断，尚不能据此推断运营商或用户会遭遇何种具体变化。",
-        "analysisEn": "If confirmed, this appointment would again change the Madhesh Province government leadership, potentially affecting continuity of provincial policy on telecoms, digital government and the local investment climate; however, the report mentions no specific policy or ICT matter. The next verification step is to check Provincial Assembly voting records, the formal appointment notice and any subsequent confidence vote, and to confirm the party support list. Evidence gaps include voting details, the number of supporting lawmakers and the new government's communications and digitalisation agenda. Any customer impact remains conditional and cannot yet be inferred for operators or users.",
-        "sourceSha256": "42b01ef84507b9335a03f616048787cf1988e39624dc7d3481a31cfbe30cdec7",
-        "sourceTextChars": 976,
-        "dateBasis": "URL-derived; event date requires review",
-        "evidenceId": "9d9aed11490bfc4aa0d5:0"
-      },
-      {
-        "id": "a965feea1c54befdf8e0",
-        "date": "2026-12-24",
-        "url": "https://radionepalonline.com/en/2026/12/24/440513.html",
-        "sourceId": "np-radio-nepal",
-        "sourceName": "Radio Nepal public broadcaster",
-        "sourceTier": "T1",
-        "title": "沙阿总理与印度总理莫迪通电话",
-        "titleEn": "Prime Minister Shah holds telephonic talks with Indian PM Modi",
-        "section": "国家政策与外交人事要闻",
-        "sectionEn": "National policy & diplomatic appointments",
-        "status": "DeepSeek 正文分析 · 待 Codex 核验",
-        "statusEn": "DeepSeek article analysis · pending Codex review",
-        "summary": "据 Radio Nepal 报道，总理巴伦德拉·沙阿与印度总理纳伦德拉·莫迪通电话。总理秘书处表示，两位政府首脑讨论了沙阿近期对印度进行国事访问期间所达成协议的执行情况及后续进展。报道称，莫迪邀请沙阿在地方选举之后访问古吉拉特，沙阿已接受邀请，并表示时机合适时前往。莫迪表示印度愿意为即将举行的地方选举提供必要支持。双方还同意在近期会面，沙阿也邀请莫迪访问尼泊尔。报道提及双方还谈及沙阿在古吉拉特度过的童年时光，莫迪祝贺尼泊尔在ICC板球预选附加赛中的成功。",
-        "summaryEn": "Radio Nepal reports that Prime Minister Balendra Shah held a telephone conversation with Indian Prime Minister Narendra Modi. The prime minister's secretariat said the two executive heads discussed implementation and subsequent progress of agreements reached during Shah's recent state visit to India. The report says Modi invited Shah to visit Gujarat at an opportune time after the local elections, and Shah accepted. Modi expressed India's readiness to provide necessary support for the upcoming local elections. Both leaders agreed to meet in the near future, and Shah invited Modi to visit Nepal. The report also mentions discussion of Shah's childhood days in Gujarat and Modi's congratulations on Nepal's success in the ICC Cricket Qualifier Playoff.",
-        "analysis": "若报道属实，此次通话涉及双边协议执行与地方选举支持，属于重要的政治与外交互动，可能间接影响跨境通信、电力与投资合作议题，但报道本身未提及ICT或通信内容。下一步应核对总理秘书处通稿、印度方面的正式声明及所涉协议的公开文本，以确认讨论范围。当前证据缺口包括通话的具体协议清单、执行时间表及所谓地方选举支持的具体形式。对用户和企业的影响仍属条件性，不能由此推断带宽、漫游或市场准入会发生变化。",
-        "analysisEn": "If confirmed, this call concerns bilateral agreement implementation and support for local elections, which is a significant political and diplomatic interaction and could indirectly touch cross-border telecoms, power and investment matters, though the report itself mentions no ICT or communications content. The next verification step is to check the prime minister's secretariat statement, the official Indian readout and any public texts of the agreements discussed to confirm scope. Evidence gaps include the specific agreement list, implementation timelines and what form the stated election support takes. Impact on customers and businesses remains conditional and does not justify inferring changes to bandwidth, roaming or market access.",
-        "sourceSha256": "947d1158b348b78f37d5788977db89b5781806f1c94978f1285324969db1d458",
-        "sourceTextChars": 1117,
-        "dateBasis": "URL-derived; event date requires review",
-        "evidenceId": "a965feea1c54befdf8e0:0"
-      }
-    ]
+    "note": "两条兜底候选均与上期已封存事件重复，不在新期重复计数。",
+    "noteEn": "Both fallback candidates duplicate events already sealed in the previous issue and are not counted again.",
+    "items": []
   },
   "policyTracker": {
     "version": 1,
