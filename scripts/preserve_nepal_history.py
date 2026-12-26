@@ -32,7 +32,7 @@ def preserve(root=Path('.'), today=None):
     completed['stats'] = {
         'news': count,
         'opportunities': sum(
-            bool(item.get('opportunity'))
+            item.get('isCommercialOpportunity') is True
             for section in sections
             for item in section['items']
         ),
