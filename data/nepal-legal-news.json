@@ -25,10 +25,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-25T01:04:55.224051+00:00",
+      "lastCollectedAt": "2026-12-26T00:55:14.902070+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.nta.gov.np/",
-      "lastAttemptAt": "2026-12-25T01:04:55.224051+00:00",
+      "lastAttemptAt": "2026-12-26T00:55:14.902070+00:00",
       "scanPages": [
         {
           "url": "https://www.nta.gov.np/",
@@ -55,29 +55,30 @@
       "handle": "",
       "owner": "Ministry of Communication and Information Technology",
       "enabled": true,
-      "status": "官网可读取·内容待核验",
-      "statusEn": "Website readable; content pending review",
+      "status": "扫描失败·待重试",
+      "statusEn": "Scan failed; retry needed",
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
       "lastCollectedAt": "2026-12-25T01:04:55.970312+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://mocit.gov.np/",
-      "lastAttemptAt": "2026-12-25T01:04:55.970312+00:00",
+      "lastAttemptAt": "2026-12-26T00:55:15.454164+00:00",
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "English + Nepali",
       "scanPages": [
         {
           "url": "https://mocit.gov.np/",
-          "success": true,
-          "candidateCount": 53,
+          "success": false,
+          "candidateCount": 0,
           "limitReached": false
         }
       ],
-      "candidateCount": 53,
+      "candidateCount": 0,
       "candidateCountBeforeLimit": 53,
-      "candidateLimitReached": false
+      "candidateLimitReached": false,
+      "scanError": "HTTPError"
     },
     {
       "id": "np-nrb",
@@ -98,10 +99,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-25T01:05:05.086365+00:00",
+      "lastCollectedAt": "2026-12-26T00:55:22.811484+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.nrb.org.np/",
-      "lastAttemptAt": "2026-12-25T01:05:05.086365+00:00",
+      "lastAttemptAt": "2026-12-26T00:55:22.811484+00:00",
       "candidateCountBeforeLimit": 9,
       "candidateLimitReached": false,
       "scanPages": [
@@ -133,10 +134,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-25T01:05:05.548127+00:00",
+      "lastCollectedAt": "2026-12-26T00:55:23.279767+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://lawcommission.gov.np/",
-      "lastAttemptAt": "2026-12-25T01:05:05.548127+00:00",
+      "lastAttemptAt": "2026-12-26T00:55:23.279767+00:00",
       "candidateCountBeforeLimit": 6,
       "candidateLimitReached": false,
       "scanPages": [
@@ -171,7 +172,7 @@
       "lastCollectedAt": null,
       "scope": "Nepal",
       "verificationUrl": "https://rajpatra.dop.gov.np/",
-      "lastAttemptAt": "2026-12-25T01:05:05.940998+00:00",
+      "lastAttemptAt": "2026-12-26T00:55:23.324274+00:00",
       "scanError": "URLError",
       "scanPages": [
         {
@@ -197,26 +198,27 @@
       "handle": "",
       "owner": "Public Procurement Monitoring Office",
       "enabled": true,
-      "status": "官网可读取·内容待核验",
-      "statusEn": "Website readable; content pending review",
+      "status": "扫描失败·待重试",
+      "statusEn": "Scan failed; retry needed",
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
       "lastCollectedAt": "2026-12-25T01:05:05.999832+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ppmo.gov.np/",
-      "lastAttemptAt": "2026-12-25T01:05:05.999832+00:00",
+      "lastAttemptAt": "2026-12-26T00:55:23.347356+00:00",
       "candidateCountBeforeLimit": 128,
       "candidateLimitReached": true,
       "scanPages": [
         {
           "url": "https://ppmo.gov.np/",
-          "success": true,
-          "candidateCount": 60,
+          "success": false,
+          "candidateCount": 0,
           "limitReached": true
         }
       ],
-      "candidateCount": 60
+      "candidateCount": 0,
+      "scanError": "HTTPError"
     },
     {
       "id": "np-ird",
@@ -237,10 +239,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-25T01:05:08.431633+00:00",
+      "lastCollectedAt": "2026-12-26T00:55:24.682570+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ird.gov.np/",
-      "lastAttemptAt": "2026-12-25T01:05:08.431633+00:00",
+      "lastAttemptAt": "2026-12-26T00:55:24.682570+00:00",
       "candidateCountBeforeLimit": 21,
       "candidateLimitReached": false,
       "scanPages": [
@@ -267,26 +269,27 @@
       "handle": "",
       "owner": "Investment Board Nepal",
       "enabled": true,
-      "status": "官网可读取·内容待核验",
-      "statusEn": "Website readable; content pending review",
+      "status": "扫描失败·待重试",
+      "statusEn": "Scan failed; retry needed",
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
       "lastCollectedAt": "2026-12-25T01:05:08.454984+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ibn.gov.np/",
-      "lastAttemptAt": "2026-12-25T01:05:08.454984+00:00",
+      "lastAttemptAt": "2026-12-26T00:55:25.442984+00:00",
       "candidateCountBeforeLimit": 10,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://ibn.gov.np/",
-          "success": true,
-          "candidateCount": 10,
+          "success": false,
+          "candidateCount": 0,
           "limitReached": false
         }
       ],
-      "candidateCount": 10
+      "candidateCount": 0,
+      "scanError": "HTTPError"
     }
   ],
   "items": [
