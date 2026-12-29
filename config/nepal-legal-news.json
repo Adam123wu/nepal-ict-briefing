@@ -25,10 +25,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-28T00:35:57.821341+00:00",
+      "lastCollectedAt": "2026-12-29T03:28:47.112464+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.nta.gov.np/",
-      "lastAttemptAt": "2026-12-28T00:35:57.821341+00:00",
+      "lastAttemptAt": "2026-12-29T03:28:47.112464+00:00",
       "scanPages": [
         {
           "url": "https://www.nta.gov.np/",
@@ -63,7 +63,7 @@
       "lastCollectedAt": "2026-12-25T01:04:55.970312+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://mocit.gov.np/",
-      "lastAttemptAt": "2026-12-28T00:35:58.038557+00:00",
+      "lastAttemptAt": "2026-12-29T03:28:47.126378+00:00",
       "monitoringPriority": "normal",
       "importedFrom": "Nepal_Media_Monitoring_with_News_Sources.xlsx",
       "sourceLanguage": "English + Nepali",
@@ -94,27 +94,26 @@
       "handle": "",
       "owner": "Nepal Rastra Bank",
       "enabled": true,
-      "status": "扫描失败·待重试",
-      "statusEn": "Scan failed; retry needed",
+      "status": "官网可读取·内容待核验",
+      "statusEn": "Website readable; content pending review",
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-27T00:22:41.469307+00:00",
+      "lastCollectedAt": "2026-12-29T03:29:07.863193+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.nrb.org.np/",
-      "lastAttemptAt": "2026-12-28T00:36:17.814607+00:00",
+      "lastAttemptAt": "2026-12-29T03:29:07.863193+00:00",
       "candidateCountBeforeLimit": 9,
       "candidateLimitReached": false,
       "scanPages": [
         {
           "url": "https://www.nrb.org.np/",
-          "success": false,
-          "candidateCount": 0,
+          "success": true,
+          "candidateCount": 9,
           "limitReached": false
         }
       ],
-      "candidateCount": 0,
-      "scanError": "URLError"
+      "candidateCount": 9
     },
     {
       "id": "np-law",
@@ -138,7 +137,7 @@
       "lastCollectedAt": "2026-12-27T00:22:41.575126+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://lawcommission.gov.np/",
-      "lastAttemptAt": "2026-12-28T00:36:18.291422+00:00",
+      "lastAttemptAt": "2026-12-29T03:29:08.350003+00:00",
       "candidateCountBeforeLimit": 6,
       "candidateLimitReached": false,
       "scanPages": [
@@ -174,7 +173,7 @@
       "lastCollectedAt": null,
       "scope": "Nepal",
       "verificationUrl": "https://rajpatra.dop.gov.np/",
-      "lastAttemptAt": "2026-12-28T00:36:18.379579+00:00",
+      "lastAttemptAt": "2026-12-29T03:29:08.832141+00:00",
       "scanError": "URLError",
       "scanPages": [
         {
@@ -208,7 +207,7 @@
       "lastCollectedAt": "2026-12-25T01:05:05.999832+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ppmo.gov.np/",
-      "lastAttemptAt": "2026-12-28T00:36:18.456255+00:00",
+      "lastAttemptAt": "2026-12-29T03:29:11.782817+00:00",
       "candidateCountBeforeLimit": 128,
       "candidateLimitReached": true,
       "scanPages": [
@@ -244,7 +243,7 @@
       "lastCollectedAt": "2026-12-27T00:22:43.966688+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ird.gov.np/",
-      "lastAttemptAt": "2026-12-28T00:36:29.069080+00:00",
+      "lastAttemptAt": "2026-12-29T03:29:16.268687+00:00",
       "candidateCountBeforeLimit": 21,
       "candidateLimitReached": false,
       "scanPages": [
@@ -280,7 +279,7 @@
       "lastCollectedAt": "2026-12-25T01:05:08.454984+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ibn.gov.np/",
-      "lastAttemptAt": "2026-12-28T00:36:36.596209+00:00",
+      "lastAttemptAt": "2026-12-29T03:29:18.761747+00:00",
       "candidateCountBeforeLimit": 10,
       "candidateLimitReached": false,
       "scanPages": [
