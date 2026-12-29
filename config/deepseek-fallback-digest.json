@@ -1,48 +1,10 @@
 {
-  "status": "pending_codex_review",
-  "statusEn": "Pending Codex review",
-  "generatedAt": "2026-12-29T03:30:33.460131+00:00",
+  "status": "clear",
+  "statusEn": "Cleared after editorial review",
+  "generatedAt": "2026-12-29T05:13:52Z",
   "reviewDate": "2026-12-29",
   "sourceCandidateGeneratedAt": "2026-12-29T03:30:13.142967+00:00",
-  "model": "deepseek-flash",
-  "note": "DeepSeek 已读取可访问的公开网页正文，生成中英文摘要和条件性影响分析。内容未经 Codex 人工式审校，日期由来源链接推定，不能视为独立事实核验；不计入已核验新闻或商机。",
-  "noteEn": "DeepSeek read accessible public webpage text and generated bilingual summaries and conditional analysis. This is not Codex editorial review or independent fact verification. Dates are inferred from source URLs; entries are excluded from reviewed-news and opportunity counts.",
-  "usage": {
-    "prompt_tokens": 23429,
-    "completion_tokens": 547,
-    "total_tokens": 23976,
-    "prompt_tokens_details": {
-      "cached_tokens": 384
-    },
-    "completion_tokens_details": {
-      "reasoning_tokens": 0,
-      "safety_tokens": 0
-    },
-    "prompt_cache_hit_tokens": 384,
-    "prompt_cache_miss_tokens": 23045
-  },
-  "items": [
-    {
-      "id": "19c5ee1e83f2c2fd99b6",
-      "date": "2026-12-28",
-      "url": "https://radionepalonline.com/en/2026/12/28/440650.html",
-      "sourceId": "np-radio-nepal",
-      "sourceName": "Radio Nepal public broadcaster",
-      "sourceTier": "T1",
-      "title": "信息与通信部长蒂米尔西纳称需就负责任新闻业展开公开辩论",
-      "titleEn": "Open Debate Needed for Responsible Journalism: Minister Dr Timilsina",
-      "section": "政府与监管动态",
-      "sectionEn": "Government & regulation",
-      "status": "DeepSeek 正文分析 · 待 Codex 核验",
-      "statusEn": "DeepSeek article analysis · pending Codex review",
-      "summary": "来源报道称，信息与通信部长比克拉姆·蒂米尔西纳在达恩加迪的一场部级活动上表示，新闻自由是宪法权利，但权利伴随责任；他提到数字平台改变了主流媒体，并呼吁记者区分指控与已核实事实。他还称政府正与利益相关方磋商推进《新闻委员会法案》和《大众媒体法案》，并将遏制虚假和误导信息称为政府责任。这些均为部长表态和立法推进意向。",
-      "summaryEn": "The source reports that Information and Communications Minister Bikram Timilsina, speaking at a ministry programme in Dhangadhi, said press freedom is a constitutional right that carries responsibilities. He noted that digital platforms have transformed mainstream media and urged journalists to distinguish allegations from verified facts. He said the government is advancing the Press Council Bill and the Mass Media Bill in consultation with stakeholders and called curbing false and misleading information a government responsibility. These are ministerial statements and stated legislative intentions.",
-      "analysis": "如果属实，媒体法案的推进可能影响数字平台的虚假信息治理义务和行业监管，进而影响内容提供方与平台的合规成本。当前信息仅来自单一部长讲话，未给出法案文本、时间表或表决安排。下一步应核查两法案的草案内容、公开磋商记录和议会进程；证据缺口包括法案适用范围、平台责任界定及是否设定具体罚则。",
-      "analysisEn": "If accurate, advancing the media bills could affect obligations around disinformation on digital platforms and industry regulation, potentially raising compliance costs for content providers and platforms. The information comes only from one ministerial speech, with no bill text, timetable or legislative schedule provided. The next verification step is to check the draft texts, public consultation records and parliamentary progress; evidence gaps include the bills' scope, how platform responsibility is defined and whether specific penalties are set.",
-      "sourceSha256": "ce84b1b597fc218ccaf62939486ceec1cbae58e3c0a6d17dbecfb322887d5d1c",
-      "sourceTextChars": 1072,
-      "dateBasis": "URL-derived; event date requires review",
-      "evidenceId": "19c5ee1e83f2c2fd99b6:3"
-    }
-  ]
+  "note": "兜底候选已核验：部长新闻伦理讲话未披露实质新政策，未单独纳入。",
+  "noteEn": "Fallback candidate reviewed: the minister’s media-ethics remarks disclosed no substantive new policy and were not separately included.",
+  "items": []
 }
