@@ -1,14 +1,15 @@
 {
   "issue": "W53-01",
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "windowStart": "2026-12-26",
   "windowEnd": "2027-01-08",
   "period": "2026年12月26日—2027年1月8日 · 尼泊尔独立版",
   "periodEn": "26 December 2026–8 January 2027 · Nepal edition",
   "sourceFile": "nepal-w53-01.html",
-  "status": "12月29日复核：新增 Nepal Telecom 2G/4G 招标延期公告和议会对投资项目落实情况的审查。",
-  "statusEn": "Reviewed 29 December: added Nepal Telecom’s 2G/4G tender extension notice and parliamentary review of investment project implementation.",
+  "status": "12月30日复核：新增议会讨论既有投资与采购条例的进展，具体条文及逐项结果待核。",
+  "statusEn": "Reviewed 30 December: added parliamentary developments concerning existing investment and procurement ordinances; individual provisions and outcomes remain unverified.",
   "summary": [
+    "议会讨论既有投资及采购相关条例；反对动议不等于条例已被否决。",
     "Nepal Telecom 将既有 2G/4G 替换扩容招标截标时间延至2027年1月12日，尚非授标。",
     "议会财政委员会要求投资局说明项目落实进度；会议统计口径待核。",
     "尼泊尔电信举行 Rakam–Mangalsen 地埋光纤项目启用仪式；全线建设尚未完成。",
@@ -16,6 +17,7 @@
     "Fonepay 称赴印扫码支付正准备小范围测试，正式开放及认证仍待确认。"
   ],
   "summaryEn": [
+    "Parliament debated existing investment and procurement ordinances; opposition motions do not establish their rejection.",
     "Nepal Telecom extended the existing 2G/4G swap and expansion bid deadline to 12 January 2027; no award is established.",
     "The Finance Committee requested an investment-board implementation review; the scope of meeting statistics remains unverified.",
     "Nepal Telecom inaugurated the Rakam–Mangalsen underground fibre project; wider construction remains incomplete.",
@@ -135,6 +137,36 @@
           "categoryEn": "Politics and elections",
           "items": [
             {
+              "id": "np-ordinances-parliament-review-session-20261229",
+              "date": "2026-12-29",
+              "title": "议会特别会议讨论投资及采购相关条例，政府为既有条例辩护",
+              "titleEn": "Parliament debates existing investment-related ordinances before special session ends",
+              "badge": "议会进展 · 条例状态待逐项核验",
+              "badgeEn": "Parliamentary developments · individual ordinance status requires verification",
+              "text": "尼泊尔公共广播12月29日报道，法律、司法与议会事务部长 Sobita Gautam 在众议院回应议员质询时表示，政府此前颁布的15项条例旨在解决投资与基础设施领域的法律障碍，并提到公共采购及合同管理。《加德满都邮报》报道，反对党就其中13项提交否决动议；据报道，与电力及治理、公共采购和投资相关的两项条例不在这些动议之列。12月30日该报报道，特别会议于12月29日午夜结束，联邦议会两院将于2027年1月4日重新召开。条例是在更早日期颁布，12月29日是议会讨论及会议结束进展；尚未取得各条例的正式文本及逐项审议结果，不认定已被否决或由本次会议新通过。",
+              "textEn": "Nepal Public Service Broadcasting reported on 29 December that Law, Justice and Parliamentary Affairs Minister Sobita Gautam told the House that 15 ordinances previously issued by the government were intended to address investment and infrastructure bottlenecks, including public procurement and contract management. The Kathmandu Post reported that opposition parties had filed rejection motions against 13 of the ordinances; two concerning electricity and governance, public procurement and investment were not among those motions. On 30 December the paper reported that the special session ended at midnight on 29 December and both federal houses were summoned to reconvene on 4 January 2027. The ordinances were issued earlier; 29 December marks parliamentary debate and the session’s end. Official ordinance texts and individual parliamentary outcomes were not obtained, so neither rejection nor new parliamentary passage is established.",
+              "opportunity": "研判：采购和投资环境可能受条例及后续议会程序影响，但相关条文、适用范围和最终审议状态需要逐项核验。跟踪正式公报、两院议程与结果，核对采购规则具体变更、实施日期以及现有招标适用条件；目前不据此推断任何具体 ICT 授标或项目变化。",
+              "opportunityEn": "Analysis: procurement and investment conditions may be affected by the ordinances and subsequent parliamentary process, but individual provisions, applicability and final outcomes require verification. Follow official gazettes, both houses’ agendas and decisions; verify any procurement-rule changes, effective dates and their application to existing tenders. No specific ICT award or project change is established.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "OnlineKhabar：反对党提交13项条例否决动议（12月29日）",
+                  "labelEn": "OnlineKhabar: opposition seeks rejection of 13 ordinances (29 December)",
+                  "url": "https://english.onlinekhabar.com/opposition-rejection-ordinances.html"
+                },
+                {
+                  "label": "OnlineKhabar：法律部长回应议会质询（12月29日）",
+                  "labelEn": "OnlineKhabar: law minister responds in Parliament (29 December)",
+                  "url": "https://english.onlinekhabar.com/minister-gautam-defends-ordinances.html"
+                },
+                {
+                  "label": "Kathmandu Post：特别会议结束与后续议程（12月30日）",
+                  "labelEn": "Kathmandu Post: special session ends and next sitting (30 December)",
+                  "url": "https://kathmandupost.com/politics/2026/12/30/ruling-side-rides-roughshod-over-parliamentary-process"
+                }
+              ]
+            },
+            {
               "id": "np-finance-committee-investment-implementation-review-20261228",
               "date": "2026-12-28",
               "title": "议会财政委员会要求投资局复核已批准项目落地进展",
@@ -242,11 +274,11 @@
     }
   },
   "stats": {
-    "news": 5,
+    "news": 6,
     "opportunities": 0,
     "telegram": 0,
     "countryCounts": {
-      "np": 5
+      "np": 6
     }
   }
 }
