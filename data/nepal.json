@@ -206,8 +206,8 @@
                 "badgeEn": "Prime Minister Office notice · not a tender",
                 "text": "尼泊尔政府门户刊载的总理办公室公告称，12月31日国家灾害风险减少与管理理事会第22次会议决定，为无人机、救援设备、警报器和应急通信系统的采购与部署安排共50亿尼泊尔卢比预算；另决定为包括小区广播、警报器、自动水文气象监测及卫星技术的综合多灾种预警系统安排10亿卢比，并批准2083–2087年度全国预警路线图。两笔安排是否重叠、通信设备单项金额及实际拨付未明确，不能简单相加；尚未取得招标、供应商或合同公告。",
                 "textEn": "A Prime Minister Office update on the government portal says the national disaster management council meeting on 31 December decided to arrange NPR 5 billion for procurement and deployment of drones, rescue equipment, sirens and emergency communications systems. It separately decided to allocate NPR 1 billion for an integrated multi-hazard early-warning system incorporating cell broadcast, sirens, automated hydrometeorological measurement and satellite technology, and approved the national early-warning roadmap for 2083–2087 BS. Whether the two amounts overlap, the communications component value and actual disbursement are not specified; they must not simply be added. No tender, supplier or contract notice was obtained.",
-                "opportunity": "研判：这是与通信设备及预警平台相关的预算安排，仍处决定和规划阶段，不是已发布招标或已授标项目。跟踪主管部门实施方案、资金来源与拨付、系统范围、互操作性标准及正式采购公告；设备厂家、单项预算与时间表均待核。",
-                "opportunityEn": "Analysis: the budget decisions concern communications and early-warning platforms but remain at the decision and planning stage, not a published tender or award. Follow implementation plans, funding and disbursement, system scope, interoperability requirements and formal procurement notices; equipment manufacturers, component budgets and schedules remain unknown.",
+                "opportunity": "研判：这是与通信设备及预警平台相关的预算安排，仍处决定和规划阶段，不是已发布招标或已授标项目。跟踪主管部门实施方案、资金来源与拨付、系统范围、互操作性标准及正式采购公告；设备厂家、单项预算与时间表均待核。 优先核实两笔预算是否重叠、具体执行机构和通信设备分项金额。",
+                "opportunityEn": "Analysis: the budget decisions concern communications and early-warning platforms but remain at the decision and planning stage, not a published tender or award. Follow implementation plans, funding and disbursement, system scope, interoperability requirements and formal procurement notices; equipment manufacturers, component budgets and schedules remain unknown. Prioritize confirming whether the two budgets overlap, which agencies will implement them, and the amount for communications equipment.",
                 "isCommercialOpportunity": false,
                 "links": [
                   {
@@ -226,8 +226,8 @@
                 "badgeEn": "Software centre official update · cleanup ongoing",
                 "text": "尼泊尔软件开发与运营中心官网通报称，政府网站管理系统 GIWMS 因软件问题产生大量重复文件；中心于12月29日修正代码，并称已删除约396万份副本、释放约21 TB空间，余下清理仍在进行。该报道将12月24日至28日网站间歇故障归因于另一页脚问题，不能将两者简单等同。上述系统规模、恢复量及修复效果为中心自述，尚无独立技术审计；不代表所有网站与问题均已完全恢复。",
                 "textEn": "The Software Development and Operations Centre said in an official notice that a software issue had generated many duplicate files in the government website management platform GIWMS. The centre reportedly corrected the code on 29 December and said around 3.96 million duplicate files had been removed, freeing about 21 TB, with further cleanup ongoing. The report attributes intermittent website failures on 24–28 December to a separate footer issue; the two should not be conflated. These centre-reported figures and repair outcomes have not been independently audited and do not establish complete restoration of every site.",
-                "opportunity": "研判：政府数字平台运行维护可关注存储监测、异常告警、备份与恢复验证；当前未发现正式采购、预算或供应商信息。跟踪主管机构技术通报与后续审计，避免将媒体数字作为独立测量。",
-                "opportunityEn": "Analysis: government digital-platform operations may warrant attention to storage monitoring, anomaly alerts and backup/recovery verification. No procurement, budget or supplier has been identified. Follow official technical updates and any audit; do not treat media-reported figures as independent measurements.",
+                "opportunity": "研判：政府数字平台运行维护可关注存储监测、异常告警、备份与恢复验证；当前未发现正式采购、预算或供应商信息。跟踪主管机构技术通报与后续审计，避免将媒体数字作为独立测量。 向软件中心核对清理完成情况、备份恢复验证及是否安排独立审计。",
+                "opportunityEn": "Analysis: government digital-platform operations may warrant attention to storage monitoring, anomaly alerts and backup/recovery verification. No procurement, budget or supplier has been identified. Follow official technical updates and any audit; do not treat media-reported figures as independent measurements. Ask the software centre for cleanup completion, backup and recovery verification, and whether an independent audit is planned.",
                 "isCommercialOpportunity": false,
                 "links": [
                   {
@@ -456,8 +456,8 @@
                 "badgeEn": "Media cite Home Ministry · meeting date unconfirmed",
                 "text": "1月1日《加德满都邮报》与 OnlineKhabar 引述尼泊尔内政部或部长办公室称，内政部长与印度驻尼大使会晤时提出在开放边境框架下探讨数字管理，包括边境 AI 视频监控、过境身份记录和安全信息协作；报道说印方大使对提议持积极态度。两篇报道对会议日期分别写周四和周五，故本条日期为报道日期，实际会期待核；尚未取得双方正式协议、采购、预算或供应商文件。",
                 "textEn": "On 1 January The Kathmandu Post and OnlineKhabar cited Nepal’s Home Ministry or the minister’s office as saying the Home Minister discussed digital management of the open border with India’s ambassador, proposing AI-enabled CCTV, identity records for border crossers and security-information coordination. The reports say the ambassador responded positively. They disagree whether the meeting was Thursday or Friday, so the item is dated by publication and the meeting date remains unconfirmed. No bilateral agreement, procurement, budget or supplier documents were obtained.",
-                "opportunity": "研判：属于早期政策交流而非已批准项目。关注双方正式声明、隐私及数据治理安排、项目可行性和采购文件；不得推断中标厂商或合同金额。",
-                "opportunityEn": "Analysis: this is an early policy discussion, not an approved project. Monitor formal bilateral statements, privacy and data-governance arrangements, feasibility and procurement notices; do not infer suppliers or contract values.",
+                "opportunity": "研判：属于早期政策交流而非已批准项目。关注双方正式声明、隐私及数据治理安排、项目可行性和采购文件；不得推断中标厂商或合同金额。 分别获取双方会晤通报，核对会议日期、拟议范围及是否启动可行性研究。",
+                "opportunityEn": "Analysis: this is an early policy discussion, not an approved project. Monitor formal bilateral statements, privacy and data-governance arrangements, feasibility and procurement notices; do not infer suppliers or contract values. Obtain readouts from both sides to confirm the meeting date and proposed scope, and whether feasibility work has begun.",
                 "isCommercialOpportunity": false,
                 "links": [
                   {
@@ -674,8 +674,8 @@
                   "badgeEn": "Prime Minister Office notice · not a tender",
                   "text": "尼泊尔政府门户刊载的总理办公室公告称，12月31日国家灾害风险减少与管理理事会第22次会议决定，为无人机、救援设备、警报器和应急通信系统的采购与部署安排共50亿尼泊尔卢比预算；另决定为包括小区广播、警报器、自动水文气象监测及卫星技术的综合多灾种预警系统安排10亿卢比，并批准2083–2087年度全国预警路线图。两笔安排是否重叠、通信设备单项金额及实际拨付未明确，不能简单相加；尚未取得招标、供应商或合同公告。",
                   "textEn": "A Prime Minister Office update on the government portal says the national disaster management council meeting on 31 December decided to arrange NPR 5 billion for procurement and deployment of drones, rescue equipment, sirens and emergency communications systems. It separately decided to allocate NPR 1 billion for an integrated multi-hazard early-warning system incorporating cell broadcast, sirens, automated hydrometeorological measurement and satellite technology, and approved the national early-warning roadmap for 2083–2087 BS. Whether the two amounts overlap, the communications component value and actual disbursement are not specified; they must not simply be added. No tender, supplier or contract notice was obtained.",
-                  "opportunity": "研判：这是与通信设备及预警平台相关的预算安排，仍处决定和规划阶段，不是已发布招标或已授标项目。跟踪主管部门实施方案、资金来源与拨付、系统范围、互操作性标准及正式采购公告；设备厂家、单项预算与时间表均待核。",
-                  "opportunityEn": "Analysis: the budget decisions concern communications and early-warning platforms but remain at the decision and planning stage, not a published tender or award. Follow implementation plans, funding and disbursement, system scope, interoperability requirements and formal procurement notices; equipment manufacturers, component budgets and schedules remain unknown.",
+                  "opportunity": "研判：这是与通信设备及预警平台相关的预算安排，仍处决定和规划阶段，不是已发布招标或已授标项目。跟踪主管部门实施方案、资金来源与拨付、系统范围、互操作性标准及正式采购公告；设备厂家、单项预算与时间表均待核。 优先核实两笔预算是否重叠、具体执行机构和通信设备分项金额。",
+                  "opportunityEn": "Analysis: the budget decisions concern communications and early-warning platforms but remain at the decision and planning stage, not a published tender or award. Follow implementation plans, funding and disbursement, system scope, interoperability requirements and formal procurement notices; equipment manufacturers, component budgets and schedules remain unknown. Prioritize confirming whether the two budgets overlap, which agencies will implement them, and the amount for communications equipment.",
                   "isCommercialOpportunity": false,
                   "links": [
                     {
@@ -694,8 +694,8 @@
                   "badgeEn": "Software centre official update · cleanup ongoing",
                   "text": "尼泊尔软件开发与运营中心官网通报称，政府网站管理系统 GIWMS 因软件问题产生大量重复文件；中心于12月29日修正代码，并称已删除约396万份副本、释放约21 TB空间，余下清理仍在进行。该报道将12月24日至28日网站间歇故障归因于另一页脚问题，不能将两者简单等同。上述系统规模、恢复量及修复效果为中心自述，尚无独立技术审计；不代表所有网站与问题均已完全恢复。",
                   "textEn": "The Software Development and Operations Centre said in an official notice that a software issue had generated many duplicate files in the government website management platform GIWMS. The centre reportedly corrected the code on 29 December and said around 3.96 million duplicate files had been removed, freeing about 21 TB, with further cleanup ongoing. The report attributes intermittent website failures on 24–28 December to a separate footer issue; the two should not be conflated. These centre-reported figures and repair outcomes have not been independently audited and do not establish complete restoration of every site.",
-                  "opportunity": "研判：政府数字平台运行维护可关注存储监测、异常告警、备份与恢复验证；当前未发现正式采购、预算或供应商信息。跟踪主管机构技术通报与后续审计，避免将媒体数字作为独立测量。",
-                  "opportunityEn": "Analysis: government digital-platform operations may warrant attention to storage monitoring, anomaly alerts and backup/recovery verification. No procurement, budget or supplier has been identified. Follow official technical updates and any audit; do not treat media-reported figures as independent measurements.",
+                  "opportunity": "研判：政府数字平台运行维护可关注存储监测、异常告警、备份与恢复验证；当前未发现正式采购、预算或供应商信息。跟踪主管机构技术通报与后续审计，避免将媒体数字作为独立测量。 向软件中心核对清理完成情况、备份恢复验证及是否安排独立审计。",
+                  "opportunityEn": "Analysis: government digital-platform operations may warrant attention to storage monitoring, anomaly alerts and backup/recovery verification. No procurement, budget or supplier has been identified. Follow official technical updates and any audit; do not treat media-reported figures as independent measurements. Ask the software centre for cleanup completion, backup and recovery verification, and whether an independent audit is planned.",
                   "isCommercialOpportunity": false,
                   "links": [
                     {
@@ -924,8 +924,8 @@
                   "badgeEn": "Media cite Home Ministry · meeting date unconfirmed",
                   "text": "1月1日《加德满都邮报》与 OnlineKhabar 引述尼泊尔内政部或部长办公室称，内政部长与印度驻尼大使会晤时提出在开放边境框架下探讨数字管理，包括边境 AI 视频监控、过境身份记录和安全信息协作；报道说印方大使对提议持积极态度。两篇报道对会议日期分别写周四和周五，故本条日期为报道日期，实际会期待核；尚未取得双方正式协议、采购、预算或供应商文件。",
                   "textEn": "On 1 January The Kathmandu Post and OnlineKhabar cited Nepal’s Home Ministry or the minister’s office as saying the Home Minister discussed digital management of the open border with India’s ambassador, proposing AI-enabled CCTV, identity records for border crossers and security-information coordination. The reports say the ambassador responded positively. They disagree whether the meeting was Thursday or Friday, so the item is dated by publication and the meeting date remains unconfirmed. No bilateral agreement, procurement, budget or supplier documents were obtained.",
-                  "opportunity": "研判：属于早期政策交流而非已批准项目。关注双方正式声明、隐私及数据治理安排、项目可行性和采购文件；不得推断中标厂商或合同金额。",
-                  "opportunityEn": "Analysis: this is an early policy discussion, not an approved project. Monitor formal bilateral statements, privacy and data-governance arrangements, feasibility and procurement notices; do not infer suppliers or contract values.",
+                  "opportunity": "研判：属于早期政策交流而非已批准项目。关注双方正式声明、隐私及数据治理安排、项目可行性和采购文件；不得推断中标厂商或合同金额。 分别获取双方会晤通报，核对会议日期、拟议范围及是否启动可行性研究。",
+                  "opportunityEn": "Analysis: this is an early policy discussion, not an approved project. Monitor formal bilateral statements, privacy and data-governance arrangements, feasibility and procurement notices; do not infer suppliers or contract values. Obtain readouts from both sides to confirm the meeting date and proposed scope, and whether feasibility work has begun.",
                   "isCommercialOpportunity": false,
                   "links": [
                     {
@@ -8441,67 +8441,29 @@
     "coverageGapEn": "No Nepal Telegram channels verified through official websites yet."
   },
   "editorial": {
-    "lastCodexReviewDate": "2026-12-31",
-    "lastCodexReviewAt": "2026-12-31T18:43:24Z",
-    "lastCodexCommit": "fa91a9fada56f223ee6fda92bd58fa647ff2302b",
-    "lastCandidateGeneratedAt": "2026-12-31T01:30:28.985114+00:00",
+    "lastCodexReviewDate": "2027-01-01",
+    "lastCodexReviewAt": "2027-01-01T18:37:54Z",
+    "lastCodexCommit": "24b3a14b2f67a61ce9cd9acc3fb3ec7d05dab0f3",
+    "lastCandidateGeneratedAt": "2027-01-01T01:48:08.734043+00:00",
     "lastFallbackDate": "2027-01-01",
     "lastFallbackAt": "2027-01-01T01:48:28.271367+00:00",
-    "fallbackStatus": "pending_codex_review",
-    "fallbackStatusEn": "Pending Codex review",
-    "note": "DeepSeek 自动正文分析更新 1 条；Codex 正式审校日期保持不变。",
-    "noteEn": "DeepSeek refreshed 1 automatic article analyses; the Codex review date is unchanged.",
+    "fallbackStatus": "not-needed",
+    "fallbackStatusEn": "Not needed after editorial review",
+    "note": "灾害医疗基金候选已按政府原文核验并纳入；同时更新预警、数字政府、边境提议与市场信息。",
+    "noteEn": "The disaster health-fund candidate was verified against the government source and included; early-warning, digital-government, border proposal and market items were also reviewed.",
     "lastTargetedReviewDate": "2026-09-30",
     "lastTargetedReviewAt": "2026-09-30T18:10:58Z",
     "targetedReviewScope": "Four requested operator topics: fibre and 4G merged into one NTA release; one attributed Ncell tax disclosure; one prior-period tourism partnership excluded from current counts. Original NTA tables checked; underlying Ncell tax statement remains unavailable. Not an exhaustive daily review."
   },
   "fallback": {
-    "status": "pending_codex_review",
-    "statusEn": "Pending Codex review",
-    "generatedAt": "2027-01-01T01:48:28.271367+00:00",
+    "status": "clear",
+    "statusEn": "Cleared after editorial review",
+    "generatedAt": "2027-01-01T18:37:54Z",
     "reviewDate": "2027-01-01",
     "sourceCandidateGeneratedAt": "2027-01-01T01:48:08.734043+00:00",
-    "model": "deepseek-flash",
-    "note": "DeepSeek 已读取可访问的公开网页正文，生成中英文摘要和条件性影响分析。内容未经 Codex 人工式审校，日期由来源链接推定，不能视为独立事实核验；不计入已核验新闻或商机。",
-    "noteEn": "DeepSeek read accessible public webpage text and generated bilingual summaries and conditional analysis. This is not Codex editorial review or independent fact verification. Dates are inferred from source URLs; entries are excluded from reviewed-news and opportunity counts.",
-    "usage": {
-      "prompt_tokens": 5887,
-      "completion_tokens": 832,
-      "total_tokens": 6719,
-      "prompt_tokens_details": {
-        "cached_tokens": 384
-      },
-      "completion_tokens_details": {
-        "reasoning_tokens": 0,
-        "safety_tokens": 0
-      },
-      "prompt_cache_hit_tokens": 384,
-      "prompt_cache_miss_tokens": 5503
-    },
-    "items": [
-      {
-        "id": "dce199f37642d89fcfc1",
-        "date": "2026-12-31",
-        "url": "https://radionepalonline.com/en/2026/12/31/440794.html",
-        "sourceId": "np-radio-nepal",
-        "sourceName": "Radio Nepal public broadcaster",
-        "sourceTier": "T1",
-        "title": "内政部长指示设立5亿卢比灾害幸存者应急基金",
-        "titleEn": "Home Minister instructs to institute emergency fund of Rs 500 million for disaster survivors",
-        "section": "国家政策与外交人事要闻",
-        "sectionEn": "National policy & diplomatic appointments",
-        "status": "DeepSeek 正文分析 · 待 Codex 核验",
-        "statusEn": "DeepSeek article analysis · pending Codex review",
-        "summary": "据Radio Nepal报道，内政部长Sudhan Gurung在国家减少灾害风险与管理机构（NDRRMA）会议上指示推进设立5亿卢比卫生应急基金，用于灾害受灾者的医疗救治。报道披露该拟议基金的计划包括：为受灾者家庭成员提供最长两年的治疗费用、安排健康保障与健康保险，并修复受灾卫生机构。部长还指示推进一项提案，允许在灾害发生时立即调配资源，并授权NDRRMA在任一次灾害中支出至多5亿卢比；他要求编制综合灾害管理计划，并在10天内安排响应队伍。报道称，部长警告实施与监督中的薄弱和延误不可接受。该基金属于指示与提案阶段，报道未说明已获批或已拨付。",
-        "summaryEn": "Radio Nepal reports that Home Minister Sudhan Gurung directed the National Disaster Risk Reduction and Management Authority (NDRRMA) to advance a proposal to establish a health emergency fund of Rs 500 million for disaster survivors. Under the proposed fund, plans have been presented to cover treatment expenses for family members of affected people for up to two years, arrange health protection and health insurance, and revitalize disaster-damaged health institutions. The Minister also instructed the Authority to move forward with a proposal allowing immediate mobilization of resources in disaster management and granting NDRRMA power to spend up to Rs 500 million during any disaster. He called for preparing an integrated disaster management plan and arranging a response team to be deployed within 10 days, warning that weaknesses and delays in implementation and monitoring would not be acceptable. The fund remains at the directive and proposal stage; the report does not state approval or disbursement.",
-        "analysis": "若该基金按报道所述获批并落地，受灾家庭可获得更直接的医疗费用保障与健康保险衔接，基层受影响卫生机构也有望恢复服务能力，这属于灾害响应资源调配层面的政策动作。但现有证据仅为部长在国家减少灾害风险与管理机构会议上的指示与拟议安排，报道未给出资金授权与否的最终决定、法律依据、执行机构分工、资金来源及与既有救灾预算的区别，也未提及通信与信息通报机制是否纳入。下一步应核查NDRRMA或内政部是否发布正式决定或预算授权文件，以及该提案在议会与财政程序中的走向；同时需要确认“10天内部署响应队伍”的具体落实记录。信息缺口在于批准状态、资金实拨情况与监督问责机制。",
-        "analysisEn": "If approved and implemented as reported, the fund could give disaster-affected families more direct medical-cost coverage and health-insurance linkage, while helping restore affected public health facilities; this is a disaster-response resource-mobilization policy action. However, the available evidence is limited to a ministerial directive and a proposal discussed at an NDRRMA meeting. The report does not specify a final funding authorization, legal basis, division of responsibilities, funding source, or how it differs from existing relief budgets, and it does not say whether communications or information systems are part of the response mechanism. The next verification step should be checking NDRRMA or Home Ministry official decisions and budget authorization documents, plus records on the 10-day response team deployment. Key gaps are approval status, actual disbursement, and monitoring and accountability arrangements.",
-        "sourceSha256": "195bdece98b6bd737e393dabba77e95fbd56509e0c7fe691d6c1421016d16f5a",
-        "sourceTextChars": 1118,
-        "dateBasis": "URL-derived; event date requires review",
-        "evidenceId": "dce199f37642d89fcfc1:0"
-      }
-    ]
+    "note": "一条灾害医疗基金候选已核验并纳入，明确为指示和提案。",
+    "noteEn": "One disaster health-fund candidate was verified and included as a directive and proposal.",
+    "items": []
   },
   "policyTracker": {
     "version": 1,

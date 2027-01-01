@@ -162,8 +162,8 @@
               "badgeEn": "Prime Minister Office notice · not a tender",
               "text": "尼泊尔政府门户刊载的总理办公室公告称，12月31日国家灾害风险减少与管理理事会第22次会议决定，为无人机、救援设备、警报器和应急通信系统的采购与部署安排共50亿尼泊尔卢比预算；另决定为包括小区广播、警报器、自动水文气象监测及卫星技术的综合多灾种预警系统安排10亿卢比，并批准2083–2087年度全国预警路线图。两笔安排是否重叠、通信设备单项金额及实际拨付未明确，不能简单相加；尚未取得招标、供应商或合同公告。",
               "textEn": "A Prime Minister Office update on the government portal says the national disaster management council meeting on 31 December decided to arrange NPR 5 billion for procurement and deployment of drones, rescue equipment, sirens and emergency communications systems. It separately decided to allocate NPR 1 billion for an integrated multi-hazard early-warning system incorporating cell broadcast, sirens, automated hydrometeorological measurement and satellite technology, and approved the national early-warning roadmap for 2083–2087 BS. Whether the two amounts overlap, the communications component value and actual disbursement are not specified; they must not simply be added. No tender, supplier or contract notice was obtained.",
-              "opportunity": "研判：这是与通信设备及预警平台相关的预算安排，仍处决定和规划阶段，不是已发布招标或已授标项目。跟踪主管部门实施方案、资金来源与拨付、系统范围、互操作性标准及正式采购公告；设备厂家、单项预算与时间表均待核。",
-              "opportunityEn": "Analysis: the budget decisions concern communications and early-warning platforms but remain at the decision and planning stage, not a published tender or award. Follow implementation plans, funding and disbursement, system scope, interoperability requirements and formal procurement notices; equipment manufacturers, component budgets and schedules remain unknown.",
+              "opportunity": "研判：这是与通信设备及预警平台相关的预算安排，仍处决定和规划阶段，不是已发布招标或已授标项目。跟踪主管部门实施方案、资金来源与拨付、系统范围、互操作性标准及正式采购公告；设备厂家、单项预算与时间表均待核。 优先核实两笔预算是否重叠、具体执行机构和通信设备分项金额。",
+              "opportunityEn": "Analysis: the budget decisions concern communications and early-warning platforms but remain at the decision and planning stage, not a published tender or award. Follow implementation plans, funding and disbursement, system scope, interoperability requirements and formal procurement notices; equipment manufacturers, component budgets and schedules remain unknown. Prioritize confirming whether the two budgets overlap, which agencies will implement them, and the amount for communications equipment.",
               "isCommercialOpportunity": false,
               "links": [
                 {
@@ -182,8 +182,8 @@
               "badgeEn": "Software centre official update · cleanup ongoing",
               "text": "尼泊尔软件开发与运营中心官网通报称，政府网站管理系统 GIWMS 因软件问题产生大量重复文件；中心于12月29日修正代码，并称已删除约396万份副本、释放约21 TB空间，余下清理仍在进行。该报道将12月24日至28日网站间歇故障归因于另一页脚问题，不能将两者简单等同。上述系统规模、恢复量及修复效果为中心自述，尚无独立技术审计；不代表所有网站与问题均已完全恢复。",
               "textEn": "The Software Development and Operations Centre said in an official notice that a software issue had generated many duplicate files in the government website management platform GIWMS. The centre reportedly corrected the code on 29 December and said around 3.96 million duplicate files had been removed, freeing about 21 TB, with further cleanup ongoing. The report attributes intermittent website failures on 24–28 December to a separate footer issue; the two should not be conflated. These centre-reported figures and repair outcomes have not been independently audited and do not establish complete restoration of every site.",
-              "opportunity": "研判：政府数字平台运行维护可关注存储监测、异常告警、备份与恢复验证；当前未发现正式采购、预算或供应商信息。跟踪主管机构技术通报与后续审计，避免将媒体数字作为独立测量。",
-              "opportunityEn": "Analysis: government digital-platform operations may warrant attention to storage monitoring, anomaly alerts and backup/recovery verification. No procurement, budget or supplier has been identified. Follow official technical updates and any audit; do not treat media-reported figures as independent measurements.",
+              "opportunity": "研判：政府数字平台运行维护可关注存储监测、异常告警、备份与恢复验证；当前未发现正式采购、预算或供应商信息。跟踪主管机构技术通报与后续审计，避免将媒体数字作为独立测量。 向软件中心核对清理完成情况、备份恢复验证及是否安排独立审计。",
+              "opportunityEn": "Analysis: government digital-platform operations may warrant attention to storage monitoring, anomaly alerts and backup/recovery verification. No procurement, budget or supplier has been identified. Follow official technical updates and any audit; do not treat media-reported figures as independent measurements. Ask the software centre for cleanup completion, backup and recovery verification, and whether an independent audit is planned.",
               "isCommercialOpportunity": false,
               "links": [
                 {
@@ -412,8 +412,8 @@
               "badgeEn": "Media cite Home Ministry · meeting date unconfirmed",
               "text": "1月1日《加德满都邮报》与 OnlineKhabar 引述尼泊尔内政部或部长办公室称，内政部长与印度驻尼大使会晤时提出在开放边境框架下探讨数字管理，包括边境 AI 视频监控、过境身份记录和安全信息协作；报道说印方大使对提议持积极态度。两篇报道对会议日期分别写周四和周五，故本条日期为报道日期，实际会期待核；尚未取得双方正式协议、采购、预算或供应商文件。",
               "textEn": "On 1 January The Kathmandu Post and OnlineKhabar cited Nepal’s Home Ministry or the minister’s office as saying the Home Minister discussed digital management of the open border with India’s ambassador, proposing AI-enabled CCTV, identity records for border crossers and security-information coordination. The reports say the ambassador responded positively. They disagree whether the meeting was Thursday or Friday, so the item is dated by publication and the meeting date remains unconfirmed. No bilateral agreement, procurement, budget or supplier documents were obtained.",
-              "opportunity": "研判：属于早期政策交流而非已批准项目。关注双方正式声明、隐私及数据治理安排、项目可行性和采购文件；不得推断中标厂商或合同金额。",
-              "opportunityEn": "Analysis: this is an early policy discussion, not an approved project. Monitor formal bilateral statements, privacy and data-governance arrangements, feasibility and procurement notices; do not infer suppliers or contract values.",
+              "opportunity": "研判：属于早期政策交流而非已批准项目。关注双方正式声明、隐私及数据治理安排、项目可行性和采购文件；不得推断中标厂商或合同金额。 分别获取双方会晤通报，核对会议日期、拟议范围及是否启动可行性研究。",
+              "opportunityEn": "Analysis: this is an early policy discussion, not an approved project. Monitor formal bilateral statements, privacy and data-governance arrangements, feasibility and procurement notices; do not infer suppliers or contract values. Obtain readouts from both sides to confirm the meeting date and proposed scope, and whether feasibility work has begun.",
               "isCommercialOpportunity": false,
               "links": [
                 {
