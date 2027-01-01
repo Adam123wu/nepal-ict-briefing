@@ -1,28 +1,34 @@
 {
   "issue": "W53-01",
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "windowStart": "2026-12-26",
   "windowEnd": "2027-01-08",
   "period": "2026年12月26日—2027年1月8日 · 尼泊尔独立版",
   "periodEn": "26 December 2026–8 January 2027 · Nepal edition",
   "sourceFile": "nepal-w53-01.html",
-  "status": "12月31日复核：补充 2G/4G 招标设备迁移方案与天线资格争议；最新修订及授标待核。",
-  "statusEn": "Reviewed 31 December: added 2G/4G tender relocation plans and antenna eligibility concerns; later amendments and award remain unverified.",
+  "status": "1月1日复核：补充政府数字系统、边境管理提议、国家政策与宽带竞争动态。",
+  "statusEn": "Reviewed 1 January: added government digital-system, border proposal, national policy and broadband competition developments.",
   "summary": [
+    "国家防灾理事会决定安排应急通信和多灾种预警预算；采购及拨付尚待核。",
+    "政府网站系统清理重复文件；具体恢复规模仍待独立核验。",
+    "内政部长提出与印度探讨数字边境管理，尚无正式采购。",
+    "政府要求机构报送反洗钱整改进展，未宣布退出 FATF 加强监测名单。",
+    "WorldLink 新年住宅宽带优惠主要面向新用户，适用资格存在报道差异。",
     "议会讨论既有投资及采购相关条例；反对动议不等于条例已被否决。",
     "Nepal Telecom 既有 2G/4G 替换扩容招标延期；天线产地与经验条件引发竞争争议，最新修订待核。",
     "议会财政委员会要求投资局说明项目落实进度；会议统计口径待核。",
-    "尼泊尔电信举行 Rakam–Mangalsen 地埋光纤项目启用仪式；全线建设尚未完成。",
-    "媒体报道 Jumla 一处通信塔等待电网接入；此前问题并非新的全国故障。",
-    "Fonepay 称赴印扫码支付正准备小范围测试，正式开放及认证仍待确认。"
+    "尼泊尔电信举行 Rakam–Mangalsen 地埋光纤项目启用仪式；全线建设尚未完成。"
   ],
   "summaryEn": [
+    "The national disaster council decided budget arrangements for emergency communications and multi-hazard warning; procurement and disbursement remain unverified.",
+    "The government website platform is cleaning duplicate files; reported recovery figures remain independently unverified.",
+    "The Home Minister proposed digital border-management discussions with India; no procurement has been identified.",
+    "Agencies were asked to report anti-money-laundering progress; Nepal has not been announced as removed from FATF increased monitoring.",
+    "WorldLink’s New Year residential broadband offer is described as for new customers, with conflicting eligibility reports.",
     "Parliament debated existing investment and procurement ordinances; opposition motions do not establish their rejection.",
     "Nepal Telecom extended its existing 2G/4G swap tender; antenna origin and experience requirements have drawn competition concerns, with later amendments unverified.",
     "The Finance Committee requested an investment-board implementation review; the scope of meeting statistics remains unverified.",
-    "Nepal Telecom inaugurated the Rakam–Mangalsen underground fibre project; wider construction remains incomplete.",
-    "Media report a Jumla telecom tower awaiting grid connection; this is a continuing local issue, not a new nationwide outage.",
-    "Fonepay says Nepal-to-India QR payments are being prepared for limited testing; certification and public launch remain unconfirmed."
+    "Nepal Telecom inaugurated the Rakam–Mangalsen underground fibre project; wider construction remains incomplete."
   ],
   "countries": {
     "np": {
@@ -146,7 +152,108 @@
         {
           "category": "本国部委最新动态",
           "categoryEn": "Ministry and regulator developments",
-          "items": [],
+          "items": [
+            {
+              "id": "np-national-disaster-council-early-warning-20261231",
+              "date": "2026-12-31",
+              "title": "国家防灾理事会决定安排应急通信与预警系统预算",
+              "titleEn": "National disaster council decides budget arrangements for emergency communications and early warning",
+              "badge": "总理办公室公告 · 尚非招标",
+              "badgeEn": "Prime Minister Office notice · not a tender",
+              "text": "尼泊尔政府门户刊载的总理办公室公告称，12月31日国家灾害风险减少与管理理事会第22次会议决定，为无人机、救援设备、警报器和应急通信系统的采购与部署安排共50亿尼泊尔卢比预算；另决定为包括小区广播、警报器、自动水文气象监测及卫星技术的综合多灾种预警系统安排10亿卢比，并批准2083–2087年度全国预警路线图。两笔安排是否重叠、通信设备单项金额及实际拨付未明确，不能简单相加；尚未取得招标、供应商或合同公告。",
+              "textEn": "A Prime Minister Office update on the government portal says the national disaster management council meeting on 31 December decided to arrange NPR 5 billion for procurement and deployment of drones, rescue equipment, sirens and emergency communications systems. It separately decided to allocate NPR 1 billion for an integrated multi-hazard early-warning system incorporating cell broadcast, sirens, automated hydrometeorological measurement and satellite technology, and approved the national early-warning roadmap for 2083–2087 BS. Whether the two amounts overlap, the communications component value and actual disbursement are not specified; they must not simply be added. No tender, supplier or contract notice was obtained.",
+              "opportunity": "研判：这是与通信设备及预警平台相关的预算安排，仍处决定和规划阶段，不是已发布招标或已授标项目。跟踪主管部门实施方案、资金来源与拨付、系统范围、互操作性标准及正式采购公告；设备厂家、单项预算与时间表均待核。",
+              "opportunityEn": "Analysis: the budget decisions concern communications and early-warning platforms but remain at the decision and planning stage, not a published tender or award. Follow implementation plans, funding and disbursement, system scope, interoperability requirements and formal procurement notices; equipment manufacturers, component budgets and schedules remain unknown.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "尼泊尔政府门户：国家防灾理事会会议决定",
+                  "labelEn": "Nepal government portal: national disaster council decisions",
+                  "url": "https://nepal.gov.np/updates/0ba4b5d8-2f49-4e83-b4a9-02b7863fe533"
+                }
+              ]
+            },
+            {
+              "id": "np-giwms-storage-duplicates-repair-20261229",
+              "date": "2026-12-29",
+              "title": "尼泊尔政府网站系统清理重复文件，存储修复仍在进行",
+              "titleEn": "Nepal government website platform cleans duplicate files; storage recovery continues",
+              "badge": "软件中心官方通报 · 清理进行中",
+              "badgeEn": "Software centre official update · cleanup ongoing",
+              "text": "尼泊尔软件开发与运营中心官网通报称，政府网站管理系统 GIWMS 因软件问题产生大量重复文件；中心于12月29日修正代码，并称已删除约396万份副本、释放约21 TB空间，余下清理仍在进行。该报道将12月24日至28日网站间歇故障归因于另一页脚问题，不能将两者简单等同。上述系统规模、恢复量及修复效果为中心自述，尚无独立技术审计；不代表所有网站与问题均已完全恢复。",
+              "textEn": "The Software Development and Operations Centre said in an official notice that a software issue had generated many duplicate files in the government website management platform GIWMS. The centre reportedly corrected the code on 29 December and said around 3.96 million duplicate files had been removed, freeing about 21 TB, with further cleanup ongoing. The report attributes intermittent website failures on 24–28 December to a separate footer issue; the two should not be conflated. These centre-reported figures and repair outcomes have not been independently audited and do not establish complete restoration of every site.",
+              "opportunity": "研判：政府数字平台运行维护可关注存储监测、异常告警、备份与恢复验证；当前未发现正式采购、预算或供应商信息。跟踪主管机构技术通报与后续审计，避免将媒体数字作为独立测量。",
+              "opportunityEn": "Analysis: government digital-platform operations may warrant attention to storage monitoring, anomaly alerts and backup/recovery verification. No procurement, budget or supplier has been identified. Follow official technical updates and any audit; do not treat media-reported figures as independent measurements.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "软件开发与运营中心：官方技术通报",
+                  "labelEn": "Software Development and Operations Centre: official technical notice",
+                  "url": "https://sdoc.gov.np/notices/giwms-storage-fault"
+                },
+                {
+                  "label": "Khabarthali：软件中心问题与清理进展",
+                  "labelEn": "Khabarthali: software-centre account of the fault and cleanup",
+                  "url": "https://khabarthali.com/2027/01/01/sarkari-website-giwms-photo-8-lakh-copy-38-tb-storage-truti-sachyaiyo/"
+                },
+                {
+                  "label": "NepaliTelecom：GIWMS 存储问题报道",
+                  "labelEn": "NepaliTelecom: GIWMS storage issue",
+                  "url": "https://www.nepalitelecom.com/2026/12/one-image-stored-803000-times-nepal-fixes-major-giwms-fault-frees-21-tb.html"
+                }
+              ]
+            },
+            {
+              "id": "np-fatf-progress-agencies-20261231",
+              "date": "2026-12-31",
+              "title": "政府要求机构一周内报送反洗钱整改进展",
+              "titleEn": "Government asks agencies to report anti-money-laundering progress within one week",
+              "badge": "总理府发言人表态 · 名单状态未改变",
+              "badgeEn": "PMO spokesperson statement · listing unchanged",
+              "text": "New Business Age 与 OnlineKhabar 于1月1日引述总理府发言人称，12月31日协调委员会要求相关监管及调查机构一周内提交反洗钱等整改进展，为据报道1月13日至23日在雅加达举行的 FATF 面谈做准备。FATF 2026年10月加强监测名单仍列有尼泊尔；本次只是报送进展，不代表已退出名单。两篇报道所引法律条款编号不一致，具体法条及面谈安排仍需核对正式文件。",
+              "textEn": "On 1 January New Business Age and OnlineKhabar quoted the Prime Minister’s Office spokesperson saying a coordination committee on 31 December asked relevant regulators and investigative agencies to submit anti-money-laundering progress reports within a week, ahead of an FATF face-to-face meeting in Jakarta reported for 13–23 January. Nepal remained on FATF’s October 2026 increased-monitoring list; this request does not establish removal. The two reports cite different statutory section numbers, and the legal reference and meeting arrangements require official confirmation.",
+              "opportunity": "研判：国际金融与支付合作伙伴可关注整改进展及正式名单变化；目前没有证据表明此决定新增 ICT 企业义务或自动改变交易条件。核对总理府决定、会议安排与 FATF 后续公告。",
+              "opportunityEn": "Analysis: international finance and payment partners can track reform progress and formal listing decisions. There is no evidence that this decision creates a new ICT-company obligation or automatically changes transaction terms. Verify the PMO decision, meeting arrangements and subsequent FATF statements.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "New Business Age：总理府发言人说明",
+                  "labelEn": "New Business Age: PMO spokesperson statement",
+                  "url": "https://newbusinessage.com/news/51192/govt-asks-agencies-to-report-progress-on-fatf-grey-list-exit-within-a-week/"
+                },
+                {
+                  "label": "OnlineKhabar：整改进度报送",
+                  "labelEn": "OnlineKhabar: progress-report request",
+                  "url": "https://english.onlinekhabar.com/govt-gives-agencies-one-week-to-submit-reports-on-efforts-to-exit-fatf-grey-list.html"
+                },
+                {
+                  "label": "FATF：2026年10月加强监测名单",
+                  "labelEn": "FATF: October 2026 increased-monitoring list",
+                  "url": "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-october-2026.html"
+                }
+              ]
+            },
+            {
+              "id": "np-disaster-health-fund-proposal-20261231",
+              "date": "2026-12-31",
+              "title": "内政部长要求推进灾害医疗应急基金提案",
+              "titleEn": "Home Minister calls for disaster health emergency fund proposal",
+              "badge": "政府门户 · 提案阶段",
+              "badgeEn": "Government portal · proposal stage",
+              "text": "尼泊尔政府门户发布的总理及部长会议办公室信息称，内政部长在国家灾害风险减少与管理机构会议上要求推进设立5亿尼泊尔卢比灾害医疗应急基金的提案，并另行提出赋予该机构在单次灾害中最多支出5亿卢比的权限。报道所述计划包括受灾家庭治疗费用与受损医疗机构恢复；尚未找到正式批准、拨款或执行文件。",
+              "textEn": "An update on Nepal’s government portal, attributed to the Office of the Prime Minister and Council of Ministers, says the Home Minister directed the disaster management authority to advance a proposal for a NPR 500 million health emergency fund and separately proposed allowing the authority to spend up to NPR 500 million per disaster. Reported plans include treatment costs for affected families and restoring damaged health facilities; formal approval, disbursement and implementing documents have not been obtained.",
+              "opportunity": "研判：这是一项民生与应急资源配置提案，不代表已产生通信采购。后续核对基金法律依据、预算来源、批准与拨付情况，以及灾害应急机制是否涉及通信需求。",
+              "opportunityEn": "Analysis: this is a public-health and emergency-resource proposal, not evidence of telecommunications procurement. Check its legal basis, funding source, approval and disbursement, and whether any later response arrangements include communications needs.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "尼泊尔政府门户：内政部长指示",
+                  "labelEn": "Nepal government portal: ministerial directive",
+                  "url": "https://nepal.gov.np/updates/ace07044-6184-43ca-9dfc-c6d7462f6985"
+                }
+              ]
+            }
+          ],
           "displayCategory": "政府与监管动态",
           "displayCategoryEn": "Government & regulation"
         },
@@ -225,6 +332,31 @@
           "categoryEn": "ISP and internet infrastructure investment",
           "items": [
             {
+              "id": "np-worldlink-200m-new-year-offer-20261231",
+              "date": "2026-12-31",
+              "title": "WorldLink 推出面向新用户的200 Mbps 新年宽带优惠",
+              "titleEn": "WorldLink announces 200 Mbps New Year broadband offer for new customers",
+              "badge": "运营商官网 · 住宅优惠",
+              "badgeEn": "Operator website · residential offer",
+              "text": "WorldLink 12月31日官网公告称，200 Mbps 住宅宽带12个月套餐新用户优惠价为13,273尼泊尔卢比，原价14,894；含 NetTV 套餐优惠价15,397，增值税另计，优惠截至2027年1月15日。官网称免入户线费，其他一次性开通费用仍适用。NepaliTelecom 报道称老用户也可参与，与官网多处“仅限新用户”的表述不一致；官网一处常见问题的表述亦较笼统，实际资格应向运营商确认。",
+              "textEn": "WorldLink’s 31 December website announcement prices a 12-month 200 Mbps residential internet-only offer for new customers at NPR 13,273, down from NPR 14,894; the NetTV bundle costs NPR 15,397, excluding VAT, through 15 January 2027. The drop-wire fee is waived but other one-time activation charges apply. NepaliTelecom says existing customers may participate, conflicting with multiple operator statements that the offer is exclusive to new customers; one operator FAQ is also broadly worded, so eligibility should be confirmed with WorldLink.",
+              "opportunity": "研判：该优惠是住宅宽带获客价格信号，并非企业网络合同或设备采购。比较时须计入13%增值税、一次性费用、服务限制和实际资格；跟踪竞争对手对应套餐调整。",
+              "opportunityEn": "Analysis: this is a residential broadband acquisition-price signal, not an enterprise contract or equipment procurement. Compare the 13% VAT, one-time charges, service restrictions and actual eligibility, and monitor rival plans.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "WorldLink：新年优惠官方条款",
+                  "labelEn": "WorldLink: official New Year offer terms",
+                  "url": "https://worldlink.com.np/new-year-offer-2027/"
+                },
+                {
+                  "label": "NepaliTelecom：优惠报道",
+                  "labelEn": "NepaliTelecom: offer coverage",
+                  "url": "https://www.nepalitelecom.com/2026/12/worldlink-new-year-offer-2027.html"
+                }
+              ]
+            },
+            {
               "id": "np-fonepay-india-qr-test-target-20261226",
               "date": "2026-12-26",
               "title": "Fonepay 称尼泊尔赴印扫码支付正准备小范围测试",
@@ -270,7 +402,33 @@
         {
           "category": "外部关系与地缘政治",
           "categoryEn": "External relations and geopolitics",
-          "items": [],
+          "items": [
+            {
+              "id": "np-india-digital-border-proposal-20270101",
+              "date": "2027-01-01",
+              "title": "尼泊尔提出与印度探讨数字边境管理",
+              "titleEn": "Nepal proposes discussing digital border management with India",
+              "badge": "媒体引述内政部 · 会晤日期待核",
+              "badgeEn": "Media cite Home Ministry · meeting date unconfirmed",
+              "text": "1月1日《加德满都邮报》与 OnlineKhabar 引述尼泊尔内政部或部长办公室称，内政部长与印度驻尼大使会晤时提出在开放边境框架下探讨数字管理，包括边境 AI 视频监控、过境身份记录和安全信息协作；报道说印方大使对提议持积极态度。两篇报道对会议日期分别写周四和周五，故本条日期为报道日期，实际会期待核；尚未取得双方正式协议、采购、预算或供应商文件。",
+              "textEn": "On 1 January The Kathmandu Post and OnlineKhabar cited Nepal’s Home Ministry or the minister’s office as saying the Home Minister discussed digital management of the open border with India’s ambassador, proposing AI-enabled CCTV, identity records for border crossers and security-information coordination. The reports say the ambassador responded positively. They disagree whether the meeting was Thursday or Friday, so the item is dated by publication and the meeting date remains unconfirmed. No bilateral agreement, procurement, budget or supplier documents were obtained.",
+              "opportunity": "研判：属于早期政策交流而非已批准项目。关注双方正式声明、隐私及数据治理安排、项目可行性和采购文件；不得推断中标厂商或合同金额。",
+              "opportunityEn": "Analysis: this is an early policy discussion, not an approved project. Monitor formal bilateral statements, privacy and data-governance arrangements, feasibility and procurement notices; do not infer suppliers or contract values.",
+              "isCommercialOpportunity": false,
+              "links": [
+                {
+                  "label": "The Kathmandu Post：数字边境提议",
+                  "labelEn": "The Kathmandu Post: digital border proposal",
+                  "url": "https://kathmandupost.com/national/2027/01/01/nepal-proposes-digital-system-to-manage-open-border-with-india"
+                },
+                {
+                  "label": "OnlineKhabar：内政部长与印大使会谈",
+                  "labelEn": "OnlineKhabar: Home Minister–ambassador discussion",
+                  "url": "https://english.onlinekhabar.com/home-minister-border-indian-ambassador.html"
+                }
+              ]
+            }
+          ],
           "displayCategory": "对外关系与市场影响",
           "displayCategoryEn": "External relations & market impact"
         },
@@ -299,11 +457,11 @@
     }
   },
   "stats": {
-    "news": 6,
+    "news": 12,
     "opportunities": 0,
     "telegram": 0,
     "countryCounts": {
-      "np": 6
+      "np": 12
     }
   }
 }
