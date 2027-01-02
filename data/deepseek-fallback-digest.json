@@ -1,10 +1,70 @@
 {
-  "status": "clear",
-  "statusEn": "Cleared after editorial review",
-  "generatedAt": "2027-01-01T18:37:54Z",
-  "reviewDate": "2027-01-01",
-  "sourceCandidateGeneratedAt": "2027-01-01T01:48:08.734043+00:00",
-  "note": "一条灾害医疗基金候选已核验并纳入，明确为指示和提案。",
-  "noteEn": "One disaster health-fund candidate was verified and included as a directive and proposal.",
-  "items": []
+  "status": "pending_codex_review",
+  "statusEn": "Pending Codex review",
+  "generatedAt": "2027-01-02T01:50:05.555763+00:00",
+  "reviewDate": "2027-01-02",
+  "sourceCandidateGeneratedAt": "2027-01-02T01:49:46.516839+00:00",
+  "model": "deepseek-flash",
+  "note": "DeepSeek 已读取可访问的公开网页正文，生成中英文摘要和条件性影响分析。内容未经 Codex 人工式审校，日期由来源链接推定，不能视为独立事实核验；不计入已核验新闻或商机。",
+  "noteEn": "DeepSeek read accessible public webpage text and generated bilingual summaries and conditional analysis. This is not Codex editorial review or independent fact verification. Dates are inferred from source URLs; entries are excluded from reviewed-news and opportunity counts.",
+  "usage": {
+    "prompt_tokens": 11748,
+    "completion_tokens": 1018,
+    "total_tokens": 12766,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 11364
+  },
+  "items": [
+    {
+      "id": "0d47685eefacab5e33a1",
+      "date": "2027-01-01",
+      "url": "https://radionepalonline.com/en/2027/01/01/440833.html",
+      "sourceId": "np-radio-nepal",
+      "sourceName": "Radio Nepal public broadcaster",
+      "sourceTier": "T1",
+      "title": "通信部长蒂米尔西纳博士在卡卡尼向当地居民询问基础设施建设情况",
+      "titleEn": "Communication Minister Dr. Timilsina enquires locals about infrastructure development in Kakani",
+      "section": "政府与监管动态",
+      "sectionEn": "Government & regulation",
+      "status": "DeepSeek 正文分析 · 待 Codex 核验",
+      "statusEn": "DeepSeek article analysis · pending Codex review",
+      "summary": "据尼泊尔广播电台报道，信息与通信部长比克拉姆·蒂米尔西纳博士在其选区努瓦科特第一选区与卡卡尼农村市镇居民座谈，听取道路、饮用水、电信、电力、教育和卫生等领域的发展需求。当地居民提出改善农村地区电话和互联网服务质量、扩建电信接入的诉求。部长表示政府已优先考虑道路和电信网络扩建，并称将在未来一年按明确计划和时间表改善全国电话和互联网服务的覆盖与质量。",
+      "summaryEn": "Radio Nepal reported that Information and Communication Minister Dr. Bikram Timilsina met residents of Kakani Rural Municipality in his Nuwakot constituency-1 to hear development needs in roads, drinking water, telecommunications, electricity, education and health. Locals raised the need to improve telephone and internet quality and expand telecom access in remote rural settlements. The minister said the government has prioritised road and telecommunications network expansion and claimed a clear plan and timeline to improve nationwide telephone and internet access and quality within the next year.",
+      "analysis": "若报道内容属实，该表态表明电信覆盖与服务质量可能被纳入政府未来一年的优先事项，农村用户或可期待接入改善。但报道仅为会后口头表态，未提供具体项目、投资或实施主体，缺乏可核验的细节。下一步应核查通信部或相关机构是否发布正式工作计划、预算安排或覆盖目标文件，并关注卡卡尼及类似农村市镇的实际服务变化。",
+      "analysisEn": "If accurate, the statement suggests telecom coverage and service quality may be a government priority for the coming year, which could benefit rural users. However, the report reflects only verbal remarks after a meeting, with no specific project, funding or implementing entity, so it lacks verifiable detail. Next, check whether the Ministry of Communication or relevant agencies publish a formal work plan, budget allocation or coverage targets, and monitor actual service changes in Kakani and similar rural municipalities.",
+      "sourceSha256": "af978261b467960e489ba1b63e5cd35f86f4fd6ba9b8480e02962117c6b2fd36",
+      "sourceTextChars": 2534,
+      "dateBasis": "URL-derived; event date requires review",
+      "evidenceId": "0d47685eefacab5e33a1:4"
+    },
+    {
+      "id": "40d0c1b30fbd78acca56",
+      "date": "2027-01-01",
+      "url": "https://radionepalonline.com/en/2027/01/01/440830.html",
+      "sourceId": "np-radio-nepal",
+      "sourceName": "Radio Nepal public broadcaster",
+      "sourceTier": "T1",
+      "title": "总理府公布两周工作进展详情",
+      "titleEn": "Prime Minister’s Office unveils two-week progress details",
+      "section": "政府与监管动态",
+      "sectionEn": "Government & regulation",
+      "status": "DeepSeek 正文分析 · 待 Codex 核验",
+      "statusEn": "DeepSeek article analysis · pending Codex review",
+      "summary": "据尼泊尔广播电台报道，总理和部长会议办公室在例行媒体吹风会上公布了过去两周政府工作进展。内容包括：国家网络安全中心向银行和金融机构发出防范人工智能网络攻击的安全建议，并称已识别2500个可疑IP地址送交银行封禁；部长会议决定重组各部委首批10项关键服务流程以简化公共服务；政府组成委员会研究基础设施项目审批快速通道机制；还提及灾害风险管理委员会作出17项决定及反腐败金融行动特别工作组灰名单相关整改要求。",
+      "summaryEn": "Radio Nepal reported that the Office of the Prime Minister and Council of Ministers briefed media on two weeks of government progress. It said the National Cyber Security Center issued security advice to banks and financial institutions on reducing AI-based cyber attack risk and identified 2,500 suspicious IP addresses sent to banks for blocking. Ministries were instructed to restructure workflows for 10 key services, and a committee was formed to recommend a fast-track mechanism for infrastructure projects. The briefing also cited 17 disaster risk decisions and FATF grey-list remediation requests.",
+      "analysis": "若吹风会内容属实，网络安全建议和可疑IP封禁可能对银行客户的账户安全产生直接影响，而服务流程重组可能改善公众办事体验。但这些均为政府自述的进展，缺乏外部验证，也未说明IP封禁的执行情况和效果。下一步应核查国家网络安全中心是否发布公开安全公告、银行是否确认采取封禁措施，以及服务流程重组是否有可查的正式文件和时间表。",
+      "analysisEn": "If the briefing is accurate, the cyber security advice and suspicious IP blocking could directly affect bank customers' account security, while service workflow restructuring could improve public service delivery. However, these are self-reported government claims without external verification, and no implementation or effectiveness details are given. Next, check whether the National Cyber Security Center issued a public advisory, whether banks confirm blocking action, and whether workflow restructuring has documented timelines.",
+      "sourceSha256": "913a4d7740bb05cd5dfd26db5952b097d702bfc9c2ca13fb6f7d17e1f1261f30",
+      "sourceTextChars": 5201,
+      "dateBasis": "URL-derived; event date requires review",
+      "evidenceId": "40d0c1b30fbd78acca56:10"
+    }
+  ]
 }
